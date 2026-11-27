@@ -16,7 +16,7 @@ Yoga apps list poses, but none of the free ones can answer *"I have glaucoma and
 | App | Python + Streamlit | Browse, search, "safe for me", favourites, practice log, admin |
 
 ## Status
-🟡 **Design phase.** The data spec, ER diagrams and 3NF work are drafted, and the project skeleton is in place. The application has not been built yet. Live progress is in [AGENTS.md → Status Board](AGENTS.md#5-status-board).
+🟡 **Database phase.** The design is signed off, and the PostgreSQL schema and MongoDB collections are built and tested. Seed data and the app come next. Live progress is in [AGENTS.md → Status Board](AGENTS.md#5-status-board).
 
 ## Docs: start here
 | File | What's inside | Read time |
@@ -36,11 +36,17 @@ Design ──► Database ──► App ──► Deploy + freeze v1.0-mvp ─�
 
 ## Run it
 You'll need Python 3.12+, a `.env` file (copy `.env.example`), and access to the two cloud databases.
+You also need Docker Desktop, which runs both databases locally.
 ```
 py -3.13 -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
+docker compose up -d
 python scripts/ping.py
+python scripts/apply_schema.py
+python scripts/apply_schema.py TEST_PG_DSN
+python db/mongo/setup.py
+pytest
 ```
 `ping.py` prints the version of both databases when the connection works. The app itself comes in Step 8.
 

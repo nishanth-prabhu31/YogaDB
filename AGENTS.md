@@ -2,7 +2,7 @@
 
 > This file is the operating manual for any automated coding agent working in this repository. It is also a **living document**. You (the agent) must update sections 5, 6, 7 and 8 at the end of every step. Humans can read it too: it's the fastest way to see where the project stands.
 
-**Last updated:** 2026-11-09 · **Current step:** Step 0 waiting on cloud database accounts; Gate A waiting on team sign-off · **Current phase:** A (Design)
+**Last updated:** 2026-11-27 · **Current step:** 6 (Seed to ~500) · **Current phase:** B (Database)
 
 ---
 
@@ -87,13 +87,13 @@ Update this table at the end of every step. Status values: ⬜ Not started · �
 |---|---|---|---|---|
 | — | Research + stack decision | ✅ | 2026-10-18 | docs/RESEARCH.md; ADR-001, ADR-002 |
 | — | PRD, architecture, workflow, this manual | ✅ | 2026-10-19 | docs/PRD.md, docs/ARCHITECTURE.md, docs/WORKFLOW.md |
-| 0 | Project setup | ⛔ | 2026-11-09 | Folders, `.env.example`, `requirements.txt` and `scripts/ping.py` are done. The missing-settings and unreachable-server paths of ping were tested. Blocked: the team must create the Neon/Supabase and Atlas accounts, then both members must see both versions. |
+| 0 | Project setup | ✅ | 2026-11-27 | `scripts/ping.py` prints PostgreSQL 16.16 and MongoDB 7.0.48 from the local Docker databases (compose.yaml). The second member still needs to run it once on their laptop. Cloud databases come at Step 10. |
 | 1 | Data requirement spec | 🟡 | 2026-11-09 | docs/data-spec.md covers all 16 tables, 8 ENUMs, 10 business rules, 2 collections and sample data. Team sign-off pending at Gate A. |
 | 2 | ER diagram | 🟡 | 2026-11-09 | docs/er/er-conceptual.png (full: 8 entities, 9 relationships), er-logical.png (crow's foot: 16 tables, 19 foreign keys), er-drawable.png (hand-drawable, reduced), editable source yoga-er.drawio. Hand-drawn copy and the team's walkthrough are pending. |
 | 3 | Mapping + 3NF | ✅ | 2026-11-09 | docs/normalization.md: mapping, UNF→3NF, FDs for all 16 tables. A script confirmed the tables and columns match across data-spec, normalization and the logical diagram. |
-| 🚦 A | Design gate | 🟡 | 2026-11-09 | OQ5 and OQ6 decided. Waiting for team sign-off of data-spec and the hand-drawn ER. |
-| 4 | Postgres schema | ⬜ | | |
-| 5 | Mongo schema | ⬜ | | |
+| 🚦 A | Design gate | ✅ | 2026-11-27 | Team signed off the design. The hand-drawn ER copy is still to be made, for the viva. |
+| 4 | Postgres schema | ✅ | 2026-11-27 | db/postgres/01–05 apply cleanly to an empty database and again without errors. tests/test_schema.py: 14 tests pass, including the three hand tests from WORKFLOW (duplicate favourite, contra without source, difficulty 4), ADR-012, the "no known rule" label, and the role's missing DELETE and DDL rights. |
+| 5 | Mongo schema | ✅ | 2026-11-27 | db/mongo/setup.py runs twice without errors. tests/test_mongo.py: 10 tests pass. Missing steps and felt = 9 are rejected, and a valid document is accepted. |
 | 6 | Seed to ~500 | 🟡 | 2026-11-09 | Raw sources only, ahead of the gate because they do not depend on the schema: data/raw/SOURCES.md. No cleaning or loading yet. |
 | 🚦 B | Database gate | ⬜ | | |
 | 7 | Data-access layer | ⬜ | | |
@@ -126,6 +126,10 @@ Append-only. One row per meaningful change: what changed, where, and why. This f
 | 2026-11-09 | Gate A | Team accepted OQ5 option C and OQ6 option B. FR5 tightened; the *safe* label became *no known rule*. | docs/PRD.md, docs/ARCHITECTURE.md (ADR-012, ADR-013), docs/WORKFLOW.md, docs/data-spec.md, README.md | Safety data is never silently wrong |
 | 2026-11-09 | 0 | Project skeleton, `.env.example`, `requirements.txt`, `scripts/ping.py`. Streamlit confirmed for the UI. | db/, data/, scripts/, app/, services/, repos/, core/, tests/, docs/ARCHITECTURE.md (ADR-014) | Step 0 |
 | 2026-11-09 | 6 | Downloaded three raw sources and recorded licence and checksum for each | data/raw/* | Sourcing is the critical path |
+| 2026-11-27 | Gate A | Team signed off the design. OQ7 decided: more poses and practice types. | AGENTS.md §5, §7 | Gate A |
+| 2026-11-27 | 0 | Local PostgreSQL 16 and MongoDB 7 in Docker, with a separate test database; `.env` holds random local passwords | compose.yaml, db/docker/init-test-db.sql, .env.example | Development needs no cloud accounts |
+| 2026-11-27 | 4 | Physical schema: ENUM types, 16 tables, indexes, 5 views, `yoga_app` role, a script that applies it, and constraint and view tests | db/postgres/*, scripts/apply_schema.py, tests/conftest.py, tests/test_schema.py | Step 4 |
+| 2026-11-27 | 5 | MongoDB collections with `$jsonSchema` validators and indexes, plus tests | db/mongo/setup.py, tests/test_mongo.py | Step 5 |
 
 ## 7. Open Questions and Proposals
 Add new items at the bottom. Close an item by filling in the Answer and Date, but don't delete it.
@@ -138,7 +142,7 @@ Add new items at the bottom. Close an item by filling in the Answer and Date, bu
 | OQ4 | Find a yoga teacher or physio reviewer for phase 2 | 2026-10-19 | Team | | |
 | OQ5 | **Proposal: close two gaps in the FR5 inheritance rule.** *Problem:* (a) step 3 checks only the practice's own categories, so a variation not tagged *inversion*, under a parent that is, escapes the category rule and can show as safe. (b) An inherited rule ends the search, so a parent's *caution* beats an *avoid* category rule on the child. *Options:* **A** keep FR5 as written. **B** step 3 also includes ancestors' categories, which fixes (a) only. **C** the practice's own rule still wins; otherwise take the worst of the nearest ancestor's rule and all category rules of the practice and its ancestors. *Recommendation:* **C**. It keeps the deliberate relaxing in ADR-004 (a wall-supported variation with its own rule), and only a rule written for that exact practice can relax a stricter one. *Affects:* FR5, ADR-004, `v_effective_contra`, the safety test matrix. | 2026-11-09 | Team | Option C accepted. Recorded as ADR-012. | 2026-11-09 |
 | OQ6 | **Proposal: stop calling "no rule found" safe.** *Problem:* US6 labels a practice *safe* when no rule matches. With a limited number of sourced rules, most practices will have no rule, and that only means none was found. *Options:* **A** keep *safe*. **B** rename the label *no known rule*, with one line explaining it. *Recommendation:* **B**, under project priority 1 (safety data is never silently wrong). *Affects:* US6, PRD §2, `v_user_practice_safety`, the UI text. | 2026-11-09 | Team | Option B accepted. Recorded as ADR-013. | 2026-11-09 |
-| OQ7 | **Coverage gap.** The two structured sources give at most about 118 base poses, against the PRD's 150–250 and a total target of at least 450. *Options:* **A** add poses from Wikimedia Commons "Asanas by name" (about 159 subcategories; names only, licence checked per file). **B** rely more on variations, pranayama, mudra, kriya and meditation. **C** ask the professor about a lower target, since RESEARCH §8 notes some flexibility. *Recommendation:* **A + B**, and raise **C** early as a fallback. | 2026-11-09 | Team | | |
+| OQ7 | **Coverage gap.** The two structured sources give at most about 118 base poses, against the PRD's 150–250 and a total target of at least 450. *Options:* **A** add poses from Wikimedia Commons "Asanas by name" (about 159 subcategories; names only, licence checked per file). **B** rely more on variations, pranayama, mudra, kriya and meditation. **C** ask the professor about a lower target, since RESEARCH §8 notes some flexibility. *Recommendation:* **A + B**, and raise **C** early as a fallback. | 2026-11-09 | Team | A + B, with C as a fallback. | 2026-11-27 |
 
 ## 8. Improvements Log (agent improvisations)
 Every time you go beyond or change the plan (section 4.1), log it here so the team can review it. This is where "whatever changes were made" is tracked.
@@ -155,6 +159,13 @@ Every time you go beyond or change the plan (section 4.1), log it here so the te
 | 2026-11-09 | 2 | Medium | Every practice needs at least one category, enforced by a check query | Without a category, a practice can't be reached by category safety rules | data-spec BR7, WORKFLOW Step 6 |
 | 2026-11-09 | 6 | Medium | Started raw data gathering before Gate B, and kept third-party PDFs out of git | Sourcing risk shows up early, and the repo stays small and clear of a 26 MB third-party file | data/raw/SOURCES.md, .gitignore |
 | 2026-11-09 | 6 | Small | Restricted yoga-api use to red (CC0) images, with its text for cross-checking only | Pink and green images are outside the allowed licences, and the text has no stated licence | data/raw/SOURCES.md |
+| 2026-11-27 | 0 | Medium | Develop against local Docker databases; cloud databases only at deploy (Step 10) | No accounts needed to build, and the tests can't touch real data | compose.yaml, README, ARCHITECTURE §10 |
+| 2026-11-27 | 0 | Small | Container Postgres uses host port 5433, and both ports bind to 127.0.0.1 only | A locally installed Postgres already holds 5432, and the databases are unreachable from the network | compose.yaml |
+| 2026-11-27 | 4 | Small | Separate `yoga_test` database; every test rolls back | Tests never change development data | db/docker/init-test-db.sql, tests/conftest.py |
+| 2026-11-27 | 4 | Small | Views are dropped and recreated instead of `CREATE OR REPLACE` | `CREATE OR REPLACE VIEW` fails when a view's columns change, so the file stays safe to re-run | db/postgres/04_views.sql |
+| 2026-11-27 | 4 | Small | `yoga_app` gets no DELETE on `practice`, checked by a test | The database itself enforces H8 | db/postgres/05_roles.sql, tests/test_schema.py |
+| 2026-11-27 | 4 | Small | `v_effective_contra` has a `rule_level` column (own / ancestor / category) | The UI and the viva can show where a label came from | db/postgres/04_views.sql |
+| 2026-11-27 | 5 | Small | Mongo validators reject unknown fields (`additionalProperties: false`) | Catches typos in field names when the data is loaded | db/mongo/setup.py |
 
 ## 9. How to explain things to the students
 - Use plain words first, then the technical term: *"a table that links two others (a **junction table**)"*.

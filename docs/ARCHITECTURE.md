@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Version** | 1.0 (MVP) |
-| **Last updated** | 2026-11-09 |
+| **Last updated** | 2026-11-27 |
 | **Method** | Sections follow the **arc42** template. Diagrams follow the **C4 model** (Context → Container → Component). Decisions are recorded as **ADRs** (Architecture Decision Records). These are the standard methods used to document production systems. |
 | **Related** | [PRD.md](PRD.md) · [WORKFLOW.md](WORKFLOW.md) · [RESEARCH.md](RESEARCH.md) |
 
@@ -336,7 +336,7 @@ flowchart LR
     R -->|"TLS, PG_DSN"| N[("Neon / Supabase<br/>PostgreSQL")]
     R -->|"TLS, MONGO_URI"| A[("MongoDB Atlas M0")]
 ```
-- **Environments:** `local` (developer laptop → the same cloud databases, or local Postgres/Mongo) and `prod` (hosted app).
+- **Environments:** `local` (developer laptop → PostgreSQL 16 and MongoDB 7 in Docker via `compose.yaml`, with a separate `yoga_test` database for pytest) and `prod` (hosted app → cloud databases, set up in Step 10).
 - **Schema deploy:** run `db/postgres/*.sql` in numbered order. Each file is safe to re-run where possible (`IF NOT EXISTS` / `CREATE OR REPLACE`).
 - **Data deploy:** `python scripts/seed.py`.
 
