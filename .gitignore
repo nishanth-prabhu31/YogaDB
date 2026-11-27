@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Third-party PDFs stay local; data/raw/SOURCES.md records where to get them
+data/raw/*.pdf

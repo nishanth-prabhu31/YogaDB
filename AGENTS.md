@@ -2,7 +2,7 @@
 
 > This file is the operating manual for any automated coding agent working in this repository. It is also a **living document**. You (the agent) must update sections 5, 6, 7 and 8 at the end of every step. Humans can read it too: it's the fastest way to see where the project stands.
 
-**Last updated:** 2026-11-09 · **Current step:** Waiting at Gate A (Steps 1–3 drafted; Step 0 not started) · **Current phase:** A (Design)
+**Last updated:** 2026-11-09 · **Current step:** Step 0 waiting on cloud database accounts; Gate A waiting on team sign-off · **Current phase:** A (Design)
 
 ---
 
@@ -87,14 +87,14 @@ Update this table at the end of every step. Status values: ⬜ Not started · �
 |---|---|---|---|---|
 | — | Research + stack decision | ✅ | 2026-10-18 | docs/RESEARCH.md; ADR-001, ADR-002 |
 | — | PRD, architecture, workflow, this manual | ✅ | 2026-10-19 | docs/PRD.md, docs/ARCHITECTURE.md, docs/WORKFLOW.md |
-| 0 | Project setup | ⬜ | | |
+| 0 | Project setup | ⛔ | 2026-11-09 | Folders, `.env.example`, `requirements.txt` and `scripts/ping.py` are done. The missing-settings and unreachable-server paths of ping were tested. Blocked: the team must create the Neon/Supabase and Atlas accounts, then both members must see both versions. |
 | 1 | Data requirement spec | 🟡 | 2026-11-09 | docs/data-spec.md covers all 16 tables, 8 ENUMs, 10 business rules, 2 collections and sample data. Team sign-off pending at Gate A. |
 | 2 | ER diagram | 🟡 | 2026-11-09 | docs/er/er-conceptual.png (full: 8 entities, 9 relationships), er-logical.png (crow's foot: 16 tables, 19 foreign keys), er-drawable.png (hand-drawable, reduced), editable source yoga-er.drawio. Hand-drawn copy and the team's walkthrough are pending. |
 | 3 | Mapping + 3NF | ✅ | 2026-11-09 | docs/normalization.md: mapping, UNF→3NF, FDs for all 16 tables. A script confirmed the tables and columns match across data-spec, normalization and the logical diagram. |
-| 🚦 A | Design gate | ⬜ | | |
+| 🚦 A | Design gate | 🟡 | 2026-11-09 | OQ5 and OQ6 decided. Waiting for team sign-off of data-spec and the hand-drawn ER. |
 | 4 | Postgres schema | ⬜ | | |
 | 5 | Mongo schema | ⬜ | | |
-| 6 | Seed to ~500 | ⬜ | | |
+| 6 | Seed to ~500 | 🟡 | 2026-11-09 | Raw sources only, ahead of the gate because they do not depend on the schema: data/raw/SOURCES.md. No cleaning or loading yet. |
 | 🚦 B | Database gate | ⬜ | | |
 | 7 | Data-access layer | ⬜ | | |
 | 8 | Services + UI | ⬜ | | |
@@ -123,6 +123,9 @@ Append-only. One row per meaningful change: what changed, where, and why. This f
 | 2026-11-09 | 3 | Wrote the mapping, the normalization walkthrough and all functional dependencies | docs/normalization.md | Graded rubric item |
 | 2026-11-09 | 3 | Schema refinements: generated `norm_key`, UNIQUE `media.url`, `evidence` on `category_contra`, `start_date` NOT NULL, "variation" is not a type | docs/ARCHITECTURE.md (§6.2, ADR-011), docs/data-spec.md | Gaps found by the 3NF review |
 | 2026-11-09 | Gate A | Logged two safety-rule proposals for a team decision | AGENTS.md §7 (OQ5, OQ6) | Safety-rule meaning belongs to the team (§4.1, Large) |
+| 2026-11-09 | Gate A | Team accepted OQ5 option C and OQ6 option B. FR5 tightened; the *safe* label became *no known rule*. | docs/PRD.md, docs/ARCHITECTURE.md (ADR-012, ADR-013), docs/WORKFLOW.md, docs/data-spec.md, README.md | Safety data is never silently wrong |
+| 2026-11-09 | 0 | Project skeleton, `.env.example`, `requirements.txt`, `scripts/ping.py`. Streamlit confirmed for the UI. | db/, data/, scripts/, app/, services/, repos/, core/, tests/, docs/ARCHITECTURE.md (ADR-014) | Step 0 |
+| 2026-11-09 | 6 | Downloaded three raw sources and recorded licence and checksum for each | data/raw/* | Sourcing is the critical path |
 
 ## 7. Open Questions and Proposals
 Add new items at the bottom. Close an item by filling in the Answer and Date, but don't delete it.
@@ -130,11 +133,12 @@ Add new items at the bottom. Close an item by filling in the Answer and Date, bu
 | # | Question / proposal | Raised | Owner | Answer | Date closed |
 |---|---|---|---|---|---|
 | OQ1 | Which ER diagram tool? | 2026-10-19 | Team | draw.io. The source is docs/er/yoga-er.drawio. | 2026-11-09 |
-| OQ2 | Streamlit or Flask? (Default: Streamlit) | 2026-10-19 | Team | | |
+| OQ2 | Streamlit or Flask? (Default: Streamlit) | 2026-10-19 | Team | Streamlit, the documented default. Recorded as ADR-014. | 2026-11-09 |
 | OQ3 | Deadline and the split of work between members | 2026-10-19 | Team | | |
 | OQ4 | Find a yoga teacher or physio reviewer for phase 2 | 2026-10-19 | Team | | |
 | OQ5 | **Proposal: close two gaps in the FR5 inheritance rule.** *Problem:* (a) step 3 checks only the practice's own categories, so a variation not tagged *inversion*, under a parent that is, escapes the category rule and can show as safe. (b) An inherited rule ends the search, so a parent's *caution* beats an *avoid* category rule on the child. *Options:* **A** keep FR5 as written. **B** step 3 also includes ancestors' categories, which fixes (a) only. **C** the practice's own rule still wins; otherwise take the worst of the nearest ancestor's rule and all category rules of the practice and its ancestors. *Recommendation:* **C**. It keeps the deliberate relaxing in ADR-004 (a wall-supported variation with its own rule), and only a rule written for that exact practice can relax a stricter one. *Affects:* FR5, ADR-004, `v_effective_contra`, the safety test matrix. | 2026-11-09 | Team | Option C accepted. Recorded as ADR-012. | 2026-11-09 |
 | OQ6 | **Proposal: stop calling "no rule found" safe.** *Problem:* US6 labels a practice *safe* when no rule matches. With a limited number of sourced rules, most practices will have no rule, and that only means none was found. *Options:* **A** keep *safe*. **B** rename the label *no known rule*, with one line explaining it. *Recommendation:* **B**, under project priority 1 (safety data is never silently wrong). *Affects:* US6, PRD §2, `v_user_practice_safety`, the UI text. | 2026-11-09 | Team | Option B accepted. Recorded as ADR-013. | 2026-11-09 |
+| OQ7 | **Coverage gap.** The two structured sources give at most about 118 base poses, against the PRD's 150–250 and a total target of at least 450. *Options:* **A** add poses from Wikimedia Commons "Asanas by name" (about 159 subcategories; names only, licence checked per file). **B** rely more on variations, pranayama, mudra, kriya and meditation. **C** ask the professor about a lower target, since RESEARCH §8 notes some flexibility. *Recommendation:* **A + B**, and raise **C** early as a fallback. | 2026-11-09 | Team | | |
 
 ## 8. Improvements Log (agent improvisations)
 Every time you go beyond or change the plan (section 4.1), log it here so the team can review it. This is where "whatever changes were made" is tracked.
@@ -149,6 +153,8 @@ Every time you go beyond or change the plan (section 4.1), log it here so the te
 | 2026-11-09 | 1 | Medium | `user_condition.start_date` is NOT NULL, defaulting to today | A NULL would silently deactivate a condition under FR6 | ARCHITECTURE §6.2, ADR-011, data-spec |
 | 2026-11-09 | 1 | Medium | "Variation" is not a `practice_type`; it is any row with a `parent_id` | Avoids storing one fact twice, and a kriya sub-type keeps its real type | ARCHITECTURE §6.2, ADR-011, data-spec |
 | 2026-11-09 | 2 | Medium | Every practice needs at least one category, enforced by a check query | Without a category, a practice can't be reached by category safety rules | data-spec BR7, WORKFLOW Step 6 |
+| 2026-11-09 | 6 | Medium | Started raw data gathering before Gate B, and kept third-party PDFs out of git | Sourcing risk shows up early, and the repo stays small and clear of a 26 MB third-party file | data/raw/SOURCES.md, .gitignore |
+| 2026-11-09 | 6 | Small | Restricted yoga-api use to red (CC0) images, with its text for cross-checking only | Pink and green images are outside the allowed licences, and the text has no stated licence | data/raw/SOURCES.md |
 
 ## 9. How to explain things to the students
 - Use plain words first, then the technical term: *"a table that links two others (a **junction table**)"*.

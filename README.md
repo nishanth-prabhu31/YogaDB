@@ -1,5 +1,5 @@
 # Yoga KB 🧘
-**A safety-aware yoga knowledge base.** Tell it your health conditions and it shows which of about 500 yoga practices are *safe*, *need modification*, or should be *avoided*, with the reason and a source each time.
+**A safety-aware yoga knowledge base.** Tell it your health conditions and it labels about 500 yoga practices *avoid*, *modify*, *caution* or *no known rule*, with the reason and a source for every rule it finds.
 
 DBMS Experiential Learning project · PostgreSQL + MongoDB + Python
 
@@ -16,7 +16,7 @@ Yoga apps list poses, but none of the free ones can answer *"I have glaucoma and
 | App | Python + Streamlit | Browse, search, "safe for me", favourites, practice log, admin |
 
 ## Status
-🟡 **Design phase.** The plan is complete and no code has been written yet. Live progress is in [AGENTS.md → Status Board](AGENTS.md#5-status-board).
+🟡 **Design phase.** The data spec, ER diagrams and 3NF work are drafted, and the project skeleton is in place. The application has not been built yet. Live progress is in [AGENTS.md → Status Board](AGENTS.md#5-status-board).
 
 ## Docs: start here
 | File | What's inside | Read time |
@@ -35,7 +35,14 @@ Design ──► Database ──► App ──► Deploy + freeze v1.0-mvp ─�
 ```
 
 ## Run it
-*Coming in Step 0.* You'll need Python 3.12+, a `.env` file (copy `.env.example`), and access to the two cloud databases.
+You'll need Python 3.12+, a `.env` file (copy `.env.example`), and access to the two cloud databases.
+```
+py -3.13 -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python scripts/ping.py
+```
+`ping.py` prints the version of both databases when the connection works. The app itself comes in Step 8.
 
 ## Team
 - Nishanth

@@ -180,7 +180,7 @@ The full specification lives in [ARCHITECTURE.md §6](ARCHITECTURE.md#6-data-arc
 | # | Question | Owner | Status |
 |---|---|---|---|
 | OQ1 | Which ER diagram tool to use? | Team | Closed 2026-11-09: draw.io |
-| OQ2 | Streamlit or Flask for the UI? (Default: Streamlit) | Team | Open (decide in step 0) |
+| OQ2 | Streamlit or Flask for the UI? (Default: Streamlit) | Team | Closed 2026-11-09: Streamlit (ADR-014) |
 | OQ3 | Deadline and the split of work between the two members | Team | Open |
 | OQ4 | Find a yoga teacher or physio reviewer for phase 2 | Team | Open |
 
