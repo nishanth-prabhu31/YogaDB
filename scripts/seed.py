@@ -395,7 +395,8 @@ def seed(dsn: str) -> dict:
                 cur.execute("INSERT INTO sequence_item (sequence_id, position, practice_id, hold_seconds, cue) "
                             "VALUES (%s, %s, %s, %s, %s)", (seq_id, position, pid(item[0]), item[1], cue))
 
-        images, skipped_images = media_rows(practices, curated["media_reject"])
+        images, skipped_images = media_rows(practices, curated["media_reject"], curated["media_approved"]["files"],
+                                          curated["media_approved"].get("extra", {}))
         for slug, *rest in images:
             cur.execute("INSERT INTO media (practice_id, url, alt_text, author, licence, source_url, is_primary) "
                         "VALUES (%s, %s, %s, %s, %s, %s, %s)", (pid(slug), *rest))
@@ -425,11 +426,14 @@ def plain_text(fragment: str) -> str:
     return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", fragment or "")).split())
 
 
-def media_rows(practices: list[dict], reject: dict) -> tuple[list[tuple], int]:
-    """One row per image: (slug, url, alt, author, licence, source_url, is_primary). Photos come first."""
+def media_rows(practices: list[dict], reject: dict, approved: list[str], extra: dict) -> tuple[list[tuple], int]:
+    """One row per image: (slug, url, alt, author, licence, source_url, is_primary). The illustration, when there is one, is primary."""
     raw = json.loads((RAW / "commons_media.json").read_text(encoding="utf-8"))
     by_name = {norm_key(k): v for k, v in raw["article_lead_images"].items()}
     by_name.update({norm_key(k): v for k, v in raw["list_table_files"].items()})   # the list's choice wins
+    search_file = RAW / "commons_search.json"
+    if search_file.exists():                       # hand-picked replacements found by fetch_media.py --search
+        raw["files"].update(json.loads(search_file.read_text(encoding="utf-8"))["files"])
     rows, used, skipped = [], set(), 0
     for p in practices:
         alt = f"{p['name_en']} ({p['name_sa']})" if p.get("name_sa") else p["name_en"]
@@ -437,10 +441,15 @@ def media_rows(practices: list[dict], reject: dict) -> tuple[list[tuple], int]:
         file = by_name.get(norm_key(p.get("name_sa") or "")) or by_name.get(norm_key(p["name_en"]))
         if p.get("name_sa") in reject:
             file = None                         # checked by eye: the picture shows something else
+        checked_ok = file and file.replace("_", " ") in {name.replace("_", " ") for name in approved}
+        if not checked_ok and p["slug"] in extra:
+            file = extra[p["slug"]]             # a modest photo chosen by eye from the Commons search
+            approved = [*approved, file]
         info = raw["files"].get(file) if file else None
         if info:
             licence = commons_licence(info["licence"])
-            if licence and info["mime"] in ("image/jpeg", "image/png") and info["thumb_url"] not in used:
+            checked = file.replace("_", " ") in {name.replace("_", " ") for name in approved}
+            if licence and checked and info["mime"] in ("image/jpeg", "image/png") and info["thumb_url"] not in used:
                 author = plain_text(info["artist_html"]) or "Unknown author (see source page)"
                 images.append((info["thumb_url"], alt, author[:200], licence, info["page_url"]))
             else:
@@ -448,6 +457,7 @@ def media_rows(practices: list[dict], reject: dict) -> tuple[list[tuple], int]:
         if p.get("api_image") and p["api_image"] not in used:
             images.append((p["api_image"], f"Illustration of {alt}", "Flaticon icon, via the yoga-api project",
                            "Flaticon", YOGA_API_PAGE))
+        images.sort(key=lambda image: image[3] != "Flaticon")   # the clothed illustration is the main picture
         for i, (url, alt_text, author, licence, source) in enumerate(images):
             used.add(url)
             rows.append((p["slug"], url, alt_text, author, licence, source, i == 0))
@@ -491,7 +501,7 @@ def main() -> int:
         print(f"seed stopped, nothing was loaded: {error}")
         return 1
     print(f"loaded {summary['practices']} practices")
-    print(f"images loaded: {summary['images']} (left out for licence or format: {summary['images_skipped']})")
+    print(f"images loaded: {summary['images']} (left out for licence, format or not approved: {summary['images_skipped']})")
     print(f"yoga-api names matched: {summary['yoga_api_matched']} of 48")
     for line in summary["yoga_api_unmatched"]:
         print(f"  not matched (left out): {line}")

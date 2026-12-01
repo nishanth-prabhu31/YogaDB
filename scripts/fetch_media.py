@@ -138,5 +138,37 @@ def main() -> int:
     return 0
 
 
+def search_missing() -> int:
+    """For every asana with no picture in the database, search Commons for candidate photos.
+    Writes data/raw/commons_search.json. The candidates are then checked by eye; the chosen ones
+    go into data/curated/practices.json (media_approved.extra)."""
+    import os
+
+    import psycopg
+    from dotenv import load_dotenv
+    load_dotenv(RAW.parent.parent / ".env")
+    with psycopg.connect(os.environ["APP_PG_DSN"]) as conn:
+        missing = conn.execute("""
+            SELECT p.slug, p.name_sa, p.name_en FROM practice AS p
+            WHERE p.type = 'asana' AND p.name_sa IS NOT NULL
+              AND NOT EXISTS (SELECT 1 FROM v_practice_image AS i WHERE i.practice_id = p.id)
+            ORDER BY p.slug""").fetchall()
+    candidates = {}
+    for slug, name_sa, name_en in missing:
+        found = get(COMMONS, {"action": "query", "list": "search", "srnamespace": 6, "srlimit": 5,
+                              "srsearch": f'"{name_sa}" filetype:bitmap'})["query"]["search"]
+        candidates[slug] = [hit["title"].removeprefix("File:") for hit in found]
+    files = sorted({f for fs in candidates.values() for f in fs})
+    info = commons_info(files)
+    for name in [f for f in files if f not in info]:
+        info.update(commons_info([name]))
+    print(f"asanas searched: {len(missing)}, candidate files: {len(files)}")
+    out = {"retrieved": date.today().isoformat(),
+           "about": "Commons search results for asanas without a picture. Written by scripts/fetch_media.py --search; never edit by hand.",
+           "candidates": candidates, "files": info}
+    (RAW / "commons_search.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    return 0
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(search_missing() if "--search" in sys.argv else main())

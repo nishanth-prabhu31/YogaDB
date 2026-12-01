@@ -21,7 +21,9 @@ def connect(dsn: str | None = None) -> psycopg.Connection:
     if not dsn:
         raise RuntimeError("APP_PG_DSN is not set in .env. Run scripts/setup_local_db.py first.")
     # autocommit: every query is its own short read, so no transaction is left open between clicks.
-    return psycopg.connect(dsn, autocommit=True, row_factory=dict_row)
+    # prepare_threshold=None: no server-side prepared statements. A prepared plan remembers the
+    # internal ids of types and views, so it breaks when the schema is rebuilt while the app runs.
+    return psycopg.connect(dsn, autocommit=True, row_factory=dict_row, prepare_threshold=None)
 
 
 def fetch_all(conn: psycopg.Connection, sql: str, params: tuple | dict = ()) -> list[dict]:

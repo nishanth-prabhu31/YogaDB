@@ -229,17 +229,19 @@ def random_slug(conn: psycopg.Connection, with_image: bool = True) -> str:
 
 
 def featured(conn: psycopg.Connection, day_number: int) -> dict:
-    """Practice of the day: the same one all day, a different one each day (only practices with their own picture)."""
+    """Practice of the day: the same one all day, a different one each day. Only the illustrations are
+    used here, so the front page always shows a consistent, fully clothed drawing."""
     return fetch_one(conn, """
         SELECT p.slug, p.name_en, p.name_sa, p.type::text AS type, p.description, img.url AS image_url,
                img.author, img.licence
-        FROM practice AS p JOIN v_practice_image AS img ON img.practice_id = p.id AND NOT img.inherited
+        FROM practice AS p
+        JOIN v_practice_image AS img ON img.practice_id = p.id AND NOT img.inherited AND img.licence = 'Flaticon'
         ORDER BY p.id
         OFFSET %s LIMIT 1""", (day_number,))
 
 
 def featured_count(conn: psycopg.Connection) -> int:
-    return fetch_one(conn, "SELECT COUNT(*) AS n FROM v_practice_image WHERE NOT inherited")["n"]
+    return fetch_one(conn, "SELECT COUNT(*) AS n FROM v_practice_image WHERE NOT inherited AND licence = 'Flaticon'")["n"]
 
 
 # Sequences ----------------------------------------------------------------------------

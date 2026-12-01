@@ -72,8 +72,8 @@ CSS = """
 .hero .stat { display: flex; gap: 1.6rem; flex-wrap: wrap; }
 .hero .stat b { display: block; font-size: 1.6rem; color: #f6b26b; font-variant-numeric: tabular-nums; }
 .hero .stat span { font-size: .85rem; color: #a9c7c3; }
-.hero .pic { position: relative; min-height: 300px; background: #0f2c2d; }
-.hero .pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .92; }
+.hero .pic { position: relative; min-height: 300px; background: #f4f8f7; }
+.hero .pic img { position: absolute; inset: 0 0 64px 0; width: 100%; height: calc(100% - 64px); object-fit: contain; padding: 1.2rem; }
 .hero .pic .tag { position: absolute; left: 1rem; bottom: 1rem; right: 1rem; background: rgba(10,30,31,.78);
                   padding: .6rem .8rem; border-radius: 10px; font-size: .9rem; }
 .hero .pic .tag a { color: #fff; font-weight: 700; text-decoration: none; }
