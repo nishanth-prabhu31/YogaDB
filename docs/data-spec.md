@@ -8,6 +8,8 @@
 
 **Conventions:** `snake_case` names, singular tables, surrogate primary key `id`, foreign keys named `<table>_id`. All foreign keys are `ON DELETE RESTRICT`. `timestamptz` values are UTC. Text is UTF-8.
 
+
+> **Superseded in part (2026-12-01):** the schema was redesigned to be yoga-centric and PostgreSQL-only (ARCHITECTURE ADR-015 to ADR-018). The current tables are in [SCHEMA.md](SCHEMA.md). This file is kept as the record of the earlier design.
 ---
 
 ## 1. ENUM types and allowed values

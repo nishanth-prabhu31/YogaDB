@@ -1,0 +1,2816 @@
+{
+ "_about": "Hand-written practices that are not rows of the Wikipedia table, plus small fixes to the Wikipedia rows. Descriptions are our own words. 'ayush' marks a practice described in the AYUSH Common Yoga Protocol (printed page numbers). 'texts' links a practice to a classical text; chapter-level references only where the exact verse is not recorded. Read by scripts/seed.py.",
+ "wiki_position_overrides": {
+  "anantasana": "side-lying",
+  "ashtanga-namaskara": "prone",
+  "bhairavasana": "supine",
+  "bhekasana": "prone",
+  "bhujangasana": "prone",
+  "chaturanga-dandasana": "prone",
+  "dhanurasana": "prone",
+  "jathara-parivartanasana": "supine",
+  "makarasana": "prone",
+  "matsyasana": "supine",
+  "shalabhasana": "prone",
+  "shavasana": "supine",
+  "supta-padangusthasana": "supine",
+  "urdhva-mukha-shvanasana": "prone",
+  "yoganidrasana": "supine"
+ },
+ "wiki_skip": [
+  "surya-namaskar"
+ ],
+ "wiki_parent": {
+  "karnapidasana": "halasana"
+ },
+ "wiki_extra_categories": {
+  "shavasana": [
+   "relaxation"
+  ],
+  "makarasana": [
+   "relaxation"
+  ],
+  "balasana": [
+   "relaxation"
+  ]
+ },
+ "wiki_extra_aliases": {
+  "uttanasana": [
+   "Pada-Hastasana",
+   "Padahastasana",
+   "Hands-to-Feet Posture"
+  ],
+  "baddha-konasana": [
+   "Bhadrasana (AYUSH)"
+  ],
+  "setu-bandha-sarvangasana": [
+   "Setubandhasana",
+   "Catuspadasana",
+   "Bridge"
+  ],
+  "shavasana": [
+   "Savasana",
+   "Sivasana"
+  ],
+  "ushtrasana": [
+   "Ustrasana",
+   "Camel Posture"
+  ],
+  "shalabhasana": [
+   "Salabhasana"
+  ],
+  "vrikshasana": [
+   "Vrksasana",
+   "Vrikshasana"
+  ],
+  "adho-mukha-shvanasana": [
+   "Adho Mukha Svanasana",
+   "Parvatasana"
+  ],
+  "adho-mukha-vrikshasana": [
+   "Adho Mukha Vrksasana"
+  ],
+  "parshvottanasana": [
+   "Parsvottanasana",
+   "Pyramid"
+  ],
+  "vasishtasana": [
+   "Vasisthasana"
+  ],
+  "viparita-virabhadrasana": [
+   "Parsva Virabhadrasana"
+  ],
+  "sarvangasana": [
+   "Salamba Sarvangasana",
+   "Shoulder Stand"
+  ],
+  "upavishta-konasana": [
+   "Upavistha Konasana"
+  ],
+  "bidalasana": [
+   "Marjaryasana"
+  ],
+  "urdhva-mukha-shvanasana": [
+   "Urdhva Mukha Svanasana"
+  ],
+  "shirshasana": [
+   "Sirsasana",
+   "Salamba Shirshasana",
+   "Salamba Sirsasana"
+  ],
+  "anjaneyasana": [
+   "Low Lunge"
+  ]
+ },
+ "practices": [
+  {
+   "slug": "ardha-chakrasana",
+   "name_en": "Half Wheel",
+   "name_sa": "Ardha Chakrasana",
+   "devanagari": "अर्धचक्रासन",
+   "type": "asana",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "standing",
+    "backbend"
+   ],
+   "subtype": {
+    "position": "standing",
+    "hold_seconds": 30
+   },
+   "description": "A standing backbend: hands support the waist and the body bends back from the lower back, so the body traces half a wheel. AYUSH notes it differs from the classical Chakrasana.",
+   "ayush": "p. 23"
+  },
+  {
+   "slug": "sasakasana",
+   "name_en": "Hare",
+   "name_sa": "Shashakasana",
+   "devanagari": "शशकासन",
+   "type": "asana",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "kneeling",
+    "forward bend"
+   ],
+   "subtype": {
+    "position": "kneeling",
+    "hold_seconds": 30
+   },
+   "aliases": [
+    "Sasakasana"
+   ],
+   "description": "From kneeling with the knees apart, the trunk folds forward with the arms stretched ahead until the chin rests on the floor.",
+   "ayush": "p. 29"
+  },
+  {
+   "slug": "uttana-mandukasana",
+   "name_en": "Stretched-up Frog",
+   "name_sa": "Uttana Mandukasana",
+   "devanagari": "उत्तानमण्डूकासन",
+   "type": "asana",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 2,
+   "categories": [
+    "kneeling"
+   ],
+   "subtype": {
+    "position": "kneeling",
+    "hold_seconds": 30
+   },
+   "description": "Kneeling with the knees wide and big toes touching, each hand reaches behind the head to rest on the opposite shoulder blade.",
+   "ayush": "p. 30",
+   "texts": [
+    {
+     "abbrev": "GhS",
+     "verse_ref": "2.35"
+    }
+   ]
+  },
+  {
+   "slug": "uttanapadasana",
+   "name_en": "Raised Feet",
+   "name_sa": "Uttanapadasana",
+   "devanagari": "उत्तानपादासन",
+   "type": "asana",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "supine"
+   ],
+   "subtype": {
+    "position": "supine",
+    "hold_seconds": 30
+   },
+   "description": "Lying on the back, both straight legs are raised together to about 30 degrees and held there.",
+   "ayush": "p. 36"
+  },
+  {
+   "slug": "pavanamuktasana",
+   "name_en": "Wind-Releasing",
+   "name_sa": "Pavanamuktasana",
+   "devanagari": "पवनमुक्तासन",
+   "type": "asana",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "supine",
+    "forward bend"
+   ],
+   "subtype": {
+    "position": "supine",
+    "hold_seconds": 30
+   },
+   "description": "Lying on the back, the knees are hugged to the chest and the head lifts so the chin or nose comes towards the knees.",
+   "ayush": "p. 38"
+  },
+  {
+   "slug": "ardha-ushtrasana",
+   "name_en": "Half Camel",
+   "name_sa": "Ardha Ushtrasana",
+   "devanagari": "अर्धउष्ट्रासन",
+   "type": "asana",
+   "parent": "ushtrasana",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "kneeling",
+    "backbend"
+   ],
+   "subtype": {
+    "position": "kneeling",
+    "hold_seconds": 30
+   },
+   "aliases": [
+    "Ardha Ustrasana"
+   ],
+   "description": "The first stage of the camel pose: standing on the knees with hands on the hips, the trunk bends back only as far as is comfortable.",
+   "ayush": "p. 27"
+  },
+  {
+   "slug": "ardha-halasana",
+   "name_en": "Half Plough",
+   "name_sa": "Ardha Halasana",
+   "devanagari": "अर्धहलासन",
+   "type": "asana",
+   "parent": "halasana",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "supine"
+   ],
+   "subtype": {
+    "position": "supine",
+    "hold_seconds": 30
+   },
+   "description": "Lying on the back, both straight legs are raised to 90 degrees, so the body makes half the shape of a plough.",
+   "ayush": "p. 37"
+  },
+  {
+   "slug": "saral-bhujangasana",
+   "name_en": "Easy Cobra",
+   "name_sa": "Saral Bhujangasana",
+   "devanagari": "सरलभुजङ्गासन",
+   "type": "asana",
+   "parent": "bhujangasana",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "prone",
+    "backbend"
+   ],
+   "subtype": {
+    "position": "prone",
+    "hold_seconds": 30
+   },
+   "description": "A gentle cobra: lying on the stomach with forearms and elbows on the floor, the head and chest lift up to the navel region.",
+   "ayush": "p. 33"
+  },
+  {
+   "slug": "vakrasana",
+   "name_en": "Spinal Twist",
+   "name_sa": "Vakrasana",
+   "devanagari": "वक्रासन",
+   "type": "asana",
+   "parent": "matsyendrasana",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "sitting",
+    "twist"
+   ],
+   "subtype": {
+    "position": "sitting",
+    "hold_seconds": 30
+   },
+   "description": "A seated twist and an easier form of Matsyendrasana: one knee is bent, the opposite arm wraps it, and the trunk turns towards the bent leg.",
+   "ayush": "p. 31"
+  },
+  {
+   "slug": "pranamasana",
+   "name_en": "Prayer Pose",
+   "name_sa": "Pranamasana",
+   "devanagari": "प्रणामासन",
+   "type": "asana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "standing"
+   ],
+   "subtype": {
+    "position": "standing",
+    "hold_seconds": 10
+   },
+   "description": "Standing upright with the palms joined in front of the chest; the first and last position of the sun salutation."
+  },
+  {
+   "slug": "hasta-uttanasana",
+   "name_en": "Raised Arms Pose",
+   "name_sa": "Hasta Uttanasana",
+   "devanagari": "हस्तउत्तानासन",
+   "type": "asana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "standing",
+    "backbend"
+   ],
+   "subtype": {
+    "position": "standing",
+    "hold_seconds": 10
+   },
+   "description": "Standing with both arms raised overhead and a gentle arch back through the upper body."
+  },
+  {
+   "slug": "ashwa-sanchalanasana",
+   "name_en": "Equestrian Pose",
+   "name_sa": "Ashwa Sanchalanasana",
+   "devanagari": "अश्वसञ्चलनासन",
+   "type": "asana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "standing",
+    "backbend"
+   ],
+   "subtype": {
+    "position": "standing",
+    "hold_seconds": 10
+   },
+   "description": "A low lunge with one leg stretched back, the knee down and the hands on the floor beside the front foot."
+  },
+  {
+   "slug": "bitilasana",
+   "name_en": "Cow",
+   "name_sa": "Bitilasana",
+   "type": "asana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "kneeling",
+    "backbend"
+   ],
+   "subtype": {
+    "position": "kneeling",
+    "hold_seconds": 10
+   },
+   "description": "On hands and knees, the belly drops and the chest and tailbone lift; usually paired with the cat pose.",
+   "yoga_api_id": 8
+  },
+  {
+   "slug": "alanasana",
+   "name_en": "Crescent Lunge",
+   "name_sa": "Alanasana",
+   "type": "asana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 2,
+   "categories": [
+    "standing"
+   ],
+   "subtype": {
+    "position": "standing",
+    "hold_seconds": 30
+   },
+   "description": "A high lunge with the back knee lifted and the arms reaching up.",
+   "yoga_api_id": 12
+  },
+  {
+   "slug": "phalakasana",
+   "name_en": "Plank",
+   "name_sa": "Phalakasana",
+   "devanagari": "फलकासन",
+   "type": "asana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "prone"
+   ],
+   "subtype": {
+    "position": "prone",
+    "hold_seconds": 30
+   },
+   "description": "The body held in one straight line on straight arms and the toes, like the top of a push-up.",
+   "yoga_api_id": 26
+  },
+  {
+   "slug": "camatkarasana",
+   "name_en": "Wild Thing",
+   "name_sa": "Camatkarasana",
+   "type": "asana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 2,
+   "categories": [
+    "backbend",
+    "balancing"
+   ],
+   "subtype": {
+    "position": "balancing",
+    "hold_seconds": 20
+   },
+   "description": "From side plank, the top foot steps behind and the hips lift into an open backbend with the free arm reaching overhead.",
+   "yoga_api_id": 48
+  },
+  {
+   "slug": "ardha-pincha-mayurasana",
+   "name_en": "Dolphin",
+   "name_sa": "Ardha Pincha Mayurasana",
+   "type": "asana",
+   "parent": "pincha-mayurasana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 2,
+   "categories": [
+    "forward bend"
+   ],
+   "subtype": {
+    "position": "standing",
+    "hold_seconds": 30
+   },
+   "description": "Like downward dog but resting on the forearms; a preparation for the forearm balance.",
+   "yoga_api_id": 14
+  },
+  {
+   "slug": "utthita-parshvakonasana",
+   "name_en": "Extended Side Angle",
+   "name_sa": "Utthita Parshvakonasana",
+   "type": "asana",
+   "parent": "parshvakonasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 2,
+   "categories": [
+    "standing"
+   ],
+   "subtype": {
+    "position": "standing",
+    "hold_seconds": 30
+   },
+   "aliases": [
+    "Utthita Parsvakonasana"
+   ],
+   "description": "From a wide stance with the front knee bent, the trunk leans over the front thigh and the top arm extends over the ear.",
+   "yoga_api_id": 18
+  },
+  {
+   "slug": "ardha-navasana",
+   "name_en": "Half Boat",
+   "name_sa": "Ardha Navasana",
+   "type": "asana",
+   "parent": "navasana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 2,
+   "categories": [
+    "sitting"
+   ],
+   "subtype": {
+    "position": "sitting",
+    "hold_seconds": 20
+   },
+   "description": "The boat pose held lower, with the trunk and legs closer to the floor, which works the abdomen harder.",
+   "yoga_api_id": 2
+  },
+  {
+   "slug": "ardha-matsyendrasana",
+   "name_en": "Half Lord of the Fishes",
+   "name_sa": "Ardha Matsyendrasana",
+   "devanagari": "अर्धमत्स्येन्द्रासन",
+   "type": "asana",
+   "parent": "matsyendrasana",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 2,
+   "categories": [
+    "sitting",
+    "twist"
+   ],
+   "subtype": {
+    "position": "sitting",
+    "hold_seconds": 30
+   },
+   "description": "A seated twist with one leg folded under and the other foot crossed over the knee, the trunk turning towards the raised knee.",
+   "yoga_api_id": 32
+  },
+  {
+   "slug": "eka-pada-rajakapotasana",
+   "name_en": "One-legged King Pigeon",
+   "name_sa": "Eka Pada Rajakapotasana",
+   "type": "asana",
+   "parent": "rajakapotasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 3,
+   "categories": [
+    "sitting",
+    "backbend"
+   ],
+   "subtype": {
+    "position": "sitting",
+    "hold_seconds": 20
+   },
+   "description": "With one leg folded in front and the other stretched back, the chest lifts into a backbend, in the advanced form with the back foot held overhead.",
+   "yoga_api_id": 25
+  },
+  {
+   "slug": "salamba-bhujangasana",
+   "name_en": "Sphinx",
+   "name_sa": "Salamba Bhujangasana",
+   "type": "asana",
+   "parent": "bhujangasana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "prone",
+    "backbend"
+   ],
+   "subtype": {
+    "position": "prone",
+    "hold_seconds": 30
+   },
+   "description": "A supported cobra resting on the forearms, giving a mild backbend.",
+   "yoga_api_id": 35
+  },
+  {
+   "slug": "ardha-padmasana",
+   "name_en": "Half Lotus",
+   "name_sa": "Ardha Padmasana",
+   "devanagari": "अर्धपद्मासन",
+   "type": "asana",
+   "parent": "padmasana",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 1,
+   "categories": [
+    "sitting",
+    "meditative"
+   ],
+   "subtype": {
+    "position": "sitting"
+   },
+   "description": "A cross-legged seat with only one foot resting on the opposite thigh; an easier form of the lotus."
+  },
+  {
+   "slug": "baddha-padmasana",
+   "name_en": "Bound Lotus",
+   "name_sa": "Baddha Padmasana",
+   "devanagari": "बद्धपद्मासन",
+   "type": "asana",
+   "parent": "padmasana",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "sitting",
+    "meditative"
+   ],
+   "subtype": {
+    "position": "sitting",
+    "hold_seconds": 30
+   },
+   "description": "The lotus with the arms crossed behind the back, each hand holding the big toe of the opposite foot.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 1"
+    }
+   ]
+  },
+  {
+   "slug": "eka-pada-shirshasana",
+   "name_en": "One-legged Headstand",
+   "name_sa": "Eka Pada Shirshasana",
+   "type": "asana",
+   "parent": "shirshasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 3,
+   "categories": [
+    "inversion"
+   ],
+   "subtype": {
+    "position": "inverted",
+    "hold_seconds": 20
+   },
+   "description": "From the headstand, one leg lowers towards the floor while the other stays upright. Named on the Wikipedia list as an example of the Eka affix."
+  },
+  {
+   "slug": "parshva-shirshasana",
+   "name_en": "Revolved Headstand",
+   "name_sa": "Parshva Shirshasana",
+   "type": "asana",
+   "parent": "shirshasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 3,
+   "categories": [
+    "inversion",
+    "twist"
+   ],
+   "subtype": {
+    "position": "inverted",
+    "hold_seconds": 20
+   },
+   "description": "In the headstand the hips and legs turn to one side while the head and arms stay still."
+  },
+  {
+   "slug": "niralamba-sarvangasana",
+   "name_en": "Unsupported Shoulderstand",
+   "name_sa": "Niralamba Sarvangasana",
+   "type": "asana",
+   "parent": "sarvangasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 3,
+   "categories": [
+    "inversion"
+   ],
+   "subtype": {
+    "position": "inverted",
+    "hold_seconds": 20
+   },
+   "description": "The shoulderstand held with the arms off the back, resting along the floor or beside the legs."
+  },
+  {
+   "slug": "eka-pada-sarvangasana",
+   "name_en": "One-legged Shoulderstand",
+   "name_sa": "Eka Pada Sarvangasana",
+   "type": "asana",
+   "parent": "sarvangasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 3,
+   "categories": [
+    "inversion"
+   ],
+   "subtype": {
+    "position": "inverted",
+    "hold_seconds": 20
+   },
+   "description": "From the shoulderstand, one leg lowers towards the floor behind the head while the other stays vertical."
+  },
+  {
+   "slug": "parivritta-trikonasana",
+   "name_en": "Revolved Triangle",
+   "name_sa": "Parivritta Trikonasana",
+   "devanagari": "परिवृत्तत्रिकोणासन",
+   "type": "asana",
+   "parent": "trikonasana",
+   "tradition": "Krishnamacharya lineage",
+   "difficulty": 2,
+   "categories": [
+    "standing",
+    "twist"
+   ],
+   "subtype": {
+    "position": "standing",
+    "hold_seconds": 30
+   },
+   "aliases": [
+    "Parivrtta Trikonasana",
+    "Reverse Triangle"
+   ],
+   "description": "The triangle with the trunk turned the other way: the opposite hand reaches the front foot and the chest opens towards the back. Named on the Wikipedia list as the Parivritta affix example."
+  },
+  {
+   "slug": "parivritta-parshvakonasana",
+   "name_en": "Revolved Side Angle",
+   "name_sa": "Parivritta Parshvakonasana",
+   "type": "asana",
+   "parent": "parshvakonasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 2,
+   "categories": [
+    "standing",
+    "twist"
+   ],
+   "subtype": {
+    "position": "standing",
+    "hold_seconds": 30
+   },
+   "aliases": [
+    "Parivrtta Parsvakonasana"
+   ],
+   "description": "A lunge with the trunk twisted so the opposite elbow or hand reaches outside the front knee."
+  },
+  {
+   "slug": "parivritta-ardha-chandrasana",
+   "name_en": "Revolved Half Moon",
+   "name_sa": "Parivritta Ardha Chandrasana",
+   "type": "asana",
+   "parent": "ardha-chandrasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 3,
+   "categories": [
+    "standing",
+    "balancing",
+    "twist"
+   ],
+   "subtype": {
+    "position": "balancing",
+    "hold_seconds": 20
+   },
+   "description": "Balancing on one leg with the other leg raised behind, the trunk twists so the opposite hand touches the floor."
+  },
+  {
+   "slug": "ardha-shalabhasana",
+   "name_en": "Half Locust",
+   "name_sa": "Ardha Shalabhasana",
+   "type": "asana",
+   "parent": "shalabhasana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "prone",
+    "backbend"
+   ],
+   "subtype": {
+    "position": "prone",
+    "hold_seconds": 20
+   },
+   "aliases": [
+    "Ardha Salabhasana"
+   ],
+   "description": "Lying on the stomach, one straight leg lifts at a time instead of both together."
+  },
+  {
+   "slug": "paripurna-matsyendrasana",
+   "name_en": "Full Lord of the Fishes",
+   "name_sa": "Paripurna Matsyendrasana",
+   "type": "asana",
+   "parent": "matsyendrasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 3,
+   "categories": [
+    "sitting",
+    "twist"
+   ],
+   "subtype": {
+    "position": "sitting",
+    "hold_seconds": 20
+   },
+   "description": "The full seated twist with one foot in half lotus at the hip and the other foot crossed over, the trunk turned fully."
+  },
+  {
+   "slug": "eka-pada-urdhva-dhanurasana",
+   "name_en": "One-legged Wheel",
+   "name_sa": "Eka Pada Urdhva Dhanurasana",
+   "type": "asana",
+   "parent": "urdhva-dhanurasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 3,
+   "categories": [
+    "inversion",
+    "backbend"
+   ],
+   "subtype": {
+    "position": "inverted",
+    "hold_seconds": 10
+   },
+   "description": "From the full wheel, one leg lifts straight up towards the ceiling."
+  },
+  {
+   "slug": "supta-virasana",
+   "name_en": "Reclining Hero",
+   "name_sa": "Supta Virasana",
+   "devanagari": "सुप्तवीरासन",
+   "type": "asana",
+   "parent": "virasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 2,
+   "categories": [
+    "supine",
+    "backbend"
+   ],
+   "subtype": {
+    "position": "supine",
+    "hold_seconds": 60
+   },
+   "description": "From the hero seat, the back lowers to the floor between the heels. Named on the Wikipedia list as the Supta affix example."
+  },
+  {
+   "slug": "supta-baddha-konasana",
+   "name_en": "Reclining Bound Angle",
+   "name_sa": "Supta Baddha Konasana",
+   "type": "asana",
+   "parent": "baddha-konasana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "supine",
+    "relaxation"
+   ],
+   "subtype": {
+    "position": "supine",
+    "hold_seconds": 120
+   },
+   "description": "Lying on the back with the soles of the feet together and the knees falling open."
+  },
+  {
+   "slug": "parivritta-janu-shirshasana",
+   "name_en": "Revolved Head-to-Knee",
+   "name_sa": "Parivritta Janu Shirshasana",
+   "type": "asana",
+   "parent": "janusirsasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 2,
+   "categories": [
+    "sitting",
+    "twist",
+    "forward bend"
+   ],
+   "subtype": {
+    "position": "sitting",
+    "hold_seconds": 30
+   },
+   "description": "Seated with one leg straight and one bent, the trunk bends sideways over the straight leg and turns the chest up."
+  },
+  {
+   "slug": "parivritta-utkatasana",
+   "name_en": "Revolved Chair",
+   "name_sa": "Parivritta Utkatasana",
+   "type": "asana",
+   "parent": "utkatasana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 2,
+   "categories": [
+    "standing",
+    "twist"
+   ],
+   "subtype": {
+    "position": "standing",
+    "hold_seconds": 20
+   },
+   "description": "In the chair pose, the palms join and the trunk twists so one elbow rests outside the opposite knee."
+  },
+  {
+   "slug": "ardha-uttanasana",
+   "name_en": "Half Standing Forward Bend",
+   "name_sa": "Ardha Uttanasana",
+   "type": "asana",
+   "parent": "uttanasana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "standing",
+    "forward bend"
+   ],
+   "subtype": {
+    "position": "standing",
+    "hold_seconds": 10
+   },
+   "description": "From the standing forward bend, the back lengthens to flat with the hands on the shins."
+  },
+  {
+   "slug": "parshva-bakasana",
+   "name_en": "Side Crane",
+   "name_sa": "Parshva Bakasana",
+   "type": "asana",
+   "parent": "bakasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 3,
+   "categories": [
+    "balancing",
+    "twist"
+   ],
+   "subtype": {
+    "position": "balancing",
+    "hold_seconds": 10
+   },
+   "description": "An arm balance with both knees stacked on one upper arm after a twist. Named on the Wikipedia list as the Parshva affix example."
+  },
+  {
+   "slug": "dvi-pada-kaundinyasana",
+   "name_en": "Two-legged Kaundinya's Pose",
+   "name_sa": "Dvi Pada Kaundinyasana",
+   "type": "asana",
+   "parent": "kaundinyasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 3,
+   "categories": [
+    "balancing",
+    "twist"
+   ],
+   "subtype": {
+    "position": "balancing",
+    "hold_seconds": 10
+   },
+   "description": "An arm balance with both legs extended to one side, resting on one upper arm. Named on the Wikipedia list as the Dvi affix example."
+  },
+  {
+   "slug": "eka-pada-kaundinyasana",
+   "name_en": "One-legged Kaundinya's Pose",
+   "name_sa": "Eka Pada Kaundinyasana",
+   "type": "asana",
+   "parent": "kaundinyasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 3,
+   "categories": [
+    "balancing",
+    "twist"
+   ],
+   "subtype": {
+    "position": "balancing",
+    "hold_seconds": 10
+   },
+   "description": "An arm balance with one leg stretched forward over an arm and the other stretched back."
+  },
+  {
+   "slug": "uttana-kurmasana",
+   "name_en": "Upturned Tortoise",
+   "name_sa": "Uttana Kurmasana",
+   "devanagari": "उत्तानकूर्मासन",
+   "type": "asana",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "supine"
+   ],
+   "subtype": {
+    "position": "supine",
+    "hold_seconds": 20
+   },
+   "description": "From the cockerel pose, the hands hold the back of the neck and the body rolls back to lie like an upturned tortoise. One of the fifteen poses of the Hatha Yoga Pradipika.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 1"
+    }
+   ]
+  },
+  {
+   "slug": "purvottanasana",
+   "name_en": "Upward Plank",
+   "name_sa": "Purvottanasana",
+   "devanagari": "पूर्वोत्तानासन",
+   "type": "asana",
+   "tradition": null,
+   "difficulty": 2,
+   "categories": [
+    "supine",
+    "backbend"
+   ],
+   "subtype": {
+    "position": "supine",
+    "hold_seconds": 20
+   },
+   "description": "Sitting with the legs straight and the hands behind, the hips lift until the body forms a straight upward slope, chest open."
+  },
+  {
+   "slug": "supta-matsyendrasana",
+   "name_en": "Supine Twist",
+   "name_sa": "Supta Matsyendrasana",
+   "type": "asana",
+   "parent": "matsyendrasana",
+   "tradition": null,
+   "difficulty": 1,
+   "categories": [
+    "supine",
+    "twist",
+    "relaxation"
+   ],
+   "subtype": {
+    "position": "supine",
+    "hold_seconds": 60
+   },
+   "description": "Lying on the back, one bent knee is drawn across the body to the floor while the shoulders stay down."
+  },
+  {
+   "slug": "eka-pada-adho-mukha-shvanasana",
+   "name_en": "Three-legged Dog",
+   "name_sa": "Eka Pada Adho Mukha Shvanasana",
+   "type": "asana",
+   "parent": "adho-mukha-shvanasana",
+   "tradition": null,
+   "difficulty": 2,
+   "categories": [
+    "forward bend"
+   ],
+   "subtype": {
+    "position": "standing",
+    "hold_seconds": 15
+   },
+   "aliases": [
+    "Eka Pada Adho Mukha Svanasana"
+   ],
+   "description": "Downward-facing dog with one straight leg lifted high behind."
+  },
+  {
+   "slug": "ardha-bhekasana",
+   "name_en": "Half Frog",
+   "name_sa": "Ardha Bhekasana",
+   "type": "asana",
+   "parent": "bhekasana",
+   "tradition": null,
+   "difficulty": 2,
+   "categories": [
+    "prone",
+    "backbend"
+   ],
+   "subtype": {
+    "position": "prone",
+    "hold_seconds": 20
+   },
+   "description": "Lying on the stomach, propped on one forearm, one knee bends and the hand presses that foot towards the hip."
+  },
+  {
+   "slug": "yoga-mudra",
+   "name_en": "Gesture of Union",
+   "name_sa": "Yoga Mudra",
+   "devanagari": "योगमुद्रा",
+   "type": "mudra",
+   "tradition": null,
+   "difficulty": 2,
+   "categories": [
+    "sitting",
+    "forward bend"
+   ],
+   "subtype": {
+    "mudra_group": "kaya"
+   },
+   "aliases": [
+    "Yoga Mudrasana"
+   ],
+   "description": "Seated in lotus with the hands clasped behind the back, the trunk bends forward until the forehead nears the floor."
+  },
+  {
+   "slug": "nasikagra-drishti",
+   "name_en": "Nose-tip Gazing",
+   "name_sa": "Nasikagra Drishti",
+   "type": "mudra",
+   "tradition": null,
+   "difficulty": 1,
+   "categories": [
+    "meditative"
+   ],
+   "subtype": {
+    "mudra_group": "mana"
+   },
+   "aliases": [
+    "Agochari Mudra"
+   ],
+   "description": "The eyes look gently at the tip of the nose."
+  },
+  {
+   "slug": "bhoochari-mudra",
+   "name_en": "Gazing into Nothingness",
+   "name_sa": "Bhoochari Mudra",
+   "type": "mudra",
+   "tradition": null,
+   "difficulty": 1,
+   "categories": [
+    "meditative"
+   ],
+   "subtype": {
+    "mudra_group": "mana"
+   },
+   "description": "The eyes gaze at the thumb held just under the nose, then keep gazing at that same point after the hand is lowered."
+  },
+  {
+   "slug": "unmani-mudra",
+   "name_en": "Attitude of No-mind",
+   "name_sa": "Unmani Mudra",
+   "type": "mudra",
+   "tradition": null,
+   "difficulty": 1,
+   "categories": [
+    "meditative"
+   ],
+   "subtype": {
+    "mudra_group": "mana"
+   },
+   "description": "With the eyes open at first, they close slowly on each out-breath while attention moves down the spine."
+  },
+  {
+   "slug": "akashi-mudra",
+   "name_en": "Awareness of Inner Space",
+   "name_sa": "Akashi Mudra",
+   "type": "mudra",
+   "tradition": null,
+   "difficulty": 2,
+   "categories": [
+    "meditative"
+   ],
+   "subtype": {
+    "mudra_group": "mana"
+   },
+   "description": "The head tilts back a little and the eyes gaze towards the eyebrow centre, with slow throat breathing."
+  },
+  {
+   "slug": "bhujangini-mudra",
+   "name_en": "Cobra Breathing",
+   "name_sa": "Bhujangini Mudra",
+   "type": "mudra",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 2,
+   "categories": [
+    "breathing"
+   ],
+   "subtype": {
+    "mudra_group": "mana"
+   },
+   "description": "Air is gulped through the mouth into the stomach, like a snake drinking, and then let out.",
+   "texts": [
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 3"
+    }
+   ]
+  },
+  {
+   "slug": "sahajoli-mudra",
+   "name_en": "Spontaneous Psychic Gesture",
+   "name_sa": "Sahajoli Mudra",
+   "type": "mudra",
+   "parent": "vajroli-mudra",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 2,
+   "categories": [
+    "energy lock"
+   ],
+   "subtype": {
+    "mudra_group": "adhara"
+   },
+   "description": "The form of the urinary-muscle contraction (Vajroli) described for women.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 3"
+    }
+   ]
+  },
+  {
+   "slug": "nadi-shodhana",
+   "name_en": "Alternate Nostril Breathing",
+   "name_sa": "Nadi Shodhana",
+   "devanagari": "नाडीशोधन",
+   "type": "pranayama",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "breathing"
+   ],
+   "subtype": {
+    "breath_ratio": "1:2",
+    "rounds": 5,
+    "uses_kumbhaka": false
+   },
+   "aliases": [
+    "Anuloma Viloma",
+    "Nadi Sodhana"
+   ],
+   "description": "Breathing in through one nostril and out through the other, switching sides each time, with the right hand closing the nostrils. Beginners keep the in- and out-breath equal before moving towards a 1:2 ratio.",
+   "ayush": "p. 42",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    }
+   ]
+  },
+  {
+   "slug": "sitali",
+   "name_en": "Cooling Breath",
+   "name_sa": "Sitali",
+   "devanagari": "शीतली",
+   "type": "pranayama",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "breathing"
+   ],
+   "subtype": {
+    "rounds": 5,
+    "uses_kumbhaka": false
+   },
+   "aliases": [
+    "Sheetali",
+    "Shitali"
+   ],
+   "description": "Breathing in through the tongue rolled into a tube, then closing the mouth and breathing out through the nose.",
+   "ayush": "p. 44",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    }
+   ]
+  },
+  {
+   "slug": "bhramari",
+   "name_en": "Humming Bee Breath",
+   "name_sa": "Bhramari",
+   "devanagari": "भ्रामरी",
+   "type": "pranayama",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "breathing",
+    "meditative"
+   ],
+   "subtype": {
+    "rounds": 5,
+    "uses_kumbhaka": false
+   },
+   "description": "A slow out-breath made with a steady humming sound like a bee, with the eyes closed; in the second form the fingers close the eyes, nose sides, mouth and ears.",
+   "ayush": "p. 46",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    }
+   ]
+  },
+  {
+   "slug": "ujjayi",
+   "name_en": "Victorious Breath",
+   "name_sa": "Ujjayi",
+   "devanagari": "उज्जायी",
+   "type": "pranayama",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 1,
+   "categories": [
+    "breathing"
+   ],
+   "subtype": {
+    "uses_kumbhaka": true
+   },
+   "description": "Slow breathing through the nose with the throat slightly narrowed, which gives a soft hissing sound; one of the eight classical breath retentions.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 5"
+    }
+   ]
+  },
+  {
+   "slug": "surya-bhedana",
+   "name_en": "Right Nostril Breathing",
+   "name_sa": "Surya Bhedana",
+   "devanagari": "सूर्यभेदन",
+   "type": "pranayama",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 2,
+   "categories": [
+    "breathing"
+   ],
+   "subtype": {
+    "uses_kumbhaka": true
+   },
+   "description": "Breathing in through the right nostril only and out through the left; one of the eight classical breath retentions.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 5"
+    }
+   ]
+  },
+  {
+   "slug": "chandra-bhedana",
+   "name_en": "Left Nostril Breathing",
+   "name_sa": "Chandra Bhedana",
+   "devanagari": "चन्द्रभेदन",
+   "type": "pranayama",
+   "tradition": "Modern postural yoga",
+   "difficulty": 2,
+   "categories": [
+    "breathing"
+   ],
+   "subtype": {
+    "uses_kumbhaka": false
+   },
+   "description": "The mirror image of right nostril breathing: in through the left nostril and out through the right."
+  },
+  {
+   "slug": "sitkari",
+   "name_en": "Hissing Breath",
+   "name_sa": "Sitkari",
+   "devanagari": "सीत्कारी",
+   "type": "pranayama",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 1,
+   "categories": [
+    "breathing"
+   ],
+   "subtype": {
+    "uses_kumbhaka": true
+   },
+   "description": "Breathing in through the teeth with a hissing sound and out through the nose; one of the eight classical breath retentions.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    }
+   ]
+  },
+  {
+   "slug": "bhastrika",
+   "name_en": "Bellows Breath",
+   "name_sa": "Bhastrika",
+   "devanagari": "भस्त्रिका",
+   "type": "pranayama",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "breathing"
+   ],
+   "subtype": {
+    "uses_kumbhaka": true
+   },
+   "description": "Rapid, forceful breathing both in and out, like a blacksmith's bellows; one of the eight classical breath retentions.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 5"
+    }
+   ]
+  },
+  {
+   "slug": "murchha",
+   "name_en": "Swooning Breath",
+   "name_sa": "Murchha",
+   "devanagari": "मूर्छा",
+   "type": "pranayama",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "breathing"
+   ],
+   "subtype": {
+    "uses_kumbhaka": true
+   },
+   "description": "A long breath retention held with the chin lock; one of the eight classical breath retentions.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 5"
+    }
+   ]
+  },
+  {
+   "slug": "plavini",
+   "name_en": "Floating Breath",
+   "name_sa": "Plavini",
+   "devanagari": "प्लाविनी",
+   "type": "pranayama",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "breathing"
+   ],
+   "subtype": {
+    "uses_kumbhaka": true
+   },
+   "description": "Filling the stomach with air before holding the breath; one of the eight classical breath retentions.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    }
+   ]
+  },
+  {
+   "slug": "kapalabhati",
+   "name_en": "Skull-Shining Breath",
+   "name_sa": "Kapalabhati",
+   "devanagari": "कपालभाति",
+   "type": "kriya",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 2,
+   "categories": [
+    "cleansing",
+    "breathing"
+   ],
+   "subtype": {
+    "shatkarma": "kapalabhati",
+    "cleanses": "frontal sinuses and upper airways"
+   },
+   "aliases": [
+    "Vatakrama Kapalabhati"
+   ],
+   "description": "Quick, forceful out-breaths made by pulling in the abdomen, each followed by a passive in-breath. AYUSH suggests beginners start with 3 rounds of 20 breaths.",
+   "ayush": "p. 40",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 1"
+    }
+   ]
+  },
+  {
+   "slug": "vyutkrama-kapalabhati",
+   "name_en": "Nasal Water Cleansing (Vyutkrama)",
+   "name_sa": "Vyutkrama Kapalabhati",
+   "type": "kriya",
+   "parent": "kapalabhati",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "kapalabhati",
+    "cleanses": "nasal passages"
+   },
+   "description": "Water drawn in through the nose and let out through the mouth.",
+   "texts": [
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 1"
+    }
+   ]
+  },
+  {
+   "slug": "sheetkrama-kapalabhati",
+   "name_en": "Mouth-to-Nose Water Cleansing (Sheetkrama)",
+   "name_sa": "Sheetkrama Kapalabhati",
+   "type": "kriya",
+   "parent": "kapalabhati",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "kapalabhati",
+    "cleanses": "nasal passages"
+   },
+   "description": "Water taken in through the mouth and let out through the nose.",
+   "texts": [
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 1"
+    }
+   ]
+  },
+  {
+   "slug": "neti",
+   "name_en": "Nasal Cleansing",
+   "name_sa": "Neti",
+   "devanagari": "नेति",
+   "type": "kriya",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 2,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "neti",
+    "cleanses": "nasal passages"
+   },
+   "description": "The group of practices that clean the nose, one of the six classical cleansing acts.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 1"
+    }
+   ]
+  },
+  {
+   "slug": "jala-neti",
+   "name_en": "Water Nasal Cleansing",
+   "name_sa": "Jala Neti",
+   "devanagari": "जलनेति",
+   "type": "kriya",
+   "parent": "neti",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "neti",
+    "cleanses": "nasal passages"
+   },
+   "description": "Lukewarm salt water poured into one nostril from a small pot so that it flows out of the other."
+  },
+  {
+   "slug": "sutra-neti",
+   "name_en": "Thread Nasal Cleansing",
+   "name_sa": "Sutra Neti",
+   "devanagari": "सूत्रनेति",
+   "type": "kriya",
+   "parent": "neti",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "neti",
+    "cleanses": "nasal passages"
+   },
+   "description": "A soft thread or thin rubber tube passed in through the nose and out through the mouth.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    }
+   ]
+  },
+  {
+   "slug": "dhauti",
+   "name_en": "Internal Washing",
+   "name_sa": "Dhauti",
+   "devanagari": "धौति",
+   "type": "kriya",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "dhauti",
+    "cleanses": "digestive tract"
+   },
+   "description": "The group of practices that clean the digestive tract, one of the six classical cleansing acts.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 1"
+    }
+   ]
+  },
+  {
+   "slug": "vamana-dhauti",
+   "name_en": "Regurgitative Cleansing",
+   "name_sa": "Vamana Dhauti",
+   "type": "kriya",
+   "parent": "dhauti",
+   "tradition": "Modern postural yoga",
+   "difficulty": 3,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "dhauti",
+    "cleanses": "stomach"
+   },
+   "aliases": [
+    "Kunjal Kriya",
+    "Kunjal"
+   ],
+   "description": "Drinking several glasses of lukewarm salt water on an empty stomach and then bringing it back up."
+  },
+  {
+   "slug": "vastra-dhauti",
+   "name_en": "Cloth Cleansing",
+   "name_sa": "Vastra Dhauti",
+   "type": "kriya",
+   "parent": "dhauti",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "dhauti",
+    "cleanses": "stomach"
+   },
+   "description": "A long, thin strip of clean cloth swallowed slowly and then drawn back out.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    }
+   ]
+  },
+  {
+   "slug": "danda-dhauti",
+   "name_en": "Stick Cleansing",
+   "name_sa": "Danda Dhauti",
+   "type": "kriya",
+   "parent": "dhauti",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "dhauti",
+    "cleanses": "food pipe and stomach"
+   },
+   "description": "A soft stalk or tube passed into the food pipe to clean it.",
+   "texts": [
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 1"
+    }
+   ]
+  },
+  {
+   "slug": "varisara-dhauti",
+   "name_en": "Water Intestinal Wash",
+   "name_sa": "Varisara Dhauti",
+   "type": "kriya",
+   "parent": "dhauti",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "dhauti",
+    "cleanses": "whole digestive tract"
+   },
+   "aliases": [
+    "Shankhaprakshalana"
+   ],
+   "description": "Drinking salt water in stages with a set of movements between, until the water passes through the whole gut.",
+   "texts": [
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 1"
+    }
+   ]
+  },
+  {
+   "slug": "agnisara",
+   "name_en": "Fire Wash",
+   "name_sa": "Agnisara",
+   "type": "kriya",
+   "parent": "dhauti",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 2,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "dhauti",
+    "cleanses": "abdominal organs"
+   },
+   "aliases": [
+    "Agnisara Dhauti",
+    "Agnisara Kriya"
+   ],
+   "description": "With the breath held out, the abdomen is pumped in and out many times.",
+   "texts": [
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 1"
+    }
+   ]
+  },
+  {
+   "slug": "basti",
+   "name_en": "Colon Cleansing",
+   "name_sa": "Basti",
+   "devanagari": "बस्ति",
+   "type": "kriya",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "basti",
+    "cleanses": "colon"
+   },
+   "description": "The group of practices that clean the large intestine, one of the six classical cleansing acts.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 1"
+    }
+   ]
+  },
+  {
+   "slug": "jala-basti",
+   "name_en": "Water Colon Cleansing",
+   "name_sa": "Jala Basti",
+   "type": "kriya",
+   "parent": "basti",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "basti",
+    "cleanses": "colon"
+   },
+   "description": "Water drawn up into the colon using abdominal control and then expelled.",
+   "texts": [
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 1"
+    }
+   ]
+  },
+  {
+   "slug": "sthala-basti",
+   "name_en": "Dry Colon Cleansing",
+   "name_sa": "Sthala Basti",
+   "type": "kriya",
+   "parent": "basti",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "basti",
+    "cleanses": "colon"
+   },
+   "description": "Air drawn into the colon using abdominal control instead of water.",
+   "texts": [
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 1"
+    }
+   ]
+  },
+  {
+   "slug": "nauli",
+   "name_en": "Abdominal Churning",
+   "name_sa": "Nauli",
+   "devanagari": "नौली",
+   "type": "kriya",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "nauli",
+    "cleanses": "abdominal organs"
+   },
+   "description": "Isolating the central abdominal muscles and rolling them from side to side; one of the six classical cleansing acts.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 1"
+    }
+   ]
+  },
+  {
+   "slug": "madhyama-nauli",
+   "name_en": "Central Abdominal Isolation",
+   "name_sa": "Madhyama Nauli",
+   "type": "kriya",
+   "parent": "nauli",
+   "tradition": "Modern postural yoga",
+   "difficulty": 3,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "nauli",
+    "cleanses": "abdominal organs"
+   },
+   "description": "Both central abdominal muscles pulled forward together in the middle of the belly."
+  },
+  {
+   "slug": "vama-nauli",
+   "name_en": "Left Abdominal Isolation",
+   "name_sa": "Vama Nauli",
+   "type": "kriya",
+   "parent": "nauli",
+   "tradition": "Modern postural yoga",
+   "difficulty": 3,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "nauli",
+    "cleanses": "abdominal organs"
+   },
+   "description": "Only the left central abdominal muscle is isolated."
+  },
+  {
+   "slug": "dakshina-nauli",
+   "name_en": "Right Abdominal Isolation",
+   "name_sa": "Dakshina Nauli",
+   "type": "kriya",
+   "parent": "nauli",
+   "tradition": "Modern postural yoga",
+   "difficulty": 3,
+   "categories": [
+    "cleansing"
+   ],
+   "subtype": {
+    "shatkarma": "nauli",
+    "cleanses": "abdominal organs"
+   },
+   "description": "Only the right central abdominal muscle is isolated."
+  },
+  {
+   "slug": "trataka",
+   "name_en": "Steady Gazing",
+   "name_sa": "Trataka",
+   "devanagari": "त्राटक",
+   "type": "kriya",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 1,
+   "categories": [
+    "cleansing",
+    "meditative"
+   ],
+   "subtype": {
+    "shatkarma": "trataka",
+    "cleanses": "eyes"
+   },
+   "description": "Gazing without blinking at a small point, such as a candle flame, until the eyes water; one of the six classical cleansing acts.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 2"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 1"
+    }
+   ]
+  },
+  {
+   "slug": "mula-bandha",
+   "name_en": "Root Lock",
+   "name_sa": "Mula Bandha",
+   "devanagari": "मूलबन्ध",
+   "type": "bandha",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 2,
+   "categories": [
+    "energy lock"
+   ],
+   "subtype": {
+    "lock_region": "perineum"
+   },
+   "description": "Contracting and drawing up the muscles of the perineum.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 3"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 3"
+    }
+   ]
+  },
+  {
+   "slug": "uddiyana-bandha",
+   "name_en": "Abdominal Lock",
+   "name_sa": "Uddiyana Bandha",
+   "devanagari": "उड्डीयानबन्ध",
+   "type": "bandha",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 2,
+   "categories": [
+    "energy lock"
+   ],
+   "subtype": {
+    "lock_region": "abdomen"
+   },
+   "description": "With the breath held out, the abdomen is drawn in and up under the ribs.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 3"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 3"
+    }
+   ]
+  },
+  {
+   "slug": "jalandhara-bandha",
+   "name_en": "Chin Lock",
+   "name_sa": "Jalandhara Bandha",
+   "devanagari": "जालन्धरबन्ध",
+   "type": "bandha",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 1,
+   "categories": [
+    "energy lock"
+   ],
+   "subtype": {
+    "lock_region": "throat"
+   },
+   "description": "The chin is pressed down towards the top of the breastbone, usually while the breath is held.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 3"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 3"
+    }
+   ]
+  },
+  {
+   "slug": "maha-bandha",
+   "name_en": "Great Lock",
+   "name_sa": "Maha Bandha",
+   "devanagari": "महाबन्ध",
+   "type": "bandha",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "energy lock"
+   ],
+   "subtype": {
+    "lock_region": "all three"
+   },
+   "description": "The root, abdominal and chin locks held together.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 3"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 3"
+    }
+   ]
+  },
+  {
+   "slug": "jnana-mudra",
+   "name_en": "Gesture of Knowledge",
+   "name_sa": "Jnana Mudra",
+   "devanagari": "ज्ञानमुद्रा",
+   "type": "mudra",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture",
+    "meditative"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The tip of the index finger touches the tip of the thumb, the other fingers straight, palms facing down on the knees.",
+   "ayush": "p. 42"
+  },
+  {
+   "slug": "chin-mudra",
+   "name_en": "Gesture of Consciousness",
+   "name_sa": "Chin Mudra",
+   "devanagari": "चिन्मुद्रा",
+   "type": "mudra",
+   "parent": "jnana-mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture",
+    "meditative"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The same finger position as jnana mudra but with the palms facing up."
+  },
+  {
+   "slug": "dhyana-mudra",
+   "name_en": "Gesture of Meditation",
+   "name_sa": "Dhyana Mudra",
+   "devanagari": "ध्यानमुद्रा",
+   "type": "mudra",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture",
+    "meditative"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "Both hands rest in the lap, palms up, one hand on the other with the thumb tips touching.",
+   "ayush": "p. 48"
+  },
+  {
+   "slug": "nasagra-mudra",
+   "name_en": "Nose-tip Gesture",
+   "name_sa": "Nasagra Mudra",
+   "devanagari": "नासाग्रमुद्रा",
+   "type": "mudra",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture",
+    "breathing"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The right hand position for alternate nostril breathing: thumb for the right nostril, ring and little fingers for the left.",
+   "ayush": "p. 42"
+  },
+  {
+   "slug": "anjali-mudra",
+   "name_en": "Salutation Gesture",
+   "name_sa": "Anjali Mudra",
+   "devanagari": "अञ्जलिमुद्रा",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "aliases": [
+    "Namaskara Mudra"
+   ],
+   "description": "The palms pressed together in front of the chest."
+  },
+  {
+   "slug": "prana-mudra",
+   "name_en": "Gesture of Vital Energy",
+   "name_sa": "Prana Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The tips of the ring and little fingers touch the tip of the thumb."
+  },
+  {
+   "slug": "apana-mudra",
+   "name_en": "Gesture of Downward Energy",
+   "name_sa": "Apana Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The tips of the middle and ring fingers touch the tip of the thumb."
+  },
+  {
+   "slug": "vayu-mudra",
+   "name_en": "Gesture of Air",
+   "name_sa": "Vayu Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The index finger folds to the base of the thumb and the thumb presses lightly over it."
+  },
+  {
+   "slug": "shunya-mudra",
+   "name_en": "Gesture of Space",
+   "name_sa": "Shunya Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The middle finger folds to the base of the thumb and the thumb presses lightly over it."
+  },
+  {
+   "slug": "prithvi-mudra",
+   "name_en": "Gesture of Earth",
+   "name_sa": "Prithvi Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The tip of the ring finger touches the tip of the thumb."
+  },
+  {
+   "slug": "varuna-mudra",
+   "name_en": "Gesture of Water",
+   "name_sa": "Varuna Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The tip of the little finger touches the tip of the thumb."
+  },
+  {
+   "slug": "linga-mudra",
+   "name_en": "Upright Gesture",
+   "name_sa": "Linga Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The fingers interlock with one thumb pointing straight up, encircled by the other thumb and index finger."
+  },
+  {
+   "slug": "adi-mudra",
+   "name_en": "Primal Gesture",
+   "name_sa": "Adi Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The thumb is tucked into the palm and the fingers close gently over it into a loose fist."
+  },
+  {
+   "slug": "bhairava-mudra",
+   "name_en": "Fierce Attitude",
+   "name_sa": "Bhairava Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture",
+    "meditative"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "Both hands rest in the lap, palms up, the right hand on the left; with the left hand on top it is called Bhairavi."
+  },
+  {
+   "slug": "shanmukhi-mudra",
+   "name_en": "Closing the Seven Gates",
+   "name_sa": "Shanmukhi Mudra",
+   "devanagari": "षण्मुखीमुद्रा",
+   "type": "mudra",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "meditative"
+   ],
+   "subtype": {
+    "mudra_group": "mana"
+   },
+   "description": "The fingers gently close the eyes, the sides of the nose and the mouth, and the thumbs close the ears; used in the second form of humming bee breath.",
+   "ayush": "p. 46"
+  },
+  {
+   "slug": "shambhavi-mudra",
+   "name_en": "Eyebrow-centre Gazing",
+   "name_sa": "Shambhavi Mudra",
+   "devanagari": "शाम्भवीमुद्रा",
+   "type": "mudra",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 2,
+   "categories": [
+    "meditative"
+   ],
+   "subtype": {
+    "mudra_group": "mana"
+   },
+   "description": "The eyes gaze upward towards the point between the eyebrows.",
+   "texts": [
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 3"
+    }
+   ]
+  },
+  {
+   "slug": "khechari-mudra",
+   "name_en": "Tongue Lock",
+   "name_sa": "Khechari Mudra",
+   "devanagari": "खेचरीमुद्रा",
+   "type": "mudra",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 2,
+   "categories": [
+    "meditative"
+   ],
+   "subtype": {
+    "mudra_group": "mana"
+   },
+   "description": "The tongue folds back so its underside touches the soft palate; the simple form used today.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 3"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 3"
+    }
+   ]
+  },
+  {
+   "slug": "kaki-mudra",
+   "name_en": "Crow's Beak",
+   "name_sa": "Kaki Mudra",
+   "type": "mudra",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 1,
+   "categories": [
+    "breathing"
+   ],
+   "subtype": {
+    "mudra_group": "mana"
+   },
+   "description": "The lips purse like a crow's beak and the breath is sipped in through them.",
+   "texts": [
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 3"
+    }
+   ]
+  },
+  {
+   "slug": "tadagi-mudra",
+   "name_en": "Barrelled Abdomen",
+   "name_sa": "Tadagi Mudra",
+   "type": "mudra",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 2,
+   "categories": [
+    "sitting",
+    "forward bend"
+   ],
+   "subtype": {
+    "mudra_group": "kaya"
+   },
+   "description": "Seated with the legs straight and the toes held, the abdomen is expanded with the breath held in.",
+   "texts": [
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 3"
+    }
+   ]
+  },
+  {
+   "slug": "manduki-mudra",
+   "name_en": "Frog Gesture",
+   "name_sa": "Manduki Mudra",
+   "type": "mudra",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 1,
+   "categories": [
+    "kneeling",
+    "meditative"
+   ],
+   "subtype": {
+    "mudra_group": "kaya"
+   },
+   "description": "Sitting back on the heels with the knees apart, attention rests on the sense of smell at the nose tip.",
+   "texts": [
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 3"
+    }
+   ]
+  },
+  {
+   "slug": "maha-mudra",
+   "name_en": "Great Gesture",
+   "name_sa": "Maha Mudra",
+   "devanagari": "महामुद्रा",
+   "type": "mudra",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 2,
+   "categories": [
+    "sitting",
+    "forward bend"
+   ],
+   "subtype": {
+    "mudra_group": "bandha"
+   },
+   "description": "Seated with one heel pressing the perineum and the other leg straight, the toes are held and the locks applied with the breath held.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 3"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 3"
+    }
+   ]
+  },
+  {
+   "slug": "maha-vedha-mudra",
+   "name_en": "Great Piercing Gesture",
+   "name_sa": "Maha Vedha Mudra",
+   "type": "mudra",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "sitting",
+    "energy lock"
+   ],
+   "subtype": {
+    "mudra_group": "bandha"
+   },
+   "description": "With the locks held, the buttocks are lifted on the hands and gently dropped back to the floor.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 3"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 3"
+    }
+   ]
+  },
+  {
+   "slug": "ashwini-mudra",
+   "name_en": "Horse Gesture",
+   "name_sa": "Ashwini Mudra",
+   "type": "mudra",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 1,
+   "categories": [
+    "energy lock"
+   ],
+   "subtype": {
+    "mudra_group": "adhara"
+   },
+   "description": "The anal sphincter is contracted and released in a steady rhythm.",
+   "texts": [
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 3"
+    }
+   ]
+  },
+  {
+   "slug": "vajroli-mudra",
+   "name_en": "Thunderbolt Gesture",
+   "name_sa": "Vajroli Mudra",
+   "type": "mudra",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 2,
+   "categories": [
+    "energy lock"
+   ],
+   "subtype": {
+    "mudra_group": "adhara"
+   },
+   "description": "Contracting and drawing up the urinary muscles; the simple form taught today.",
+   "texts": [
+    {
+     "abbrev": "HYP",
+     "verse_ref": "ch. 3"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 3"
+    }
+   ]
+  },
+  {
+   "slug": "dhyana",
+   "name_en": "Meditation",
+   "name_sa": "Dhyana",
+   "devanagari": "ध्यान",
+   "type": "meditation",
+   "tradition": "AYUSH Common Yoga Protocol",
+   "difficulty": 1,
+   "categories": [
+    "meditative"
+   ],
+   "limb_position": 7,
+   "subtype": {
+    "focus": "the point between the eyebrows and the breath",
+    "suggested_minutes": 10
+   },
+   "description": "Sitting still with the eyes gently closed, attention resting lightly between the eyebrows and on the breath, letting thoughts settle.",
+   "ayush": "p. 48",
+   "texts": [
+    {
+     "abbrev": "YS",
+     "verse_ref": "3.2"
+    },
+    {
+     "abbrev": "GhS",
+     "verse_ref": "ch. 6"
+    }
+   ]
+  },
+  {
+   "slug": "yoga-nidra",
+   "name_en": "Yogic Sleep",
+   "name_sa": "Yoga Nidra",
+   "devanagari": "योगनिद्रा",
+   "type": "meditation",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "meditative",
+    "relaxation",
+    "supine"
+   ],
+   "limb_position": 5,
+   "subtype": {
+    "focus": "guided awareness moving through the body",
+    "suggested_minutes": 30
+   },
+   "description": "A guided practice done lying in the corpse pose, moving attention through the body and breath while staying awake."
+  },
+  {
+   "slug": "ajapa-japa",
+   "name_en": "Spontaneous Mantra Awareness",
+   "name_sa": "Ajapa Japa",
+   "type": "meditation",
+   "tradition": "Modern postural yoga",
+   "difficulty": 2,
+   "categories": [
+    "meditative"
+   ],
+   "limb_position": 7,
+   "subtype": {
+    "focus": "the sound so-ham with the breath",
+    "suggested_minutes": 15
+   },
+   "aliases": [
+    "So Ham Meditation"
+   ],
+   "description": "Following the natural breath and hearing the sound 'so' with the in-breath and 'ham' with the out-breath."
+  },
+  {
+   "slug": "antar-mouna",
+   "name_en": "Inner Silence",
+   "name_sa": "Antar Mouna",
+   "type": "meditation",
+   "tradition": "Modern postural yoga",
+   "difficulty": 2,
+   "categories": [
+    "meditative"
+   ],
+   "limb_position": 5,
+   "subtype": {
+    "focus": "sounds, then thoughts, observed without reacting",
+    "suggested_minutes": 20
+   },
+   "description": "Watching outer sounds and then one's own thoughts as a witness, without following them."
+  },
+  {
+   "slug": "aum-chanting",
+   "name_en": "Om Chanting",
+   "name_sa": "Omkara Japa",
+   "type": "meditation",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "meditative"
+   ],
+   "limb_position": 7,
+   "subtype": {
+    "focus": "the sound of Om",
+    "suggested_minutes": 5
+   },
+   "aliases": [
+    "Aum chanting",
+    "Om meditation"
+   ],
+   "description": "Chanting Om slowly on each out-breath and then resting in the silence after it."
+  },
+  {
+   "slug": "pasasana",
+   "name_en": "Noose",
+   "name_sa": "Pasasana",
+   "devanagari": "पाशासन",
+   "type": "asana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 2,
+   "categories": [
+    "sitting",
+    "twist"
+   ],
+   "subtype": {
+    "position": "squatting"
+   },
+   "description": "From a deep squat with the feet together, the trunk turns to one side and the arms wrap around the shins to bind behind the back, like a noose."
+  },
+  {
+   "slug": "mulabandhasana",
+   "name_en": "Root Lock Pose",
+   "name_sa": "Mulabandhasana",
+   "devanagari": "मूलबंधासन",
+   "type": "asana",
+   "tradition": null,
+   "difficulty": 3,
+   "categories": [
+    "sitting"
+   ],
+   "subtype": {
+    "position": "sitting"
+   },
+   "description": "A seated hatha pose in which the soles of the feet are pressed together and drawn in under the perineum, with the heels turned up towards the body."
+  },
+  {
+   "slug": "urdhva-hastasana",
+   "name_en": "Upward Salute",
+   "name_sa": "Urdhva Hastasana",
+   "devanagari": "ऊर्ध्वहस्तासन",
+   "type": "asana",
+   "parent": "tadasana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "standing"
+   ],
+   "subtype": {
+    "position": "standing"
+   },
+   "description": "A variation of Mountain pose with both arms raised straight overhead, palms facing each other or joined."
+  },
+  {
+   "slug": "indudalasana",
+   "name_en": "Standing Side Bend",
+   "name_sa": "Indudalasana",
+   "type": "asana",
+   "parent": "tadasana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "standing"
+   ],
+   "subtype": {
+    "position": "standing"
+   },
+   "description": "A variation of Mountain pose: with the arms overhead and hands joined, the trunk bends sideways to one side and then the other."
+  },
+  {
+   "slug": "stiti-shalabhasana",
+   "name_en": "Standing Locust",
+   "name_sa": "Stiti Shalabhasana",
+   "type": "asana",
+   "parent": "tadasana",
+   "tradition": "Modern postural yoga",
+   "difficulty": 2,
+   "categories": [
+    "standing",
+    "backbend"
+   ],
+   "subtype": {
+    "position": "standing"
+   },
+   "description": "A standing backbend related to Locust pose: from Mountain pose the arms reach back and the chest lifts while the legs stay firm."
+  },
+  {
+   "slug": "ganda-bherundasana",
+   "name_en": "Formidable Face",
+   "name_sa": "Ganda Bherundasana",
+   "type": "asana",
+   "parent": "vrischikasana",
+   "tradition": "Iyengar yoga",
+   "difficulty": 3,
+   "categories": [
+    "inversion",
+    "backbend",
+    "balancing"
+   ],
+   "subtype": {
+    "position": "inverted"
+   },
+   "description": "A deep inverted backbend related to Scorpion pose, with the hands rather than the forearms on the floor and the elbows bent."
+  },
+  {
+   "slug": "shakti-mudra",
+   "name_en": "Gesture of Power",
+   "name_sa": "Shakti Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The tips of the little and ring fingers of both hands meet while the index and middle fingers fold in; the thumbs may tuck towards the palm."
+  },
+  {
+   "slug": "hakini-mudra",
+   "name_en": "Fingertip Steeple",
+   "name_sa": "Hakini Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The matching fingertips of the two hands touch, forming a tent or steeple shape in front of the body."
+  },
+  {
+   "slug": "brahma-mudra",
+   "name_en": "Gesture of Full Breath",
+   "name_sa": "Brahma Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "Each thumb tucks into the base of the fingers and the fingers close over it to make a fist; the fists rest below the navel, knuckles touching. Also called Poorna Mudra."
+  },
+  {
+   "slug": "chinmaya-mudra",
+   "name_en": "Gesture of Awareness",
+   "name_sa": "Chinmaya Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The thumb and index finger touch at the tips while the other three fingers curl into the palm."
+  },
+  {
+   "slug": "yoni-mudra",
+   "name_en": "Gesture of the Source",
+   "name_sa": "Yoni Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The two hands meet at the tips of the thumbs and index fingers; the remaining fingers interlace or fold together."
+  },
+  {
+   "slug": "hridaya-mudra",
+   "name_en": "Heart Gesture",
+   "name_sa": "Hridaya Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The index finger folds under the thumb, the middle and ring fingers touch the thumb tip and the little finger stays straight."
+  },
+  {
+   "slug": "vishnu-mudra",
+   "name_en": "Gesture of Vishnu",
+   "name_sa": "Vishnu Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The index and middle fingers fold onto the base of the thumb while the thumb, ring and little fingers stay extended; often used to close a nostril in alternate-nostril breathing."
+  },
+  {
+   "slug": "granthita-mudra",
+   "name_en": "Knot Gesture",
+   "name_sa": "Granthita Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "The thumb and index finger of each hand touch and link with the other hand's, while the remaining fingers interlace and fold."
+  },
+  {
+   "slug": "mahasir-mudra",
+   "name_en": "Great Head Gesture",
+   "name_sa": "Mahasir Mudra",
+   "type": "mudra",
+   "tradition": "Modern postural yoga",
+   "difficulty": 1,
+   "categories": [
+    "hand gesture"
+   ],
+   "subtype": {
+    "mudra_group": "hasta"
+   },
+   "description": "Made with the right hand: the ring finger curls into the palm, the index and middle fingertips touch the thumb and the little finger stays out."
+  },
+  {
+   "slug": "viparita-karani-mudra",
+   "name_en": "Inverted Seal",
+   "name_sa": "Viparita Karani Mudra",
+   "type": "mudra",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 2,
+   "categories": [
+    "inversion"
+   ],
+   "subtype": {
+    "mudra_group": "kaya"
+   },
+   "description": "The hips are supported and the legs held up in a half shoulder stand while attention rests on the breath; described in hatha texts as reversing the flow of energy."
+  },
+  {
+   "slug": "pashinee-mudra",
+   "name_en": "Folded Seal",
+   "name_sa": "Pashinee Mudra",
+   "type": "mudra",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "inversion",
+    "forward bend"
+   ],
+   "subtype": {
+    "mudra_group": "kaya"
+   },
+   "description": "From Plough pose the knees bend down beside the ears and the arms wrap around the backs of the legs, folding the body into a tight bundle."
+  },
+  {
+   "slug": "maha-bheda-mudra",
+   "name_en": "Great Separating Gesture",
+   "name_sa": "Maha Bheda Mudra",
+   "type": "mudra",
+   "tradition": "Classical hatha yoga",
+   "difficulty": 3,
+   "categories": [
+    "sitting",
+    "energy lock"
+   ],
+   "subtype": {
+    "mudra_group": "adhara"
+   },
+   "description": "Seated with the breath held out, the three locks are applied together and released in turn."
+  }
+ ],
+ "media_reject": {
+  "_why": "Article lead images checked by eye and rejected because they show a different subject or a different pose. Read by scripts/seed.py.",
+  "Bhramari": "painting of the goddess Bhramari Devi",
+  "Ardha Matsyendrasana": "shows the full pose, Paripurna Matsyendrasana",
+  "Vakrasana": "shows Paripurna Matsyendrasana",
+  "Ardha Navasana": "shows the full boat, Paripurna Navasana",
+  "Eka Pada Urdhva Dhanurasana": "shows two-legged Chakrasana",
+  "Uttanapadasana": "shows Viparita Karani",
+  "Yoga Nidra": "shows Shavasana",
+  "Niralamba Sarvangasana": "shows supported Sarvangasana",
+  "Ashwa Sanchalanasana": "shows Anjaneyasana",
+  "Dvi Pada Kaundinyasana": "shows the one-legged form",
+  "Maha Mudra": "a script seal, not the practice",
+  "Dhauti": "a diagram of all six cleansings"
+ }
+}

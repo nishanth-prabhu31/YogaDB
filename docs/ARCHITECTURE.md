@@ -3,9 +3,11 @@
 | | |
 |---|---|
 | **Version** | 1.0 (MVP) |
-| **Last updated** | 2026-11-27 |
+| **Last updated** | 2026-12-01 |
 | **Method** | Sections follow the **arc42** template. Diagrams follow the **C4 model** (Context → Container → Component). Decisions are recorded as **ADRs** (Architecture Decision Records). These are the standard methods used to document production systems. |
 | **Related** | [PRD.md](PRD.md) · [WORKFLOW.md](WORKFLOW.md) · [RESEARCH.md](RESEARCH.md) |
+
+> **Update 2026-12-01:** the data model was redesigned (ADR-015 to ADR-018). MongoDB is dropped, the user tables are gone, and the schema is now yoga-centric. The current tables are described in [SCHEMA.md](SCHEMA.md) and built by `db/postgres/*.sql`. Sections 5-7 and 10 below still describe the earlier two-store plan; read them as history.
 
 > **How to read this:** sections 1–4 explain *why*. Sections 5–7 explain *what the system is made of*. Sections 8–11 explain *how it behaves and stays safe*. Section 12 lists every big decision and the reason behind it.
 > Diagrams are in Mermaid, which GitHub renders automatically.
@@ -354,12 +356,12 @@ Format: *Context → Decision → Consequences.* New decisions are appended here
 | ADR | Title | Status |
 |---|---|---|
 | 001 | PostgreSQL for the relational store | Accepted 2026-10-18 |
-| 002 | MongoDB for content and logs (polyglot) | Accepted 2026-10-15 |
+| 002 | MongoDB for content and logs (polyglot) | Superseded by ADR-015 (2026-12-01) |
 | 003 | Modular monolith in Python, no ORM | Accepted 2026-10-19 |
 | 004 | Variations inherit contraindications | Accepted 2026-10-18; resolution order amended by ADR-012 |
-| 005 | One `practice` table for all types, no detail tables in the MVP | Accepted 2026-10-18 |
+| 005 | One `practice` table for all types, no detail tables in the MVP | Superseded by ADR-016 (2026-12-01) |
 | 006 | Kannada names only, as columns | Accepted 2026-10-18 |
-| 007 | Single user in the MVP | Accepted 2026-10-18 |
+| 007 | Single user in the MVP | Superseded by ADR-016 (2026-12-01) |
 | 008 | Mandatory source instead of a reviewer | Accepted 2026-10-18 |
 | 009 | Images as licence-checked URLs, never BLOBs | Accepted 2026-10-15 |
 | 010 | MVP first, innovations after the freeze | Accepted 2026-10-19 |
@@ -367,6 +369,10 @@ Format: *Context → Decision → Consequences.* New decisions are appended here
 | 012 | Inherited safety rules can only be stricter | Accepted 2026-11-09 (OQ5) |
 | 013 | "No known rule" replaces the "safe" label | Accepted 2026-11-09 (OQ6) |
 | 014 | Streamlit for the UI | Accepted 2026-11-09 (OQ2) |
+| 015 | PostgreSQL only; MongoDB dropped | Accepted 2026-12-01 |
+| 016 | Yoga-centric model with every ER component | Accepted 2026-12-01 |
+| 017 | Native local PostgreSQL, read-only app login | Accepted 2026-12-01 |
+| 018 | Ternary contraindication keyed by source | Accepted 2026-12-01 |
 
 **ADR-001: PostgreSQL.** *Context:* we need strong constraints, recursive queries, enums and a free cloud host. *Decision:* PostgreSQL. *Consequences:* we get `pg_trgm`, `unaccent`, recursive CTEs, partial indexes and row-level security for phase 2. The SQL dialect differs slightly from MySQL.
 
@@ -395,6 +401,14 @@ Format: *Context → Decision → Consequences.* New decisions are appended here
 **ADR-013: "No known rule" replaces "safe".** *Context:* most practice and condition pairs will have no sourced rule, which only means none was found. *Decision:* label those pairs *no known rule*, with a line explaining that it does not mean safe. *Consequences:* the app makes no safety claim that the data can't support. The feature keeps its "safe for me" name.
 
 **ADR-014: Streamlit for the UI.** *Context:* OQ2 had Streamlit as the default and Flask as the fallback. *Decision:* Streamlit. *Consequences:* a pure-Python UI with less to build, and less control over page layout than Flask.
+
+**ADR-015: PostgreSQL only; MongoDB dropped.** *Context:* the deadline is close, and the document data (steps, logs) fits relational tables once steps are a weak entity. *Decision:* remove MongoDB, its validators, tests and the pymongo dependency. Steps become the weak entity `step`. *Consequences:* one store, one consistency model, no cross-store join. The NoSQL rubric point, if still required, must be argued from the JSON source files or added back later.
+
+**ADR-016: Yoga-centric model with every ER component.** *Context:* the teacher found the earlier ER too user-centric. *Decision:* remove `app_user`, `user_condition` and `favourite`. Model the domain instead: ISA specialization of PRACTICE into ASANA, PRANAYAMA, MUDRA, BANDHA, KRIYA and MEDITATION (disjoint, enforced by a composite foreign key on `(practice_id, type)`; total, checked by `v_missing_subtype`); weak entities STEP and SEQUENCE_ITEM; recursive relationships *variation of* (`parent_id`), *counter-pose of* and *preparatory for* (`practice_link`); a composite name (en / sa / kn), the multivalued `alias`, derived attributes in views; M:N relationships with attributes for body part (action), chakra (role), benefit (source) and prop (required, purpose); LIMB, TRADITION, SOURCE_TEXT and SEQUENCE. "Safe for me" becomes the condition checker: pick conditions, get a label per practice. *Consequences:* 31 tables. The safety rule semantics (ADR-012, ADR-013) are unchanged.
+
+**ADR-017: Native local PostgreSQL, read-only app login.** *Context:* Docker is not needed for a single local database, and PostgreSQL 18 is installed natively. *Decision:* `scripts/setup_local_db.py` creates `yoga_owner` (owns the databases, runs DDL and the seed), `yoga_web` (the app's login) and the `yoga_app` group role. The app only reads, so `yoga_app` gets SELECT and EXECUTE only. *Consequences:* the database itself stops the app from changing data; the knowledge base changes only through the seed scripts, run as the owner.
+
+**ADR-018: Ternary contraindication keyed by source.** *Context:* two sources may give different severities for the same practice and condition. *Decision:* the primary key of `contraindication` (and `category_contra`) is (practice, condition, source), and the views take the worst severity across sources. Each rule records a `locator` (page). *Consequences:* a true ternary relationship in the ER, and no rule can exist without a citation.
 
 ## 13. Phase 2 architecture backlog
 These don't change the MVP tables. Each one is additive.

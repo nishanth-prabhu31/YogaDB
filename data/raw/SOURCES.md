@@ -24,3 +24,15 @@ Files in this folder are stored exactly as downloaded and are never edited by ha
 | Base poses across both (upper limit) | about 118 |
 
 The 118 is an upper limit because it only merges exact spelling matches, so some of the same poses under different spellings are still counted twice. Step 6 merges them properly using `norm_key`.
+
+## Update 2026-12-01
+
+- `ayush_cyp_2022.pdf` downloaded again from the URL above; its SHA-256 matches the table. Its body text is drawn as outlines, so text extraction returns only headings. The Caution, Benefits and Technique boxes were read from the rendered pages and entered by hand into `data/curated/ayush_cyp.json`, with the printed page number for each fact (PDF page = printed page + 14).
+- **yoga-api images are NOT used.** The `url_png` and `url_svg` files are the green illustrated style, which this project's earlier review placed under the Flaticon attribution terms (outside CC0 / CC BY / CC BY-SA). No image from this dataset is loaded; only pose names are used to add alternative spellings. 46 of 48 poses matched a practice; the two that did not (Crescent Moon / Ashta Chandrasana, Pigeon / Supta Kapotasana) were left out because their names conflict with other poses.
+- The Wikipedia table's image column is not used either: each Commons file has its own licence, which has not been checked (AGENTS.md OQ8).
+
+## Update 2026-12-01 (images)
+
+- `commons_media.json` is written by `scripts/fetch_media.py` from the Wikipedia and Wikimedia Commons APIs: the file in the list table's image column, each article's lead image, and for each file its licence, author and a thumbnail URL. Only the metadata is stored; the images stay on Wikimedia's servers.
+- Accepted: CC0, Public domain, CC BY, CC BY-SA. Left out: GPL and anything else. Pictures that show a different pose or subject are listed in `data/curated/practices.json` under `media_reject`.
+- The team decided to use the yoga-api `url_png` illustrations under Flaticon's free licence, credited as "Flaticon icon, via the yoga-api project" with a link to the project (AGENTS.md H5, OQ8). This replaces the earlier note above that no yoga-api image is used.

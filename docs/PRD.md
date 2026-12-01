@@ -9,6 +9,8 @@
 | **Last updated** | 2026-11-09 |
 | **Related docs** | [ARCHITECTURE.md](ARCHITECTURE.md) · [WORKFLOW.md](WORKFLOW.md) · [RESEARCH.md](RESEARCH.md) · [../AGENTS.md](../AGENTS.md) |
 
+
+> **Update 2026-12-01:** MongoDB and the user features (favourites, practice log, user conditions) are dropped; "safe for me" is now the condition checker. See ARCHITECTURE ADR-015 to ADR-018 and AGENTS.md section 5 for current status.
 ---
 
 ## 1. Problem statement

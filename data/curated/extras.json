@@ -1,0 +1,89 @@
+{
+  "_about": "Descriptive tags written by the project team, NOT safety data and NOT from a cited source: body-part tags for well-known poses, counter-pose pairs and chakra links as commonly taught, and props. The app labels them 'teaching convention'. The Surya Namaskar row of the Wikipedia list (cited as its source) records the sequence; the twelve-position order below is the common teaching form, written by the team. Read by scripts/seed.py.",
+
+  "body_parts": {
+    "paschimottanasana": {"hamstrings": "stretch", "spine": "stretch"},
+    "janusirsasana": {"hamstrings": "stretch"},
+    "adho-mukha-shvanasana": {"hamstrings": "stretch", "calves": "stretch", "shoulders": "stretch"},
+    "urdhva-mukha-shvanasana": {"chest": "stretch", "arms": "strengthen"},
+    "chaturanga-dandasana": {"arms": "strengthen", "abdomen": "strengthen"},
+    "phalakasana": {"arms": "strengthen", "abdomen": "strengthen"},
+    "navasana": {"abdomen": "strengthen"},
+    "virabhadrasana-i": {"thighs": "strengthen", "hips": "stretch"},
+    "virabhadrasana-ii": {"thighs": "strengthen"},
+    "virabhadrasana-iii": {"thighs": "strengthen"},
+    "utkatasana": {"thighs": "strengthen"},
+    "malasana": {"hips": "stretch", "ankles": "stretch"},
+    "gomukhasana": {"shoulders": "stretch", "hips": "stretch"},
+    "garudasana": {"shoulders": "stretch", "thighs": "strengthen"},
+    "bakasana": {"arms": "strengthen", "wrists": "strengthen"},
+    "adho-mukha-vrikshasana": {"arms": "strengthen", "shoulders": "strengthen"},
+    "shirshasana": {"shoulders": "strengthen"},
+    "sarvangasana": {"neck": "stretch", "shoulders": "strengthen"},
+    "halasana": {"spine": "stretch", "hamstrings": "stretch"},
+    "matsyasana": {"chest": "stretch", "neck": "stretch"},
+    "dhanurasana": {"chest": "stretch", "thighs": "stretch"},
+    "ushtrasana": {"chest": "stretch", "thighs": "stretch"},
+    "hanumanasana": {"hamstrings": "stretch", "hips": "stretch"},
+    "upavishta-konasana": {"hamstrings": "stretch"},
+    "vasishtasana": {"arms": "strengthen", "waist": "strengthen"},
+    "balasana": {"lower back": "relax", "hips": "stretch"},
+    "bidalasana": {"spine": "stretch"},
+    "supta-padangusthasana": {"hamstrings": "stretch"},
+    "anjaneyasana": {"hips": "stretch", "thighs": "stretch"},
+    "prasarita-padottanasana": {"hamstrings": "stretch"},
+    "parshvottanasana": {"hamstrings": "stretch"},
+    "natarajasana": {"chest": "stretch", "thighs": "stretch"},
+    "bhujangasana": {"spine": "stretch"},
+    "shalabhasana": {"lower back": "strengthen"}
+  },
+
+  "counter_poses": [
+    {"from": "matsyasana", "to": "sarvangasana"},
+    {"from": "matsyasana", "to": "halasana"},
+    {"from": "balasana", "to": "ushtrasana"},
+    {"from": "balasana", "to": "urdhva-dhanurasana"},
+    {"from": "paschimottanasana", "to": "setu-bandha-sarvangasana"}
+  ],
+
+  "chakras": [
+    {"practice": "mula-bandha", "chakra": "Muladhara", "role": "primary"},
+    {"practice": "ashwini-mudra", "chakra": "Muladhara", "role": "primary"},
+    {"practice": "uddiyana-bandha", "chakra": "Manipura", "role": "primary"},
+    {"practice": "jalandhara-bandha", "chakra": "Vishuddha", "role": "primary"},
+    {"practice": "shambhavi-mudra", "chakra": "Ajna", "role": "primary"},
+    {"practice": "trataka", "chakra": "Ajna", "role": "primary"},
+    {"practice": "maha-bandha", "chakra": "Muladhara", "role": "secondary"},
+    {"practice": "maha-bandha", "chakra": "Manipura", "role": "secondary"},
+    {"practice": "maha-bandha", "chakra": "Vishuddha", "role": "secondary"}
+  ],
+
+  "props": [
+    {"practice": "jala-neti", "prop": "neti pot", "is_required": true, "purpose": "Pours the salt water into one nostril."},
+    {"practice": "sutra-neti", "prop": "rubber catheter", "is_required": true, "purpose": "The thin tube passed through the nose."},
+    {"practice": "vastra-dhauti", "prop": "cloth strip", "is_required": true, "purpose": "The long thin cloth that is swallowed and drawn out."},
+    {"practice": "trataka", "prop": "candle", "is_required": false, "purpose": "The usual point to gaze at."},
+    {"practice": "viparita-karani", "prop": "wall", "is_required": false, "purpose": "Supports the legs in the legs-up-the-wall form."}
+  ],
+
+  "surya_namaskar": {
+    "slug": "surya-namaskar",
+    "name": "Surya Namaskar (Sun Salutation)",
+    "description": "Twelve linked positions done with the breath; one round leads with the right leg and the next with the left. Hold times are planning estimates of one breath each.",
+    "tradition": "Modern postural yoga",
+    "items": [
+      ["pranamasana", 5, "Palms together at the chest; breathe out."],
+      ["hasta-uttanasana", 5, "Raise the arms and arch back; breathe in."],
+      ["uttanasana", 5, "Fold forward, hands to the floor; breathe out."],
+      ["ashwa-sanchalanasana", 5, "Right leg back into a low lunge; breathe in."],
+      ["adho-mukha-shvanasana", 5, "Hips up into the mountain (Parvatasana); breathe out."],
+      ["ashtanga-namaskara", 5, "Knees, chest and chin to the floor; hold the breath out."],
+      ["bhujangasana", 5, "Slide forward and lift the chest; breathe in."],
+      ["adho-mukha-shvanasana", 5, "Back to the mountain; breathe out."],
+      ["ashwa-sanchalanasana", 5, "Right foot forward into the lunge; breathe in."],
+      ["uttanasana", 5, "Step through and fold forward; breathe out."],
+      ["hasta-uttanasana", 5, "Rise and arch back; breathe in."],
+      ["pranamasana", 5, "Palms together at the chest; breathe out."]
+    ]
+  }
+}

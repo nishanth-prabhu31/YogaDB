@@ -1,36 +1,10 @@
-"""Step 4 checks: constraints reject bad data, and the views apply the rules.
+"""Constraint tests: the database itself must reject bad data.
 Every test runs inside a transaction that is rolled back, so the test database stays empty."""
 
-import psycopg
 import pytest
 from psycopg import errors
 
-
-def one(db, sql, params=()):
-    return db.execute(sql, params).fetchone()[0]
-
-
-def add_practice(db, slug, parent_id=None):
-    return one(db,
-               "INSERT INTO practice (slug, name_en, type, parent_id, difficulty, description) "
-               "VALUES (%s, %s, 'asana', %s, 2, 'test') RETURNING id",
-               (slug, slug, parent_id))
-
-
-def add_source(db):
-    return one(db, "INSERT INTO source (title, src_type) VALUES ('Test source', 'journal') RETURNING id")
-
-
-def add_condition(db, name="test condition"):
-    return one(db, "INSERT INTO condition (name, cond_type) VALUES (%s, 'chronic') RETURNING id", (name,))
-
-
-def add_category(db, name="test category"):
-    return one(db, "INSERT INTO category (name, cat_group) VALUES (%s, 'position') RETURNING id", (name,))
-
-
-def add_user(db):
-    return one(db, "INSERT INTO app_user (name) VALUES ('Test user') RETURNING id")
+from conftest import add_category, add_condition, add_practice, add_source, one
 
 
 def expect_error(db, error, sql, params=()):
@@ -39,32 +13,123 @@ def expect_error(db, error, sql, params=()):
             db.execute(sql, params)
 
 
-# Constraints --------------------------------------------------------------
-
-def test_duplicate_favourite_is_rejected(db):
-    user, practice = add_user(db), add_practice(db, "t-fav")
-    db.execute("INSERT INTO favourite (user_id, practice_id) VALUES (%s, %s)", (user, practice))
-    expect_error(db, errors.UniqueViolation,
-                 "INSERT INTO favourite (user_id, practice_id) VALUES (%s, %s)", (user, practice))
-
-
-def test_contra_without_source_is_rejected(db):
-    practice, condition = add_practice(db, "t-contra"), add_condition(db)
-    expect_error(db, errors.NotNullViolation,
-                 "INSERT INTO contra (practice_id, condition_id, severity, note, evidence) "
-                 "VALUES (%s, %s, 'avoid', 'n', 'study')", (practice, condition))
-
+# Core table ---------------------------------------------------------------------------
 
 def test_difficulty_4_is_rejected(db):
     expect_error(db, errors.CheckViolation,
-                 "INSERT INTO practice (slug, name_en, type, difficulty, description) "
-                 "VALUES ('t-hard', 'x', 'asana', 4, 'x')")
+                 "INSERT INTO practice (slug, name_en, type, difficulty, description) VALUES ('t-hard', 'x', 'asana', 4, 'x')")
+
+
+def test_bad_slug_is_rejected(db):
+    expect_error(db, errors.CheckViolation,
+                 "INSERT INTO practice (slug, name_en, type, difficulty, description) VALUES ('Bad Slug', 'x', 'asana', 1, 'x')")
 
 
 def test_practice_cannot_be_its_own_parent(db):
     practice = add_practice(db, "t-self")
     expect_error(db, errors.CheckViolation, "UPDATE practice SET parent_id = id WHERE id = %s", (practice,))
 
+
+def test_practice_with_dependants_cannot_be_deleted(db):
+    parent = add_practice(db, "t-parent")
+    add_practice(db, "t-child", parent_id=parent)
+    # ON DELETE RESTRICT reports its own error class, RestrictViolation.
+    expect_error(db, errors.RestrictViolation, "DELETE FROM practice WHERE id = %s", (parent,))
+
+
+# ISA: disjoint subtypes -----------------------------------------------------------------
+
+def test_subtype_row_must_match_the_practice_type(db):
+    mudra = add_practice(db, "t-mudra", kind="mudra")
+    # An ASANA row pointing at a mudra breaks the composite foreign key (practice_id, type).
+    expect_error(db, errors.ForeignKeyViolation,
+                 "INSERT INTO asana (practice_id, position) VALUES (%s, 'standing')", (mudra,))
+
+
+def test_subtype_type_column_cannot_be_changed(db):
+    asana = add_practice(db, "t-asana")
+    expect_error(db, errors.CheckViolation, "UPDATE asana SET type = 'mudra' WHERE practice_id = %s", (asana,))
+
+
+def test_missing_subtype_is_reported(db):
+    one(db, "INSERT INTO practice (slug, name_en, type, difficulty, description) "
+            "VALUES ('t-orphan', 'x', 'kriya', 1, 'x') RETURNING id")
+    assert one(db, "SELECT COUNT(*) FROM v_missing_subtype WHERE slug = 't-orphan'") == 1
+
+
+def test_bad_breath_ratio_is_rejected(db):
+    pid = add_practice(db, "t-breath", kind="pranayama")
+    expect_error(db, errors.CheckViolation,
+                 "INSERT INTO pranayama (practice_id, breath_ratio) VALUES (%s, 'one to two')", (pid,))
+
+
+# Weak entities --------------------------------------------------------------------------
+
+def test_step_number_is_unique_per_practice(db):
+    pid = add_practice(db, "t-steps")
+    db.execute("INSERT INTO step (practice_id, step_no, instruction) VALUES (%s, 1, 'a')", (pid,))
+    expect_error(db, errors.UniqueViolation,
+                 "INSERT INTO step (practice_id, step_no, instruction) VALUES (%s, 1, 'b')", (pid,))
+
+
+def test_same_step_number_is_fine_for_another_practice(db):
+    first, second = add_practice(db, "t-s1"), add_practice(db, "t-s2")
+    db.execute("INSERT INTO step (practice_id, step_no, instruction) VALUES (%s, 1, 'a'), (%s, 1, 'b')", (first, second))
+
+
+def test_sequence_needs_a_source(db):
+    expect_error(db, errors.NotNullViolation,
+                 "INSERT INTO sequence (slug, name, description) VALUES ('t-seq', 'x', 'x')")
+
+
+def test_sequence_duration_is_derived(db):
+    pid, src = add_practice(db, "t-seq-p"), add_source(db)
+    seq = one(db, "INSERT INTO sequence (slug, name, description, source_id) VALUES ('t-seq', 'x', 'x', %s) RETURNING id", (src,))
+    db.execute("INSERT INTO sequence_item (sequence_id, position, practice_id, hold_seconds) "
+               "VALUES (%s, 1, %s, 30), (%s, 2, %s, 45)", (seq, pid, seq, pid))
+    assert one(db, "SELECT total_seconds FROM v_sequence_summary WHERE sequence_id = %s", (seq,)) == 75
+
+
+# Recursive link table ---------------------------------------------------------------------
+
+def test_practice_cannot_be_its_own_counter_pose(db):
+    pid = add_practice(db, "t-link")
+    expect_error(db, errors.CheckViolation,
+                 "INSERT INTO practice_link (from_practice_id, to_practice_id, link_type) VALUES (%s, %s, 'counter_pose')",
+                 (pid, pid))
+
+
+# Safety tables ----------------------------------------------------------------------------
+
+def test_contraindication_without_source_is_rejected(db):
+    practice, condition = add_practice(db, "t-contra"), add_condition(db)
+    expect_error(db, errors.NotNullViolation,
+                 "INSERT INTO contraindication (practice_id, condition_id, severity, note, evidence) "
+                 "VALUES (%s, %s, 'avoid', 'n', 'guideline')", (practice, condition))
+
+
+def test_contraindication_with_empty_note_is_rejected(db):
+    practice, condition, source = add_practice(db, "t-note"), add_condition(db), add_source(db)
+    expect_error(db, errors.CheckViolation,
+                 "INSERT INTO contraindication (practice_id, condition_id, source_id, severity, note, evidence) "
+                 "VALUES (%s, %s, %s, 'avoid', '', 'guideline')", (practice, condition, source))
+
+
+def test_category_rule_without_source_is_rejected(db):
+    category, condition = add_category(db), add_condition(db)
+    expect_error(db, errors.NotNullViolation,
+                 "INSERT INTO category_contra (category_id, condition_id, severity, note, evidence) "
+                 "VALUES (%s, %s, 'avoid', 'n', 'guideline')", (category, condition))
+
+
+def test_unknown_severity_is_rejected(db):
+    practice, condition, source = add_practice(db, "t-sev"), add_condition(db), add_source(db)
+    expect_error(db, errors.InvalidTextRepresentation,
+                 "INSERT INTO contraindication (practice_id, condition_id, source_id, severity, note, evidence) "
+                 "VALUES (%s, %s, %s, 'safe', 'n', 'guideline')", (practice, condition, source))
+
+
+# Media and aliases --------------------------------------------------------------------------
 
 def test_second_primary_image_is_rejected(db):
     practice = add_practice(db, "t-media")
@@ -78,73 +143,47 @@ def test_unlisted_image_licence_is_rejected(db):
     practice = add_practice(db, "t-licence")
     expect_error(db, errors.InvalidTextRepresentation,
                  "INSERT INTO media (practice_id, url, alt_text, author, licence, source_url) "
-                 "VALUES (%s, 'https://example.org/c.png', 'alt', 'author', 'All rights reserved', 'page')",
-                 (practice,))
+                 "VALUES (%s, 'https://example.org/c.png', 'alt', 'a', 'All rights reserved', 'p')", (practice,))
 
 
-def test_end_date_before_start_date_is_rejected(db):
-    user, condition = add_user(db), add_condition(db)
-    expect_error(db, errors.CheckViolation,
-                 "INSERT INTO user_condition (user_id, condition_id, start_date, end_date) "
-                 "VALUES (%s, %s, '2026-05-01', '2026-04-01')", (user, condition))
-
-
-def test_practice_cannot_be_deleted_while_referenced(db):
-    parent = add_practice(db, "t-parent")
-    add_practice(db, "t-child", parent)
-    expect_error(db, errors.ForeignKeyViolation, "DELETE FROM practice WHERE id = %s", (parent,))
-
-
-def test_norm_key_strips_diacritics_and_spaces(db):
+def test_norm_key_ignores_diacritics_case_spaces_and_hyphens(db):
     practice = add_practice(db, "t-alias")
-    key = one(db, "INSERT INTO alias (practice_id, alias_text) VALUES (%s, %s) RETURNING norm_key",
-              (practice, "Vṛkṣ-āsana Pose"))
+    key = one(db, "INSERT INTO alias (practice_id, alias_text) VALUES (%s, 'Vṛkṣ-Āsana Pose') RETURNING norm_key", (practice,))
     assert key == "vrksasanapose"
 
 
-# Views ----------------------------------------------------------------------
-
-def test_own_rule_wins_and_inherited_rule_takes_the_worst(db):
-    """ADR-012: the parent keeps its own 'caution'; the untagged child gets the parent's
-    category 'avoid', because it is worse than the parent's own 'caution'."""
-    source, condition, category = add_source(db), add_condition(db), add_category(db)
-    parent = add_practice(db, "t-p")
-    child = add_practice(db, "t-c", parent)
-    db.execute("INSERT INTO practice_category VALUES (%s, %s)", (parent, category))
-    db.execute("INSERT INTO contra VALUES (%s, %s, 'caution', 'own', 'study', %s)", (parent, condition, source))
-    db.execute("INSERT INTO category_contra VALUES (%s, %s, 'avoid', 'cat', 'study', %s)", (category, condition, source))
-
-    rows = dict(db.execute(
-        "SELECT practice_id, severity::text || '/' || rule_level FROM v_effective_contra "
-        "WHERE condition_id = %s", (condition,)).fetchall())
-    assert rows == {parent: "caution/own", child: "avoid/category"}
+def test_same_alias_twice_for_one_practice_is_rejected(db):
+    practice = add_practice(db, "t-dup")
+    db.execute("INSERT INTO alias (practice_id, alias_text) VALUES (%s, 'Tadasana')", (practice,))
+    expect_error(db, errors.UniqueViolation,
+                 "INSERT INTO alias (practice_id, alias_text) VALUES (%s, 'tāḍāsana')", (practice,))
 
 
-def test_label_ignores_ended_conditions_and_says_no_known_rule(db):
-    source, user = add_source(db), add_user(db)
-    practice = add_practice(db, "t-label")
-    ended = add_condition(db, "ended condition")
-    db.execute("INSERT INTO contra VALUES (%s, %s, 'avoid', 'n', 'study', %s)", (practice, ended, source))
-    db.execute("INSERT INTO user_condition VALUES (%s, %s, '2020-01-01', '2020-02-01')", (user, ended))
+# Least privilege ------------------------------------------------------------------------------
 
-    label = one(db, "SELECT label FROM v_user_practice_safety WHERE user_id = %s AND practice_id = %s",
-                (user, practice))
-    assert label == "no known rule"
-
-
-def test_practice_count_has_a_total_row(db):
-    parent = add_practice(db, "t-count")
-    add_practice(db, "t-count-var", parent)
-    total = db.execute("SELECT base_count, variation_count, total FROM v_practice_count "
-                       "WHERE practice_type = 'TOTAL'").fetchone()
-    assert total == (1, 1, 2)
+@pytest.mark.parametrize("table", ["practice", "contraindication", "alias", "sequence"])
+def test_app_role_can_read_but_not_write(db, table):
+    can = lambda right: one(db, "SELECT has_table_privilege('yoga_app', %s, %s)", (table, right))  # noqa: E731
+    assert can("SELECT")
+    assert not can("INSERT")
+    assert not can("UPDATE")
+    assert not can("DELETE")
 
 
-# Least-privilege role ------------------------------------------------------------
+def test_app_role_cannot_create_tables(db):
+    assert not one(db, "SELECT has_schema_privilege('yoga_app', 'public', 'CREATE')")
 
-def test_app_role_cannot_delete_practices_or_change_the_schema(db):
-    practice = add_practice(db, "t-role")
-    db.execute("SET LOCAL ROLE yoga_app")
-    expect_error(db, errors.InsufficientPrivilege, "DELETE FROM practice WHERE id = %s", (practice,))
-    expect_error(db, errors.InsufficientPrivilege, "DROP TABLE favourite")
-    expect_error(db, errors.InsufficientPrivilege, "CREATE TABLE sneaky (id int)")
+
+def test_variation_borrows_the_nearest_ancestor_picture(db):
+    parent = add_practice(db, "t-pic-parent")
+    child = add_practice(db, "t-pic-child", parent_id=parent)
+    db.execute("INSERT INTO media (practice_id, url, alt_text, author, licence, source_url, is_primary) "
+               "VALUES (%s, 'https://example.org/p.jpg', 'alt', 'author', 'CC-BY', 'page', true)", (parent,))
+    row = db.execute("SELECT url, inherited FROM v_practice_image WHERE practice_id = %s", (child,)).fetchone()
+    assert row == ("https://example.org/p.jpg", True)
+
+
+def test_flaticon_licence_is_accepted(db):
+    practice = add_practice(db, "t-flaticon")
+    db.execute("INSERT INTO media (practice_id, url, alt_text, author, licence, source_url) "
+               "VALUES (%s, 'https://example.org/f.png', 'alt', 'Flaticon', 'Flaticon', 'page')", (practice,))

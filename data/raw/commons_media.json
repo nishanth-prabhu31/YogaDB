@@ -1,0 +1,1592 @@
+{
+ "retrieved": "2026-12-01",
+ "about": "Image metadata from the Wikipedia and Wikimedia Commons APIs. Written by scripts/fetch_media.py; never edit by hand.",
+ "list_table_files": {
+  "Adho Mukha Shvanasana": "Ado-muka-shvanasana.jpg",
+  "Adho Mukha Vrikshasana": "Handstand (119653409).jpeg",
+  "Akarna Dhanurasana": "Akarna Dhanurasana.jpg",
+  "Anantasana": "Anantasana wfs.jpg",
+  "Anjaneyasana": "Ardha urdhwa bhujangasana.jpg",
+  "Ardha Chandrasana": "Ardha-Chandrasana Yoga-Asana Nina-Mel.jpg",
+  "Ashtanga Namaskara": "Ashtanga Namaskara (cropped).JPG",
+  "Astavakrasana": "Astavakrasana.jpg",
+  "Baddha Konasana": "Baddha konasana.jpg",
+  "Bakasana": "Kakasana Yoga-Asana Nina-Mel.jpg",
+  "Balasana": "Balasana.JPG",
+  "Bhairavasana": "Ankusasana from Sritattvanidhi (cropped).jpg",
+  "Bharadvajasana": "Bharadvajasana1 (cropped).JPG",
+  "Bhekasana": "Bhekasana1.JPG",
+  "Bhujangasana": "Bhujangasana Yoga-Asana Nina-Mel.jpg",
+  "Bhujapidasana": "Bhujapidasana Yoga-Asana Nina-Mel.jpg",
+  "Bidalasana": "Yoga at Your Park - Bitilasana.jpg",
+  "Chaturanga Dandasana": "Chaturanga-Dandasana low Yoga-Asana Nina-Mel.jpg",
+  "Dandasana": "Dandasana yoga posture.jpg",
+  "Dhanurasana": "Dhanurasana Yoga-Asana Nina-Mel.jpg",
+  "Durvasasana": "Durvasasana from Sritattvanidhi.jpg",
+  "Garbha Pindasana": "Garbhasana.jpg",
+  "Garudasana": "Garudasana Yoga-Asana Nina-Mel.jpg",
+  "Gomukhasana": "Gomukhasana Yoga-Asana Nina-Mel.jpg",
+  "Gorakshasana": "Jogapradipika 22 Bhadragorakhasana (cropped).jpg",
+  "Halasana": "Halasana.jpg",
+  "Hanumanasana": "Hanumanasana - Hanuman's Posture - in Diagonal View.jpg",
+  "Janusirsasana": "Janusirsasana Yoga-Asana Nina-Mel.jpg",
+  "Jathara Parivartanasana": "Waist_Rotating_Pose.jpg",
+  "Kapotasana": "Kapotasana Yoga-Asana Nina-Mel.jpg",
+  "Karnapidasana": "Karnapidasana.jpg",
+  "Kaundinyasana": "Mr-yoga-two-legged-koundinya.jpg",
+  "Kraunchasana": "Kraunchasana (Leon black background.jpg",
+  "Kukkutasana": "Yoga shaktipat kukkutasana by alexey baykov.jpg",
+  "Kurmasana": "Kūrmāsana - Tortoise Pose with Hands Facing Back.jpg",
+  "Lolasana": "Mr-yoga-pendant pose.jpg",
+  "Makarasana": "Makarasana Asana (Crocodile Posture).jpg",
+  "Malasana": "Mālāsana heel grab side.jpg",
+  "Marichyasana": "Marichyasana....jpg",
+  "Matsyasana": "Matsyasana Yoga-Asana Nina-Mel.jpg",
+  "Matsyendrasana": "Ardha-Matsyendrasana Yoga-Asana Nina-Mel.jpg",
+  "Mayurasana": "Peacock pose.jpg",
+  "Muktasana": "Samanasana.jpg",
+  "Natarajasana": "Natarajasana Yoga-Asana Nina-Mel.jpg",
+  "Navasana": "Paripurna-Navasana Yoga-Asana Nina-Mel.jpg",
+  "Padmasana": "Lotus pose.JPG",
+  "Parighasana": "Gate Pose (cropped).jpg",
+  "Parshvakonasana": "Utthita-Parshvakonasana Yoga-Asana Nina-Mel.jpg",
+  "Parshvottanasana": "Parshvottanasana.jpg",
+  "Pashasana": "Pasasana Yoga-Asana Nina-Mel.jpg",
+  "Paschimottanasana": "Paschimotanasana Yoga-Asana Nina-Mel.jpg",
+  "Pincha Mayurasana": "Ardha vrishkasana.jpg",
+  "Prasarita Padottanasana": "Practice (1) (16383984312).jpg",
+  "Rajakapotasana": "Yoga shaktipat rajakapotasana by alexey baykov.jpg",
+  "Shalabhasana": "Salabhasana Yoga-Asana Nina-Mel.jpg",
+  "Sarvangasana": "Sarvangasana.jpg",
+  "Samakonasana": "Samakonasana (Side Split) Szpagat poprzeczny.jpg",
+  "Shavasana": "Shavasana.jpg",
+  "Setu Bandha Sarvangasana": "Kamapithasana (Setubandhasana) from Sritattvanidhi.jpg",
+  "Siddhasana (men),": "sidhasana.JPG",
+  "Simhasana": "Simhasana Yoga-Asana Nina-Mel.jpg",
+  "Shirshasana": "Sirsasana.jpg",
+  "Sukhasana": "Sukhasana.jpg",
+  "Supta Padangusthasana": "Ardha maerudhandaasana.jpg",
+  "Surya Namaskar": "1Pranamasana.JPG",
+  "Svastikasana": "Jogapradipika 1 Svastikasana (detail).jpg",
+  "Tadasana": "Tadasana - Yoga Art and Science.jpg",
+  "Tittibhasana": "Mr-yoga-firefly-pose-1.jpg",
+  "Trikonasana,": "Trikonasana Yoga-Asana Nina-Mel.jpg",
+  "Trivikramasana": "Trivikramasana temple statue.JPG",
+  "Tulasana": "Mr-yoga-scales-pose.jpg",
+  "Upavishta Konasana": "Mr-yoga-seated-angle-pose.jpg",
+  "Urdhva Dhanurasana": "Chakrasana Yoga-Asana Nina-Mel.jpg",
+  "Urdhva Mukha Shvanasana": "Upward-facing dog pose.jpg",
+  "Ushtrasana": "Ustrasana Yoga-Asana Nina-Mel.jpg",
+  "Utkatasana": "Utkatasana Yoga-Asana Nina-Mel.jpg",
+  "Uttanasana": "Uttanasana.jpg",
+  "Utthita Hastapadangusthasana": "Utthita-Hasta-Padangusthasana Yoga-Asana Nina-Mel.jpg",
+  "Vajrasana": "Vajrasana.jpg",
+  "Vasishtasana": "Yoga PLank.jpg",
+  "Viparita Dandasana": "Dwi Pada Viparita Dandasana.jpg",
+  "Viparita Karani": "Viparita-Karani Yoga-Asana Nina-Mel.jpg",
+  "Viparita Virabhadrasana You won't find this playful variation of Warrior II Pose in Light on Yoga.}}": "Reverse warrior pose.jpg",
+  "Virabhadrasana I": "Virabhadrasana I - Warrior Pose I.jpg",
+  "Virabhadrasana II": "Warrior II.jpg",
+  "Virabhadrasana III": "Tuladandasana.jpg",
+  "Virasana,": "Virasana Yoga-Asana Nina-Mel.jpg",
+  "Vrikshasana": "Vriksasana Yoga-Asana Nina-Mel.jpg",
+  "Vrischikasana": "Mr-yoga-stretched-out-scorpion.png",
+  "Yoganidrasana": "Mr-yoga-yogic-sleep-pose.jpg"
+ },
+ "article_lead_images": {
+  "Adho Mukha Shvanasana": "Downward-Facing-Dog.JPG",
+  "Adho Mukha Vrikshasana": "AcroDanceHandstand.jpg",
+  "Akarna Dhanurasana": "Akarna_Dhanurasana.jpg",
+  "Anantasana": "Anantasana_wfs.jpg",
+  "Anjali Mudra": "Añjali_Mudrā_(Praṇāmāsana).jpg",
+  "Anjaneyasana": "Jóga_Anjaneyasana.jpg",
+  "Ardha Chandrasana": "Ardha_Chandrasana_(cropped).jpg",
+  "Ardha Matsyendrasana": "Paripuna_Matsyendrasana_-_Full_lord_of_the_fish_pose.jpg",
+  "Ardha Navasana": "Paripurna-Navasana_Yoga-Asana_Nina-Mel.jpg",
+  "Ashtanga Namaskara": "Ashtanga_Namaskara_(cropped).JPG",
+  "Ashwa Sanchalanasana": "Jóga_Anjaneyasana.jpg",
+  "Astavakrasana": "Astavakrasana.jpg",
+  "Baddha Konasana": "Baddha_konasana.jpg",
+  "Bakasana": "Bakasana1.JPG",
+  "Balasana": "Balasana.JPG",
+  "Bhairavasana": "Ek_padasirsasana.jpg",
+  "Bharadvajasana": "Bharadvajasana1_(cropped).JPG",
+  "Bhekasana": "Bhekasana1.JPG",
+  "Bhramari": "Bhramari_Devi.png",
+  "Bhujangasana": "Bhujangasana_Yoga-Asana_Nina-Mel.jpg",
+  "Bhujapidasana": "Mr-yoga-firefly-pose-1.jpg",
+  "Bidalasana": "Yoga_at_Your_Park_-_Bitilasana.jpg",
+  "Chaturanga Dandasana": "Chaturanga-Dandasana_low_Yoga-Asana_Nina-Mel.jpg",
+  "Dhanurasana": "Dhanurasana_Yoga-Asana_Nina-Mel.jpg",
+  "Dhauti": "Shatkarmas.svg",
+  "Durvasasana": "Ek_padasirsasana.jpg",
+  "Dvi Pada Kaundinyasana": "Antoinette_06.jpg",
+  "Eka Pada Rajakapotasana": "Yoga_shaktipat_rajakapotasana_by_alexey_baykov.jpg",
+  "Eka Pada Urdhva Dhanurasana": "Chakrasana_Yoga-Asana_Nina-Mel.jpg",
+  "Garbha Pindasana": "Flickr_-_Nicholas_T_-_Pretzel_(cropped).jpg",
+  "Garudasana": "Garudasana_in_park.jpg",
+  "Gomukhasana": "Gomukhasana_Yoga-Asana_Nina-Mel.jpg",
+  "Gorakshasana": "Bhadrasana.JPG",
+  "Halasana": "Halasana.jpg",
+  "Hanumanasana": "Hanumanasana_-_Hanuman's_Posture_-_in_Diagonal_View.jpg",
+  "Jala Neti": "Neti_pot.jpg",
+  "Janusirsasana": "Paschimotanasana_Yoga-Asana_Nina-Mel.jpg",
+  "Jathara Parivartanasana": "Waist_Rotating_Pose.jpg",
+  "Kapalabhati": "Kapalabhati_-_International_Day_of_Yoga_Celebration_-_NCSM_-_Kolkata_2017-06-21_2472.JPG",
+  "Kapotasana": "Kapotasana_Yoga-Asana_Nina-Mel.jpg",
+  "Kaundinyasana": "Antoinette_06.jpg",
+  "Khechari Mudra": "Khechari_Mudra_English_Coloured.jpg",
+  "Kraunchasana": "Kraunchasana_(Leon_black_background.jpg",
+  "Kukkutasana": "Yoga_shaktipat_kukkutasana_by_alexey_baykov.jpg",
+  "Kurmasana": "Kūrmāsana_-_Tortoise_Pose_with_Hands_Facing_Back.jpg",
+  "Lolasana": "Yoga_shaktipat_kukkutasana_by_alexey_baykov.jpg",
+  "Maha Mudra": "Mahamudra_seal_red.svg",
+  "Makarasana": "Makarasana_Asana_(Crocodile_Posture).jpg",
+  "Malasana": "Mālāsana_heel_grab_front_2.jpg",
+  "Marichyasana": "Hormonalni_joga_01.jpg",
+  "Matsyasana": "Padma_matsyasana.jpg",
+  "Matsyendrasana": "Paripuna_Matsyendrasana_-_Full_lord_of_the_fish_pose.jpg",
+  "Mayurasana": "Peacock_pose.jpg",
+  "Muktasana": "Sidhasana.JPG",
+  "Natarajasana": "Mr-yoga-lord_of_dance_4.jpg",
+  "Nauli": "Nauli.jpg",
+  "Navasana": "Paripurna-Navasana_Yoga-Asana_Nina-Mel.jpg",
+  "Niralamba Sarvangasana": "Raja_sarvangasana.jpg",
+  "Parighasana": "Gate_Pose_(cropped).jpg",
+  "Parshvakonasana": "Utthita-Parshvakonasana_Yoga-Asana_Nina-Mel.jpg",
+  "Parshvottanasana": "Parshvottanasana.jpg",
+  "Pasasana": "Pasasana_Yoga-Asana_Nina-Mel.jpg",
+  "Paschimottanasana": "Paschimotanasana_Yoga-Asana_Nina-Mel.jpg",
+  "Pashasana": "Pasasana_Yoga-Asana_Nina-Mel.jpg",
+  "Prasarita Padottanasana": "Practice_(1)_(16383984312).jpg",
+  "Rajakapotasana": "Yoga_shaktipat_rajakapotasana_by_alexey_baykov.jpg",
+  "Sarvangasana": "Raja_sarvangasana.jpg",
+  "Setu Bandha Sarvangasana": "Setubandhasana_oblique_view.JPG",
+  "Shalabhasana": "Salabhasana_(cropped).jpg",
+  "Shavasana": "Shavasana.jpg",
+  "Simhasana": "Simhasana_Yoga-Asana_Nina-Mel.jpg",
+  "Sukhasana": "Padmasana_-_Yoga_Class_-_Chamrail_-_Howrah_2013-08-24_2027.JPG",
+  "Surya Namaskar": "Yoga_Teacher_Training_in_India_(cropped).jpg",
+  "Svastikasana": "Sidhasana.JPG",
+  "Tittibhasana": "Mr-yoga-firefly-pose-1.jpg",
+  "Trataka": "Tratak_20677.jpg",
+  "Trivikramasana": "Ek_padasirsasana.jpg",
+  "Tulasana": "Yoga_shaktipat_kukkutasana_by_alexey_baykov.jpg",
+  "Urdhva Dhanurasana": "Chakrasana_Yoga-Asana_Nina-Mel.jpg",
+  "Urdhva Mukha Shvanasana": "Bhujangasana_Yoga-Asana_Nina-Mel.jpg",
+  "Ushtrasana": "Ustrasana_Yoga-Asana_Nina-Mel.jpg",
+  "Utkatasana": "Utkatasana_Yoga-Asana_Nina-Mel.jpg",
+  "Uttanapadasana": "Viparita-Karani_Yoga-Asana_Nina-Mel.jpg",
+  "Uttanasana": "Fb1.jpg",
+  "Utthita Hastapadangusthasana": "Utthita-Hasta-Padangusthasana_Yoga-Asana_Nina-Mel.jpg",
+  "Utthita Parshvakonasana": "Utthita-Parshvakonasana_Yoga-Asana_Nina-Mel.jpg",
+  "Vakrasana": "Paripuna_Matsyendrasana_-_Full_lord_of_the_fish_pose.jpg",
+  "Vasishtasana": "Yoga_PLank.jpg",
+  "Viparita Dandasana": "Dwi_Pada_Viparita_Dandasana.jpg",
+  "Viparita Karani": "Viparita-Karani_Yoga-Asana_Nina-Mel.jpg",
+  "Virabhadrasana I": "Virabhadrasana_I_-_Warrior_Pose_I.jpg",
+  "Virabhadrasana II": "Virabhadrasana_I_-_Warrior_Pose_I.jpg",
+  "Virabhadrasana III": "Virabhadrasana_I_-_Warrior_Pose_I.jpg",
+  "Vrikshasana": "Vriksasana_Yoga-Asana_Nina-Mel.jpg",
+  "Vrischikasana": "Mr-yoga-stretched-out-scorpion.png",
+  "Yoga Nidra": "Shavasana.jpg",
+  "Yoganidrasana": "Mr-yoga-yogic-sleep-pose.jpg"
+ },
+ "files": {
+  "Ado-muka-shvanasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ado-muka-shvanasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ado-muka-shvanasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Joseph.R\" title=\"User:Joseph.R\">Joseph RENGER</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yoga postures Ado-muka-shvanasana"
+  },
+  "1Pranamasana.JPG": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/1Pranamasana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:1Pranamasana.JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Joseph.R\" title=\"User:Joseph.R\">Joseph RENGER</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yoga postures"
+  },
+  "AcroDanceHandstand.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/AcroDanceHandstand.jpg/960px-AcroDanceHandstand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:AcroDanceHandstand.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "© Jim Lamberson",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span> (<span lang=\"en\" dir=\"ltr\">Original text: <i><bdi lang=\"\">self-made</bdi></i></span>)",
+   "description_html": "An acro dancer (<a href=\"//commons.wikimedia.org/wiki/Category:Daria_L\" title=\"Category:Daria L\">Daria L</a>) pauses in a handstand during a competitive dance performance before proceeding to handwalk across the stage."
+  },
+  "Anantasana_wfs.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Anantasana_wfs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Anantasana_wfs.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 2.5",
+   "artist_html": "Witold Fitz-Simon",
+   "credit_html": "",
+   "description_html": "Anantasana, Yoga Asana, Vishnu's Couch Pose, Eternal One's Pose, Side-Reclining Leg Lift"
+  },
+  "Ardha maerudhandaasana.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ardha_maerudhandaasana.jpg/960px-Ardha_maerudhandaasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ardha_maerudhandaasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Satheesan.vn\" title=\"User:Satheesan.vn\">Satheesan.vn</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yogasana pose"
+  },
+  "Antoinette_06.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Antoinette_06.jpg/960px-Antoinette_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Antoinette_06.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 2.0",
+   "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/28618109@N05\">Robert Bejil</a>",
+   "credit_html": "<a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/28618109@N05/5612169394\">Antoinette 06</a>",
+   "description_html": "Woman doing Yoga"
+  },
+  "Akarna_Dhanurasana.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Akarna_Dhanurasana.jpg/960px-Akarna_Dhanurasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Akarna_Dhanurasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Shyamjii&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Shyamjii (page does not exist)\">Shyamjii</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Akarna Dhanurasana by Sadhak Anshit"
+  },
+  "Ankusasana from Sritattvanidhi (cropped).jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Ankusasana_from_Sritattvanidhi_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ankusasana_from_Sritattvanidhi_(cropped).jpg",
+   "mime": "image/jpeg",
+   "licence": "Public domain",
+   "artist_html": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Krishnaraja_Wodeyar_III\" class=\"extiw\" title=\"w:en:Krishnaraja Wodeyar III\"><span title=\"Maharaja of Mysore (1794–1868)\">Mummadi Krishnaraja Wodeyar III</span></a></bdi>",
+   "credit_html": "The Yoga Tradition of the Mysore Palace by N. E. Sjoman (own scan)",
+   "description_html": "Illustration of Ankusasana, the elephant goad pose from the 19th century <i>Sritattvanidhi</i>. The pose is named Bhairavasana in <i>Light on Yoga</i>."
+  },
+  "Baddha konasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Baddha_konasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Baddha_konasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Joseph.R\" title=\"User:Joseph.R\">Joseph RENGER</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yoga postures Baddha_konasana"
+  },
+  "Ardha urdhwa bhujangasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Ardha_urdhwa_bhujangasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ardha_urdhwa_bhujangasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Marcocarvalho&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Marcocarvalho (page does not exist)\">Marcocarvalho</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Ardha úrdhwa bhujangásana, a variant of Anjaneyasana"
+  },
+  "Ardha vrishkasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ardha_vrishkasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ardha_vrishkasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Marcocarvalho&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Marcocarvalho (page does not exist)\">Marcocarvalho</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Pincha Mayurasana, feathered peacock pose"
+  },
+  "Astavakrasana.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Astavakrasana.jpg/960px-Astavakrasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Astavakrasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Jemasty&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Jemasty (page does not exist)\">Jemasty</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "8 angle pose or astavakrasana, a hand balance yoga pose with twist"
+  },
+  "Ardha-Chandrasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ardha-Chandrasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ardha-Chandrasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Ardha Chandrasana by Nina Mel, Yoga Teacher"
+  },
+  "Ardha-Matsyendrasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Ardha-Matsyendrasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ardha-Matsyendrasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Ardha Matsyendrasana by Nina Mel, Yoga Teacher"
+  },
+  "Añjali_Mudrā_(Praṇāmāsana).jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/A%C3%B1jali_Mudr%C4%81_%28Pra%E1%B9%87%C4%81m%C4%81sana%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:A%C3%B1jali_Mudr%C4%81_(Pra%E1%B9%87%C4%81m%C4%81sana).jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Jagadhatri\" class=\"mw-redirect\" title=\"User:Jagadhatri\"><b>Jagadhatri</b></a> @ Wikimedia Commons",
+   "credit_html": "<a href=\"//commons.wikimedia.org/wiki/File:Namskar_Idol.JPG\" title=\"File:Namskar Idol.JPG\"><b>Source Link</b></a>",
+   "description_html": "Photograph of Añjali Mudrā (Praṇāmāsana)."
+  },
+  "Ashtanga_Namaskara_(cropped).JPG": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ashtanga_Namaskara_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ashtanga_Namaskara_(cropped).JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Joseph.R\" title=\"User:Joseph.R\">Joseph RENGER</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yoga postures"
+  },
+  "Ardha_Chandrasana_(cropped).jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Ardha_Chandrasana_%28cropped%29.jpg/960px-Ardha_Chandrasana_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ardha_Chandrasana_(cropped).jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Nikiwiki242&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Nikiwiki242 (page does not exist)\">Nikiwiki242</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Woman performing half moon pose"
+  },
+  "Baddha_konasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Baddha_konasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Baddha_konasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Joseph.R\" title=\"User:Joseph.R\">Joseph RENGER</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yoga postures Baddha_konasana"
+  },
+  "Bakasana1.JPG": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Bakasana1.JPG/960px-Bakasana1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Bakasana1.JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Iveto&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Iveto (page does not exist)\">Iveto</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Crane"
+  },
+  "Balasana.JPG": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Balasana.JPG/960px-Balasana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Balasana.JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Iveto&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Iveto (page does not exist)\">Iveto</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Child's Pose (relaxation)"
+  },
+  "Bhekasana1.JPG": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bhekasana1.JPG/960px-Bhekasana1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Bhekasana1.JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Iveto&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Iveto (page does not exist)\">Iveto</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Frog"
+  },
+  "Bhadrasana.JPG": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bhadrasana.JPG/960px-Bhadrasana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Bhadrasana.JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Thamizhpparithi_Maari\" title=\"User:Thamizhpparithi Maari\">Thamizhpparithi Maari</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "This media file was uploaded as a part of the <b><a href=\"https://ta.wikipedia.org/wiki/%E0%AE%B5%E0%AE%B2%E0%AF%88%E0%AE%B5%E0%AE%BE%E0%AE%9A%E0%AE%B2%E0%AF%8D:%E0%AE%8A%E0%AE%9F%E0%AE%95%E0%AE%AA%E0%AF%8D_%E0%AE%AA%E0%AF%8B%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF\" class=\"extiw\" title=\"ta:வலைவாசல்:ஊடகப் போட்டி\">TamilWiki Media Contest</a></b>."
+  },
+  "Bharadvajasana1_(cropped).JPG": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bharadvajasana1_%28cropped%29.JPG/960px-Bharadvajasana1_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Bharadvajasana1_(cropped).JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Iveto&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Iveto (page does not exist)\">Iveto</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Bharadvaja's Twist"
+  },
+  "Bhujangasana_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bhujangasana_Yoga-Asana_Nina-Mel.jpg/960px-Bhujangasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Bhujangasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Bhujangasana by Nina Mel, Yoga Teacher"
+  },
+  "Bhramari_Devi.png": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Bhramari_Devi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Bhramari_Devi.png",
+   "mime": "image/png",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ckvicky1992&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ckvicky1992 (page does not exist)\">Ckvicky1992</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Bhramari Devi (Goddess of Black Bees)"
+  },
+  "Downward-Facing-Dog.JPG": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Downward-Facing-Dog.JPG/960px-Downward-Facing-Dog.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Downward-Facing-Dog.JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Iveto&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Iveto (page does not exist)\">Iveto</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Downward-Facing-Dog"
+  },
+  "Dandasana yoga posture.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Dandasana_yoga_posture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Dandasana_yoga_posture.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Jemasty&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Jemasty (page does not exist)\">Jemasty</a>",
+   "credit_html": "<p>This picture was taken during yoga practice at home. The person in this picture is myself. <br>\n</p>\n<b>Previously published:</b> none",
+   "description_html": "Dandasana is the basic seated yoga pose from which all the others originate. Strengthens legs; improves alignment"
+  },
+  "Chaturanga-Dandasana_low_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Chaturanga-Dandasana_low_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Chaturanga-Dandasana_low_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Chaturanga Dandasana in low variation by Nina Mel, Yoga Teacher"
+  },
+  "Bhujapidasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bhujapidasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Bhujapidasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Bhujapidasana by Nina Mel, Yoga Teacher"
+  },
+  "Dhanurasana_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Dhanurasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Dhanurasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Dhanurasana by Nina Mel, Yoga Teacher"
+  },
+  "Chakrasana_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Chakrasana_Yoga-Asana_Nina-Mel.jpg/960px-Chakrasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Chakrasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Chakrasana by Nina Mel, Yoga Teacher"
+  },
+  "Durvasasana from Sritattvanidhi.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Durvasasana_from_Sritattvanidhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Durvasasana_from_Sritattvanidhi.jpg",
+   "mime": "image/jpeg",
+   "licence": "Public domain",
+   "artist_html": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Krishnaraja_Wodeyar_III\" class=\"extiw\" title=\"w:en:Krishnaraja Wodeyar III\"><span title=\"Maharaja of Mysore (1794–1868)\">Mummadi Krishnaraja Wodeyar III</span></a></bdi>",
+   "credit_html": "The Yoga Tradition of the Mysore Palace by N. E. Sjoman (own scan)",
+   "description_html": "The yoga asana Durvasasana from the 19th century Sritattvanidhi"
+  },
+  "Garbhasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Garbhasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Garbhasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Marcocarvalho&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Marcocarvalho (page does not exist)\">Marcocarvalho</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Balasana or Garbhásana"
+  },
+  "Fb1.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Fb1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Fb1.jpg",
+   "mime": "image/jpeg",
+   "licence": "GPL",
+   "artist_html": "The original uploader was <a href=\"https://en.wikipedia.org/wiki/User:Nemonoman\" class=\"extiw\" title=\"wikipedia:User:Nemonoman\">Nemonoman</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>.",
+   "credit_html": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a></span> to Commons by <a href=\"//commons.wikimedia.org/wiki/User:IngerAlHaosului\" title=\"User:IngerAlHaosului\">IngerAlHaosului</a> using <a href=\"https://iw.toolforge.org/commonshelper/\" class=\"extiw\" title=\"toollabs:commonshelper/\">CommonsHelper</a>.</bdi>",
+   "description_html": "yoga posture forward bend\nI took this picture for use in the <a href=\"https://en.wikipedia.org/wiki/Anahata_Yoga\" class=\"extiw\" title=\"en:Anahata Yoga\">Anahata Yoga</a> instruction manual."
+  },
+  "Garudasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Garudasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Garudasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Garudasana by Nina Mel, Yoga Teacher"
+  },
+  "Dwi_Pada_Viparita_Dandasana.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Dwi_Pada_Viparita_Dandasana.jpg/960px-Dwi_Pada_Viparita_Dandasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Dwi_Pada_Viparita_Dandasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "Public domain",
+   "artist_html": "<a href=\"https://en.wikipedia.org/wiki/User:Mobiusinversion\" class=\"extiw\" title=\"wikipedia:User:Mobiusinversion\">Mobiusinversion</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"\">own work by the original uploader</span>",
+   "description_html": "Title: Dwi Pada Viparita Dandasana\n<p>Summary: Demonstration of a Yoga Posture\nAuthor:  Self\nSubject: Self\n</p>\nSource: Author's camera"
+  },
+  "Ek_padasirsasana.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Ek_padasirsasana.jpg/960px-Ek_padasirsasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ek_padasirsasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mohan_Yoga_India&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mohan Yoga India (page does not exist)\">Mohan Yoga India</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Durvasasana"
+  },
+  "Flickr_-_Nicholas_T_-_Pretzel_(cropped).jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Flickr_-_Nicholas_T_-_Pretzel_%28cropped%29.jpg/960px-Flickr_-_Nicholas_T_-_Pretzel_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Nicholas_T_-_Pretzel_(cropped).jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 2.0",
+   "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/14922165@N00\">Nicholas A. Tonelli</a> from Pennsylvania, USA",
+   "credit_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/nicholas_t/4482779071/\">Pretzel</a>",
+   "description_html": "Variation of the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/nicholas_t/4482779071\">embryo pose</a> (garbha pindasana)."
+  },
+  "Gate_Pose_(cropped).jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Gate_Pose_%28cropped%29.jpg/960px-Gate_Pose_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Gate_Pose_(cropped).jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Nikiwiki242&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Nikiwiki242 (page does not exist)\">Nikiwiki242</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Gatepose in studio setting"
+  },
+  "Garudasana_in_park.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Garudasana_in_park.jpg/960px-Garudasana_in_park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Garudasana_in_park.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Mona_Hassan_Abo-Abda\" title=\"User:Mona Hassan Abo-Abda\">Mona Hassan Abo-Abda</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "This is an image with the theme \"<i>Health and Wellness in Africa</i>\" from:"
+  },
+  "Halasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Halasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Halasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Joseph.R\" title=\"User:Joseph.R\">Joseph RENGER</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yoga postures halasana"
+  },
+  "Hormonalni_joga_01.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Hormonalni_joga_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Hormonalni_joga_01.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "miharu (www.miharustyle.com)",
+   "credit_html": "www.kundaliniprague.cz",
+   "description_html": "Hormone yoga therapy is natural and holistic remedy to balance hormones. By Dinah Rodrigues who created the technique HYT"
+  },
+  "Hanumanasana_-_Hanuman's_Posture_-_in_Diagonal_View.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Hanumanasana_-_Hanuman%27s_Posture_-_in_Diagonal_View.jpg/960px-Hanumanasana_-_Hanuman%27s_Posture_-_in_Diagonal_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Hanumanasana_-_Hanuman%27s_Posture_-_in_Diagonal_View.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 2.0",
+   "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/30011527@N05\">lululemon athletica</a>",
+   "credit_html": "<a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/30011527@N05/5729869343\">Yoga Journal Conference</a>",
+   "description_html": "Hanumanasana"
+  },
+  "Gomukhasana_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Gomukhasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Gomukhasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Gomukhasana by Nina Mel, Yoga Teacher"
+  },
+  "Janusirsasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Janusirsasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Janusirsasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Janusirsasana by Nina Mel, Yoga Teacher"
+  },
+  "Jogapradipika 22 Bhadragorakhasana (cropped).jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Jogapradipika_22_Bhadragorakhasana_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Jogapradipika_22_Bhadragorakhasana_(cropped).jpg",
+   "mime": "image/jpeg",
+   "licence": "Public domain",
+   "artist_html": "Jogapradipika manuscript illustrator, probably from the Punjab, India, 1830",
+   "credit_html": "<a rel=\"nofollow\" class=\"external free\" href=\"https://ia800103.us.archive.org/17/items/EightyFourAsanasInYogaGudrunBuhnemann_201801/Eighty-Four-Asanas-in-Yoga-Gudrun-Buhnemann.pdf\">https://ia800103.us.archive.org/17/items/EightyFourAsanasInYogaGudrunBuhnemann_201801/Eighty-Four-Asanas-in-Yoga-Gudrun-Buhnemann.pdf</a>",
+   "description_html": "Illustration of Bhadragorakhasana (Gorakshasana) yoga pose from manuscript of , 1830."
+  },
+  "Jogapradipika 1 Svastikasana (detail).jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Jogapradipika_1_Svastikasana_%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Jogapradipika_1_Svastikasana_(detail).jpg",
+   "mime": "image/jpeg",
+   "licence": "Public domain",
+   "artist_html": "Jogapradipika manuscript illustrator, probably from the Punjab, India, 1830",
+   "credit_html": "<a rel=\"nofollow\" class=\"external free\" href=\"https://ia800103.us.archive.org/17/items/EightyFourAsanasInYogaGudrunBuhnemann_201801/Eighty-Four-Asanas-in-Yoga-Gudrun-Buhnemann.pdf\">https://ia800103.us.archive.org/17/items/EightyFourAsanasInYogaGudrunBuhnemann_201801/Eighty-Four-Asanas-in-Yoga-Gudrun-Buhnemann.pdf</a>",
+   "description_html": "Illustration of Svastikasana yoga pose from manuscript of , 1830."
+  },
+  "Handstand (119653409).jpeg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Handstand_%28119653409%29.jpeg/960px-Handstand_%28119653409%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Handstand_(119653409).jpeg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<div class=\"fn value\">\n<a rel=\"nofollow\" class=\"external text\" href=\"https://500px.com/ejmc\">Earl Mcgehee</a></div>",
+   "credit_html": "Imported from <a rel=\"nofollow\" class=\"external text\" href=\"https://500px.com/photo/119653409/handstand-by-earl-mcgehee\">500px</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/201807id_/https://drscdn.500px.org/photo/119653409/m%3D2048_k%3D1/v2?webp=true&amp;sig=1b9ed9afae08da42e522c639ac2ecd349006202ec034667d645f2dddcc0e42d4\">archived version</a>) by <a rel=\"nofollow\" class=\"external text\" href=\"https://www.archiveteam.org/index.php?title=500px\">the Archive Team</a>. (<a href=\"https://iw.toolforge.org/import-500px/photo/119653409\" class=\"extiw\" title=\"toolforge:import-500px/photo/119653409\">detail page</a>)",
+   "description_html": "<div class=\"description\">\n500px provided description: Bloom doing a handstand in the studio. [#girl ,#studio ,#woman ,#female ,#model ,#blonde ,#yoga ,#gymnastics ,#acrobatics ,#exercise ,#fitness ,#handstand]</div>"
+  },
+  "Karnapidasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Karnapidasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Karnapidasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Drchirag&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Drchirag (page does not exist)\">Drchirag patel</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Karnapidasana"
+  },
+  "Kapotasana_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Kapotasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Kapotasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Kapotasana by Nina Mel, Yoga Teacher"
+  },
+  "Kakasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Kakasana_Yoga-Asana_Nina-Mel.jpg/960px-Kakasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Kakasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Kakasana (Crow Pose, with bent arms) by Nina Mel, Yoga Teacher"
+  },
+  "Kapalabhati_-_International_Day_of_Yoga_Celebration_-_NCSM_-_Kolkata_2017-06-21_2472.JPG": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Kapalabhati_-_International_Day_of_Yoga_Celebration_-_NCSM_-_Kolkata_2017-06-21_2472.JPG/960px-Kapalabhati_-_International_Day_of_Yoga_Celebration_-_NCSM_-_Kolkata_2017-06-21_2472.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Kapalabhati_-_International_Day_of_Yoga_Celebration_-_NCSM_-_Kolkata_2017-06-21_2472.JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Gangulybiswarup\" title=\"User:Gangulybiswarup\">Biswarup Ganguly</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "The ‘International Day of Yoga’ was celebrated by the National Council of Science Museums (NCSM), Kolkata, under the Ministry of Culture, Govt. of India. About twenty five persons took part at the Yoga programme."
+  },
+  "Kamapithasana (Setubandhasana) from Sritattvanidhi.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Kamapithasana_%28Setubandhasana%29_from_Sritattvanidhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Kamapithasana_(Setubandhasana)_from_Sritattvanidhi.jpg",
+   "mime": "image/jpeg",
+   "licence": "Public domain",
+   "artist_html": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Krishnaraja_Wodeyar_III\" class=\"extiw\" title=\"w:en:Krishnaraja Wodeyar III\"><span title=\"Maharaja of Mysore (1794–1868)\">Mummadi Krishnaraja Wodeyar III</span></a></bdi>",
+   "credit_html": "The Yoga Tradition of the Mysore Palace by N. E. Sjoman (own scan)",
+   "description_html": "Kamapithasana (Setubandhasana) from <i>Sritattvanidhi</i> manuscript  by Mummadi Krishnaraja Wodeyar"
+  },
+  "Kraunchasana_(Leon_black_background.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Kraunchasana_%28Leon_black_background.jpg/960px-Kraunchasana_%28Leon_black_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Kraunchasana_(Leon_black_background.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC0",
+   "artist_html": "<div class=\"fn value\">\n<a rel=\"nofollow\" class=\"external text\" href=\"https://500px.com/The_Dailyani\">Elisa Frediani</a></div>",
+   "credit_html": "Imported from <a rel=\"nofollow\" class=\"external text\" href=\"https://500px.com/photo/199558755/leon-by-elisa-frediani\">500px</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/201807id_/https://drscdn.500px.org/photo/199558755/m%3D2048/v2?webp=true&amp;sig=d453f264407451aeb8aeccf540600db45328d8d826492ccbf7dbb1d491fe7af0\">archived version</a>) by <a rel=\"nofollow\" class=\"external text\" href=\"https://www.archiveteam.org/index.php?title=500px\">the Archive Team</a>. (<a href=\"https://iw.toolforge.org/import-500px/photo/199558755\" class=\"extiw\" title=\"toolforge:import-500px/photo/199558755\">detail page</a>)",
+   "description_html": "<div class=\"description\">\n500px provided description: Leon [#portrait ,#man ,#sport ,#yoga ,#stretch ,#fitness]</div>"
+  },
+  "Khechari_Mudra_English_Coloured.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Khechari_Mudra_English_Coloured.jpg/960px-Khechari_Mudra_English_Coloured.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Khechari_Mudra_English_Coloured.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC0",
+   "artist_html": "Ananda Kriya Sangha, 2020",
+   "credit_html": "<p>Kechari Mudra Technique (For Kriyabans only)\n</p>\n<a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/details/khechari-mudra-english/page/18/mode/2up?q=Khecar%C4%AB+\">https://archive.org/details/khechari-mudra-english/page/18/mode/2up?q=Khecar%C4%AB+</a>",
+   "description_html": "Four stages in lengthening the tongue and loosening the frenulum to allow the tongue to be reflexed and brought up to the hard palate, supposedly to manipulate the flow of <i>Bindu</i>."
+  },
+  "Jóga_Anjaneyasana.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/J%C3%B3ga_Anjaneyasana.jpg/960px-J%C3%B3ga_Anjaneyasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:J%C3%B3ga_Anjaneyasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Hanako.R&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Hanako.R (page does not exist)\">Hanako.R</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Jóga na okně"
+  },
+  "Lotus pose.JPG": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Lotus_pose.JPG/960px-Lotus_pose.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Lotus_pose.JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Satheesan.vn\" title=\"User:Satheesan.vn\">Satheesan.vn</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Lotus Pose"
+  },
+  "Makarasana_Asana_(Crocodile_Posture).jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Makarasana_Asana_%28Crocodile_Posture%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Makarasana_Asana_(Crocodile_Posture).jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Tupiduspekus&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Tupiduspekus (page does not exist)\">Tupiduspekus</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Makarasana Asana (Crocodile Posture)"
+  },
+  "Kūrmāsana_-_Tortoise_Pose_with_Hands_Facing_Back.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/K%C5%ABrm%C4%81sana_-_Tortoise_Pose_with_Hands_Facing_Back.jpg/960px-K%C5%ABrm%C4%81sana_-_Tortoise_Pose_with_Hands_Facing_Back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:K%C5%ABrm%C4%81sana_-_Tortoise_Pose_with_Hands_Facing_Back.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 2.0",
+   "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/30011527@N05\">lululemon athletica</a>",
+   "credit_html": "<a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/30011527@N05/5729244028\">Yoga Journal Conference</a>",
+   "description_html": "Kūrmāsana - Tortoise Pose with Hands Facing Back"
+  },
+  "Matsyasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Matsyasana_Yoga-Asana_Nina-Mel.jpg/960px-Matsyasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Matsyasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Matsyasana by Nina Mel, Yoga Teacher"
+  },
+  "Mahamudra_seal_red.svg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Mahamudra_seal_red.svg/960px-Mahamudra_seal_red.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Mahamudra_seal_red.svg",
+   "mime": "image/svg+xml",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:CFynn\" title=\"User:CFynn\">Christoher J. Fynn</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Seal design with the word Mahāmudrā (\"great seal\") in 'Phags-pa script"
+  },
+  "Mr-yoga-firefly-pose-1.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mr-yoga-firefly-pose-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Mr-yoga-firefly-pose-1.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "Mr. Yoga",
+   "credit_html": "<a rel=\"nofollow\" class=\"external free\" href=\"http://mryoga.com/\">http://mryoga.com/</a>",
+   "description_html": "Mr-yoga-firefly-pose-1"
+  },
+  "Mr-yoga-lord_of_dance_4.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mr-yoga-lord_of_dance_4.jpg/960px-Mr-yoga-lord_of_dance_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Mr-yoga-lord_of_dance_4.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "Mr. Yoga",
+   "credit_html": "<a rel=\"nofollow\" class=\"external free\" href=\"http://mryoga.com/\">http://mryoga.com/</a>",
+   "description_html": "Mr-yoga-lord of dance 4"
+  },
+  "Marichyasana....jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Marichyasana....jpg/960px-Marichyasana....jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Marichyasana....jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Yogini_Asha&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Yogini Asha (page does not exist)\">Yogini Asha</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Marichyasana..."
+  },
+  "Nauli.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Nauli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Nauli.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 2.5",
+   "artist_html": "The original uploader was <a href=\"https://en.wikipedia.org/wiki/fr:User:Gilloualou\" class=\"extiw\" title=\"w:fr:User:Gilloualou\">Gilloualou</a> at <a href=\"https://en.wikipedia.org/wiki/fr:\" class=\"extiw\" title=\"w:fr:\">French Wikipedia</a>.",
+   "credit_html": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//fr.wikipedia.org\" href=\"https://fr.wikipedia.org\">fr.wikipedia</a></span> to Commons by <a href=\"//commons.wikimedia.org/wiki/User:Bloody-libu\" title=\"User:Bloody-libu\">Bloody-libu</a> using <a href=\"https://iw.toolforge.org/commonshelper/\" class=\"extiw\" title=\"toollabs:commonshelper/\">CommonsHelper</a>.</bdi>",
+   "description_html": "Je suis l'auteur de cette photo"
+  },
+  "Natarajasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Natarajasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Natarajasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Natarajasana by Nina Mel, Yoga Teacher"
+  },
+  "Mr-yoga-two-legged-koundinya.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Mr-yoga-two-legged-koundinya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Mr-yoga-two-legged-koundinya.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "Mr. Yoga",
+   "credit_html": "<a rel=\"nofollow\" class=\"external free\" href=\"http://mryoga.com/\">http://mryoga.com/</a>",
+   "description_html": "Mr-yoga-two-legged-koundinya"
+  },
+  "Mr-yoga-scales-pose.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Mr-yoga-scales-pose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Mr-yoga-scales-pose.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "Mr. Yoga",
+   "credit_html": "<a rel=\"nofollow\" class=\"external free\" href=\"http://mryoga.com/\">http://mryoga.com/</a>",
+   "description_html": "Mr-yoga-scales-pose"
+  },
+  "Mr-yoga-yogic-sleep-pose.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Mr-yoga-yogic-sleep-pose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Mr-yoga-yogic-sleep-pose.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "Mr. Yoga",
+   "credit_html": "<a rel=\"nofollow\" class=\"external free\" href=\"http://mryoga.com/\">http://mryoga.com/</a>",
+   "description_html": "Mr-yoga-yogic-sleep-pose"
+  },
+  "Mr-yoga-seated-angle-pose.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Mr-yoga-seated-angle-pose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Mr-yoga-seated-angle-pose.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "Mr. Yoga",
+   "credit_html": "<a rel=\"nofollow\" class=\"external free\" href=\"http://mryoga.com/\">http://mryoga.com/</a>",
+   "description_html": "Mr-yoga-seated-angle-pose"
+  },
+  "Mr-yoga-stretched-out-scorpion.png": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Mr-yoga-stretched-out-scorpion.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Mr-yoga-stretched-out-scorpion.png",
+   "mime": "image/png",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "Mr. Yoga",
+   "credit_html": "<a rel=\"nofollow\" class=\"external free\" href=\"https://mryoga.com/inversion-yoga-poses/\">https://mryoga.com/inversion-yoga-poses/</a>",
+   "description_html": "Mr-yoga-stretched-out-scorpion.jpg"
+  },
+  "Mr-yoga-pendant pose.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Mr-yoga-pendant_pose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Mr-yoga-pendant_pose.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "Mr. Yoga",
+   "credit_html": "<a rel=\"nofollow\" class=\"external free\" href=\"http://mryoga.com/\">http://mryoga.com/</a>",
+   "description_html": "Mr-yoga-pendant pose"
+  },
+  "Mālāsana heel grab side.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/M%C4%81l%C4%81sana_heel_grab_side.jpg/960px-M%C4%81l%C4%81sana_heel_grab_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:M%C4%81l%C4%81sana_heel_grab_side.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:I%E1%B9%A3%E1%B9%ADa_Devat%C4%81\" title=\"User:Iṣṭa Devatā\">robzabelyoga.com</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yoga asana 'mālāsana II' viewed from the side."
+  },
+  "Mālāsana_heel_grab_front_2.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/M%C4%81l%C4%81sana_heel_grab_front_2.jpg/960px-M%C4%81l%C4%81sana_heel_grab_front_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:M%C4%81l%C4%81sana_heel_grab_front_2.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:I%E1%B9%A3%E1%B9%ADa_Devat%C4%81\" title=\"User:Iṣṭa Devatā\">robzabelyoga.com</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yoga asana 'mālāsana' viewed from the front."
+  },
+  "Parshvottanasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Parshvottanasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Parshvottanasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Joseph.R\" title=\"User:Joseph.R\">Joseph RENGER</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yoga postures Parshvottanasana"
+  },
+  "Neti_pot.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Neti_pot.jpg/960px-Neti_pot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Neti_pot.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "",
+   "credit_html": "",
+   "description_html": ""
+  },
+  "Padma_matsyasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Padma_matsyasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Padma_matsyasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Marcocarvalho&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Marcocarvalho (page does not exist)\">Marcocarvalho</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Padma Matsyásana"
+  },
+  "Paripuna_Matsyendrasana_-_Full_lord_of_the_fish_pose.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Paripuna_Matsyendrasana_-_Full_lord_of_the_fish_pose.jpg/960px-Paripuna_Matsyendrasana_-_Full_lord_of_the_fish_pose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Paripuna_Matsyendrasana_-_Full_lord_of_the_fish_pose.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 2.0",
+   "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/58163275@N00\">ideowl</a>",
+   "credit_html": "<a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/58163275@N00/3903537175\">Practice space</a>",
+   "description_html": "<p>paripurna matsyendrasana\n</p><p>Paripurna Matsyendrasana - Full lord of the fishes pose\n</p>\nc.f. Light on yoga p. 273-5, plate 336, 339"
+  },
+  "Paripurna-Navasana_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Paripurna-Navasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Paripurna-Navasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Paripurna Navasana by Nina Mel, Yoga Teacher"
+  },
+  "Pasasana_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pasasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Pasasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Pasasana by Nina Mel, Yoga Teacher"
+  },
+  "Paschimotanasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Paschimotanasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Paschimotanasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Paschimotanasana by Nina Mel, Yoga Teacher"
+  },
+  "Padmasana_-_Yoga_Class_-_Chamrail_-_Howrah_2013-08-24_2027.JPG": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Padmasana_-_Yoga_Class_-_Chamrail_-_Howrah_2013-08-24_2027.JPG/960px-Padmasana_-_Yoga_Class_-_Chamrail_-_Howrah_2013-08-24_2027.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Padmasana_-_Yoga_Class_-_Chamrail_-_Howrah_2013-08-24_2027.JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Gangulybiswarup\" title=\"User:Gangulybiswarup\">Biswarup Ganguly</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "This photograph has been taken during the Yoga Class by Nisana Foundation at Chamrail, Howrah."
+  },
+  "Raja_sarvangasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Raja_sarvangasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Raja_sarvangasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Marcocarvalho&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Marcocarvalho (page does not exist)\">Marcocarvalho</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Rája Sarvángásana - Inverted position"
+  },
+  "Peacock_pose.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Peacock_pose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Peacock_pose.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Drchirag&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Drchirag (page does not exist)\">Drchirag patel</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Peacock pose,mayurasana"
+  },
+  "Salabhasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Salabhasana_Yoga-Asana_Nina-Mel.jpg/960px-Salabhasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Salabhasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Salabhasana by Nina Mel, Yoga Teacher"
+  },
+  "Paschimotanasana_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Paschimotanasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Paschimotanasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Paschimotanasana by Nina Mel, Yoga Teacher"
+  },
+  "Reverse warrior pose.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Reverse_warrior_pose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Reverse_warrior_pose.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:MilenaGlebova1989\" title=\"User:MilenaGlebova1989\">MilenaGlebova1989</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Reverse warrior pose"
+  },
+  "Practice_(1)_(16383984312).jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Practice_%281%29_%2816383984312%29.jpg/960px-Practice_%281%29_%2816383984312%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Practice_(1)_(16383984312).jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 2.0",
+   "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/14922165@N00\">Nicholas A. Tonelli</a> from Northeast Pennsylvania, USA",
+   "credit_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/nicholas_t/16383984312/\">Practice (1)</a>",
+   "description_html": "Practicing the wide-legged forward bend (prasarita padottanasana)."
+  },
+  "Samakonasana (Side Split) Szpagat poprzeczny.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Samakonasana_%28Side_Split%29_Szpagat_poprzeczny.jpg/960px-Samakonasana_%28Side_Split%29_Szpagat_poprzeczny.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Samakonasana_(Side_Split)_Szpagat_poprzeczny.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Yelpseggs&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Yelpseggs (page does not exist)\">Yelpseggs</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "szpagat poprzeczny"
+  },
+  "Salabhasana_(cropped).jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Salabhasana_%28cropped%29.jpg/960px-Salabhasana_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Salabhasana_(cropped).jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Nikiwiki242&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Nikiwiki242 (page does not exist)\">Nikiwiki242</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Salabhasana or seal pose"
+  },
+  "Sarvangasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Sarvangasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Sarvangasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Joseph.R\" title=\"User:Joseph.R\">Joseph RENGER</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yoga postures sarvangasana"
+  },
+  "Shavasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Shavasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Shavasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Joseph.R\" title=\"User:Joseph.R\">Joseph RENGER</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yoga postures Shavasana"
+  },
+  "Samanasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Samanasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Samanasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Marcocarvalho&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Marcocarvalho (page does not exist)\">Marcocarvalho</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Muktasana, Yoga position"
+  },
+  "Sukhasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Sukhasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Sukhasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Marcocarvalho&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Marcocarvalho (page does not exist)\">Marcocarvalho</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Sukhásana - Yôga position"
+  },
+  "Sirsasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Sirsasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Sirsasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 2.0",
+   "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/53784317@N02\">Stephan Hochhaus</a>",
+   "credit_html": "<a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/53784317@N02/6013795289\">Sirsasana</a>",
+   "description_html": "Sirsasana - Supported head stand. Performed in nature"
+  },
+  "Sidhasana.JPG": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Sidhasana.JPG/960px-Sidhasana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Sidhasana.JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Jemasty&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Jemasty (page does not exist)\">Jemasty</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "seated Siddhasana yoga posture"
+  },
+  "Simhasana_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Simhasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Simhasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Simhasana by Nina Mel, Yoga Teacher"
+  },
+  "Setubandhasana_oblique_view.JPG": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Setubandhasana_oblique_view.JPG/960px-Setubandhasana_oblique_view.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Setubandhasana_oblique_view.JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Gangulybiswarup\" title=\"User:Gangulybiswarup\">Biswarup Ganguly</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Bridge pose, sometimes called Setubandhasana, is a variant of Setu Bandha Sarvāṅgāsana, shoulderstand bridge, with the hands catching the ankles rather than supporting the back."
+  },
+  "Shatkarmas.svg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Shatkarmas.svg/960px-Shatkarmas.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Shatkarmas.svg",
+   "mime": "image/svg+xml",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Chiswick_Chap\" title=\"User:Chiswick Chap\">Ian Alexander</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span><br>Base image: <a href=\"//commons.wikimedia.org/wiki/File:Human_body_silhouette.svg\" title=\"File:Human body silhouette.svg\">File:Human body silhouette.svg</a> by Mikael Häggström<br><br>Text based on chapter 2 of <i>Roots of Yoga</i> by James Mallinson and Mark Singleton (Penguin 2017), especially pages 49-50 and 71-79.",
+   "description_html": "The shatkarmas are six preliminary purifications (Kapalabhati, Neti, Nauli, Tratak, Dhauti, and Basti) used in traditional hatha yoga. There are numerous variations, so basic examples are illustrated."
+  },
+  "Tadasana - Yoga Art and Science.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Tadasana_-_Yoga_Art_and_Science.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Tadasana_-_Yoga_Art_and_Science.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 2.5",
+   "artist_html": "Witold Fitz-Simon",
+   "credit_html": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.yogaartandscience.com/poses/poses.html\">http://www.yogaartandscience.com/poses/poses.html</a>",
+   "description_html": "Tadasana (front) Yoga Pose"
+  },
+  "Tuladandasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Tuladandasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Tuladandasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Drchirag&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Drchirag (page does not exist)\">Drchirag patel</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Virabhadrasana III, warrior pose III, Tuladandasana, or Balancing Stick Pose"
+  },
+  "Utkatasana_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Utkatasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Utkatasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Utkatasana by Nina Mel, Yoga Teacher"
+  },
+  "Trikonasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Trikonasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Trikonasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Trikonasana by Nina Mel, Yoga Teacher"
+  },
+  "Ustrasana_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Ustrasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ustrasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Ustrasana by Nina Mel, Yoga Teacher"
+  },
+  "Upward-facing dog pose.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Upward-facing_dog_pose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Upward-facing_dog_pose.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Funcrunch\" title=\"User:Funcrunch\">Pax Ahimsa Gethen</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "A man performs the yoga pose upward-facing dog (Ūrdhva mukha śvānāsana) outdoors."
+  },
+  "Tratak_20677.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Tratak_20677.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Tratak_20677.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Sachhiprerna&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Sachhiprerna (page does not exist)\">Sachhiprerna</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "tratak kaise kare"
+  },
+  "Trivikramasana temple statue.JPG": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Trivikramasana_temple_statue.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Trivikramasana_temple_statue.JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Ismoon\" title=\"User:Ismoon\">Ismoon</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Ismoon\" title=\"User talk:Ismoon\"><span class=\"signature-talk\">talk</span></a>) 19:30, 20 May 2013 (UTC)",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Pattadakal Virupaksa. Mandapa, east wall, north side. Trivikrama"
+  },
+  "Uttanasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Uttanasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Uttanasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Joseph.R\" title=\"User:Joseph.R\">Joseph RENGER</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yoga postures Uttanasa"
+  },
+  "Vajrasana.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Vajrasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Vajrasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Joseph.R\" title=\"User:Joseph.R\">Joseph RENGER</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yoga postures Vajrasana"
+  },
+  "Virabhadrasana_I_-_Warrior_Pose_I.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Virabhadrasana_I_-_Warrior_Pose_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Virabhadrasana_I_-_Warrior_Pose_I.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:OrenBochman\" title=\"User:OrenBochman\">OrenBochman</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Virabhadrasana I or  Warrior Pose I"
+  },
+  "Viparita-Karani_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Viparita-Karani_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Viparita-Karani_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Viparita Karani by Nina Mel, Yoga Teacher"
+  },
+  "Utthita-Hasta-Padangusthasana_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Utthita-Hasta-Padangusthasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Utthita-Hasta-Padangusthasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Utthita Hasta Padangusthasana by Nina Mel, Yoga Teacher"
+  },
+  "Utthita-Parshvakonasana_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Utthita-Parshvakonasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Utthita-Parshvakonasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Utthita Parshvakonasana by Nina Mel, Yoga Teacher"
+  },
+  "Waist_Rotating_Pose.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Waist_Rotating_Pose.jpg/960px-Waist_Rotating_Pose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Waist_Rotating_Pose.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Satheesan.vn\" title=\"User:Satheesan.vn\">Satheesan.vn</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Waist Rotating Pose"
+  },
+  "Warrior II.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Warrior_II.jpg/960px-Warrior_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Warrior_II.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 2.0",
+   "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/30011527@N05\">lululemon athletica</a>",
+   "credit_html": "<a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/30011527@N05/4266107865\">Wunder Groove Crop, Warrior II</a>",
+   "description_html": "Woman in tank top and leggings performing Warrior II pose."
+  },
+  "Yoga_PLank.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Yoga_PLank.jpg/960px-Yoga_PLank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Yoga_PLank.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 2.0",
+   "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/30011527@N05\">lululemon athletica</a>",
+   "credit_html": "<a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/30011527@N05/5729959655\">Yoga Journal Conference</a>",
+   "description_html": "Plank pose, Vasiṣṭhāsana (also written Vasishthasana)"
+  },
+  "Vriksasana_Yoga-Asana_Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Vriksasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Vriksasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Vriksasana by Nina Mel, Yoga Teacher"
+  },
+  "Virasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Virasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Virasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Virasana by Nina Mel, Yoga Teacher"
+  },
+  "Yoga shaktipat kukkutasana by alexey baykov.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Yoga_shaktipat_kukkutasana_by_alexey_baykov.jpg/960px-Yoga_shaktipat_kukkutasana_by_alexey_baykov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Yoga_shaktipat_kukkutasana_by_alexey_baykov.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yogasana kukkutasana or rooster posture, asana by alexey baykov"
+  },
+  "Yoga shaktipat rajakapotasana by alexey baykov.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Yoga_shaktipat_rajakapotasana_by_alexey_baykov.jpg/960px-Yoga_shaktipat_rajakapotasana_by_alexey_baykov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Yoga_shaktipat_rajakapotasana_by_alexey_baykov.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yogasana rajakapotasana or king pigeon, dove posture, asana by alexey baykov"
+  },
+  "Yoga at Your Park - Bitilasana.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Yoga_at_Your_Park_-_Bitilasana.jpg/960px-Yoga_at_Your_Park_-_Bitilasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Yoga_at_Your_Park_-_Bitilasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "Public domain",
+   "artist_html": "Mary O'Neill",
+   "credit_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://npgallery.nps.gov/\">NPGallery</a>",
+   "description_html": "<p>A yoga event on a lawn.</p>\n<p>\"Yoga at Your Park\" program at Declaration Park during Convention Days.</p>\n<ul><li>Keywords: Declaration Park; yoga</li></ul>"
+  },
+  "sidhasana.JPG": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Sidhasana.JPG/960px-Sidhasana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Sidhasana.JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Jemasty&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Jemasty (page does not exist)\">Jemasty</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "seated Siddhasana yoga posture"
+  },
+  "Yoga_shaktipat_kukkutasana_by_alexey_baykov.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Yoga_shaktipat_kukkutasana_by_alexey_baykov.jpg/960px-Yoga_shaktipat_kukkutasana_by_alexey_baykov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Yoga_shaktipat_kukkutasana_by_alexey_baykov.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yogasana kukkutasana or rooster posture, asana by alexey baykov"
+  },
+  "Yoga_shaktipat_rajakapotasana_by_alexey_baykov.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Yoga_shaktipat_rajakapotasana_by_alexey_baykov.jpg/960px-Yoga_shaktipat_rajakapotasana_by_alexey_baykov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Yoga_shaktipat_rajakapotasana_by_alexey_baykov.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yogasana rajakapotasana or king pigeon, dove posture, asana by alexey baykov"
+  },
+  "Yoga_at_Your_Park_-_Bitilasana.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Yoga_at_Your_Park_-_Bitilasana.jpg/960px-Yoga_at_Your_Park_-_Bitilasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Yoga_at_Your_Park_-_Bitilasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "Public domain",
+   "artist_html": "Mary O'Neill",
+   "credit_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://npgallery.nps.gov/\">NPGallery</a>",
+   "description_html": "<p>A yoga event on a lawn.</p>\n<p>\"Yoga at Your Park\" program at Declaration Park during Convention Days.</p>\n<ul><li>Keywords: Declaration Park; yoga</li></ul>"
+  },
+  "Yoga_Teacher_Training_in_India_(cropped).jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Yoga_Teacher_Training_in_India_%28cropped%29.jpg/960px-Yoga_Teacher_Training_in_India_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Yoga_Teacher_Training_in_India_(cropped).jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Pinkpanther0&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Pinkpanther0 (page does not exist)\">Pinkpanther0</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Embark on a transformative journey with our Yoga Teacher Training program in Goa, India. Whether you're starting a new career or deepening your practice, our holistic approach will empower and rejuvenate you. Join us for self-discovery, growth, and transformation."
+  },
+  "Akarna Dhanurasana.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/archive/1/11/20181108193112%21Akarna_Dhanurasana.jpg/960px-Akarna_Dhanurasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Akarna_Dhanurasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Shyamjii&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Shyamjii (page does not exist)\">Shyamjii</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Akarna Dhanurasana by Sadhak Anshit"
+  },
+  "Anantasana wfs.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Anantasana_wfs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Anantasana_wfs.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 2.5",
+   "artist_html": "Witold Fitz-Simon",
+   "credit_html": "",
+   "description_html": "Anantasana, Yoga Asana, Vishnu's Couch Pose, Eternal One's Pose, Side-Reclining Leg Lift"
+  },
+  "Ashtanga Namaskara (cropped).JPG": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Ashtanga_Namaskara_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ashtanga_Namaskara_(cropped).JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Joseph.R\" title=\"User:Joseph.R\">Joseph RENGER</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Yoga postures"
+  },
+  "Bharadvajasana1 (cropped).JPG": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/archive/f/fc/20190216154715%21Bharadvajasana1_%28cropped%29.JPG/960px-Bharadvajasana1_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Bharadvajasana1_(cropped).JPG",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Iveto&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Iveto (page does not exist)\">Iveto</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Bharadvaja's Twist"
+  },
+  "Bhujangasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/archive/a/ae/20130420163115%21Bhujangasana_Yoga-Asana_Nina-Mel.jpg/960px-Bhujangasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Bhujangasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Bhujangasana by Nina Mel, Yoga Teacher"
+  },
+  "Chakrasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/archive/d/df/20181119134645%21Chakrasana_Yoga-Asana_Nina-Mel.jpg/960px-Chakrasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Chakrasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Chakrasana by Nina Mel, Yoga Teacher"
+  },
+  "Chaturanga-Dandasana low Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/archive/b/b9/20130420162201%21Chaturanga-Dandasana_low_Yoga-Asana_Nina-Mel.jpg/960px-Chaturanga-Dandasana_low_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Chaturanga-Dandasana_low_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Chaturanga Dandasana in low variation by Nina Mel, Yoga Teacher"
+  },
+  "Dhanurasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/archive/1/1e/20190102141557%21Dhanurasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Dhanurasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Dhanurasana by Nina Mel, Yoga Teacher"
+  },
+  "Dwi Pada Viparita Dandasana.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Dwi_Pada_Viparita_Dandasana.jpg/960px-Dwi_Pada_Viparita_Dandasana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Dwi_Pada_Viparita_Dandasana.jpg",
+   "mime": "image/jpeg",
+   "licence": "Public domain",
+   "artist_html": "<a href=\"https://en.wikipedia.org/wiki/User:Mobiusinversion\" class=\"extiw\" title=\"wikipedia:User:Mobiusinversion\">Mobiusinversion</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"\">own work by the original uploader</span>",
+   "description_html": "Title: Dwi Pada Viparita Dandasana\n<p>Summary: Demonstration of a Yoga Posture\nAuthor:  Self\nSubject: Self\n</p>\nSource: Author's camera"
+  },
+  "Gate Pose (cropped).jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Gate_Pose_%28cropped%29.jpg/960px-Gate_Pose_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Gate_Pose_(cropped).jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 4.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Nikiwiki242&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Nikiwiki242 (page does not exist)\">Nikiwiki242</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Gatepose in studio setting"
+  },
+  "Gomukhasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/archive/3/36/20181207094518%21Gomukhasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Gomukhasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Gomukhasana by Nina Mel, Yoga Teacher"
+  },
+  "Hanumanasana - Hanuman's Posture - in Diagonal View.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/archive/2/25/20121206155930%21Hanumanasana_-_Hanuman%27s_Posture_-_in_Diagonal_View.jpg/960px-Hanumanasana_-_Hanuman%27s_Posture_-_in_Diagonal_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Hanumanasana_-_Hanuman%27s_Posture_-_in_Diagonal_View.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 2.0",
+   "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/30011527@N05\">lululemon athletica</a>",
+   "credit_html": "<a href=\"/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/30011527@N05/5729869343\">Yoga Journal Conference</a>",
+   "description_html": "Hanumanasana"
+  },
+  "Kapotasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/archive/e/e4/20130320095917%21Kapotasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Kapotasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Kapotasana by Nina Mel, Yoga Teacher"
+  },
+  "Kraunchasana (Leon black background.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/archive/4/4b/20191125164536%21Kraunchasana_%28Leon_black_background.jpg/960px-Kraunchasana_%28Leon_black_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Kraunchasana_(Leon_black_background.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC0",
+   "artist_html": "<div class=\"fn value\">\n<a rel=\"nofollow\" class=\"external text\" href=\"https://500px.com/The_Dailyani\">Elisa Frediani</a></div>",
+   "credit_html": "Imported from <a rel=\"nofollow\" class=\"external text\" href=\"https://500px.com/photo/199558755/leon-by-elisa-frediani\">500px</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/201807id_/https://drscdn.500px.org/photo/199558755/m%3D2048/v2?webp=true&amp;sig=d453f264407451aeb8aeccf540600db45328d8d826492ccbf7dbb1d491fe7af0\">archived version</a>) by <a rel=\"nofollow\" class=\"external text\" href=\"https://www.archiveteam.org/index.php?title=500px\">the Archive Team</a>. (<a href=\"https://iw.toolforge.org/import-500px/photo/199558755\" class=\"extiw\" title=\"toolforge:import-500px/photo/199558755\">detail page</a>)",
+   "description_html": "<div class=\"description\">\n500px provided description: Leon [#portrait ,#man ,#sport ,#yoga ,#stretch ,#fitness]</div>"
+  },
+  "Kūrmāsana - Tortoise Pose with Hands Facing Back.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/K%C5%ABrm%C4%81sana_-_Tortoise_Pose_with_Hands_Facing_Back.jpg/960px-K%C5%ABrm%C4%81sana_-_Tortoise_Pose_with_Hands_Facing_Back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:K%C5%ABrm%C4%81sana_-_Tortoise_Pose_with_Hands_Facing_Back.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 2.0",
+   "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/30011527@N05\">lululemon athletica</a>",
+   "credit_html": "<a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/30011527@N05/5729244028\">Yoga Journal Conference</a>",
+   "description_html": "Kūrmāsana - Tortoise Pose with Hands Facing Back"
+  },
+  "Makarasana Asana (Crocodile Posture).jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Makarasana_Asana_%28Crocodile_Posture%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Makarasana_Asana_(Crocodile_Posture).jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Tupiduspekus&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Tupiduspekus (page does not exist)\">Tupiduspekus</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Makarasana Asana (Crocodile Posture)"
+  },
+  "Paripurna-Navasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/archive/3/3d/20181207094318%21Paripurna-Navasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Paripurna-Navasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Paripurna Navasana by Nina Mel, Yoga Teacher"
+  },
+  "Pasasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/archive/5/5e/20181111172454%21Pasasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Pasasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Pasasana by Nina Mel, Yoga Teacher"
+  },
+  "Peacock pose.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/archive/6/6e/20181205201412%21Peacock_pose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Peacock_pose.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Drchirag&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Drchirag (page does not exist)\">Drchirag patel</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Peacock pose,mayurasana"
+  },
+  "Practice (1) (16383984312).jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/archive/1/18/20181128160602%21Practice_%281%29_%2816383984312%29.jpg/960px-Practice_%281%29_%2816383984312%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Practice_(1)_(16383984312).jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 2.0",
+   "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/14922165@N00\">Nicholas A. Tonelli</a> from Northeast Pennsylvania, USA",
+   "credit_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/nicholas_t/16383984312/\">Practice (1)</a>",
+   "description_html": "Practicing the wide-legged forward bend (prasarita padottanasana)."
+  },
+  "Simhasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/archive/d/db/20130420160602%21Simhasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Simhasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Simhasana by Nina Mel, Yoga Teacher"
+  },
+  "Ustrasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/archive/b/b6/20130321204047%21Ustrasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Ustrasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Ustrasana by Nina Mel, Yoga Teacher"
+  },
+  "Utkatasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Utkatasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Utkatasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Utkatasana by Nina Mel, Yoga Teacher"
+  },
+  "Utthita-Hasta-Padangusthasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/archive/5/56/20190125171952%21Utthita-Hasta-Padangusthasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Utthita-Hasta-Padangusthasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Utthita Hasta Padangusthasana by Nina Mel, Yoga Teacher"
+  },
+  "Utthita-Parshvakonasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/archive/b/b5/20181207101725%21Utthita-Parshvakonasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Utthita-Parshvakonasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Utthita Parshvakonasana by Nina Mel, Yoga Teacher"
+  },
+  "Viparita-Karani Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/archive/3/3b/20190125172057%21Viparita-Karani_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Viparita-Karani_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Viparita Karani by Nina Mel, Yoga Teacher"
+  },
+  "Virabhadrasana I - Warrior Pose I.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Virabhadrasana_I_-_Warrior_Pose_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Virabhadrasana_I_-_Warrior_Pose_I.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY-SA 3.0",
+   "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:OrenBochman\" title=\"User:OrenBochman\">OrenBochman</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Virabhadrasana I or  Warrior Pose I"
+  },
+  "Vriksasana Yoga-Asana Nina-Mel.jpg": {
+   "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/archive/7/72/20190127140137%21Vriksasana_Yoga-Asana_Nina-Mel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Vriksasana_Yoga-Asana_Nina-Mel.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 3.0",
+   "artist_html": "<a href=\"/w/index.php?title=User:Kennguru&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kennguru (page does not exist)\">Kennguru</a>",
+   "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "description_html": "Vriksasana by Nina Mel, Yoga Teacher"
+  },
+  "Yoga PLank.jpg": {
+   "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/archive/2/20/20181207163707%21Yoga_PLank.jpg/960px-Yoga_PLank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Yoga_PLank.jpg",
+   "mime": "image/jpeg",
+   "licence": "CC BY 2.0",
+   "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/30011527@N05\">lululemon athletica</a>",
+   "credit_html": "<a href=\"/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/30011527@N05/5729959655\">Yoga Journal Conference</a>",
+   "description_html": "Plank pose, Vasiṣṭhāsana (also written Vasishthasana)"
+  }
+ }
+}

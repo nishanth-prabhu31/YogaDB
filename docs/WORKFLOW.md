@@ -14,6 +14,8 @@ Every step is laid out the same way:
 - **Done when:** checks that must all pass
 - **Learn:** the DBMS concepts this step teaches (for the viva)
 
+
+> **Update 2026-12-01:** MongoDB and the user features (favourites, practice log, user conditions) are dropped; "safe for me" is now the condition checker. See ARCHITECTURE ADR-015 to ADR-018 and AGENTS.md section 5 for current status.
 ---
 
 ## Phase A: Design

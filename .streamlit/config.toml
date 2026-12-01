@@ -1,0 +1,25 @@
+# Calm, light theme: a near-neutral surface tinted toward the deep-teal accent.
+# Light, because the app is used at a desk in daylight and shown on a projector at the viva.
+[theme]
+base = "light"
+primaryColor = "#1F6466"
+backgroundColor = "#F6F8F8"
+secondaryBackgroundColor = "#EAF0F0"
+textColor = "#18292A"
+linkColor = "#1F6466"
+borderColor = "#D3DEDE"
+font = "sans-serif"
+headingFont = "serif"
+baseRadius = "8px"
+buttonRadius = "8px"
+showWidgetBorder = true
+dataframeHeaderBackgroundColor = "#EAF0F0"
+
+[theme.sidebar]
+backgroundColor = "#EDF3F3"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

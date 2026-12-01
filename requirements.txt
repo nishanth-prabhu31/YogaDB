@@ -1,5 +1,4 @@
 psycopg[binary]>=3.2
-pymongo>=4.8
 python-dotenv>=1.0
 streamlit>=1.38
 pytest>=8.0

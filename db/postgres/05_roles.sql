@@ -1,18 +1,16 @@
--- 05_roles.sql: least-privilege role for the app (ARCHITECTURE §9). Safe to re-run.
--- yoga_app cannot log in and cannot run DDL. A login user is made a member of it
--- (see db/postgres/README.md), so its password never appears in this file.
+-- 05_roles.sql: least-privilege role for the app. Safe to re-run.
+-- yoga_app cannot log in. The login user yoga_web is a member of it
+-- (scripts/setup_local_db.py), so no password ever appears in a SQL file.
+-- The app only reads: the knowledge base is changed by the seed scripts, run as the owner.
 
+-- The role is normally made by setup_local_db.py (the owner has no CREATEROLE right),
+-- so it is only created here when it is missing.
 DO $$ BEGIN
-    CREATE ROLE yoga_app NOLOGIN;
-EXCEPTION WHEN duplicate_object THEN NULL; END $$;
+    IF NOT EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'yoga_app') THEN
+        CREATE ROLE yoga_app NOLOGIN;
+    END IF;
+END $$;
 
 GRANT USAGE ON SCHEMA public TO yoga_app;
-GRANT SELECT ON ALL TABLES IN SCHEMA public TO yoga_app;
-GRANT USAGE ON ALL SEQUENCES IN SCHEMA public TO yoga_app;
-
--- Admin CRUD (US9). Practices get INSERT and UPDATE but never DELETE (H8).
-GRANT INSERT, UPDATE ON practice TO yoga_app;
-GRANT INSERT, UPDATE, DELETE ON alias, practice_category, condition, source, contra, category_contra TO yoga_app;
-
--- The user's own data.
-GRANT INSERT, UPDATE, DELETE ON user_condition, favourite TO yoga_app;
+GRANT SELECT ON ALL TABLES IN SCHEMA public TO yoga_app;   -- views count as tables here
+GRANT EXECUTE ON FUNCTION condition_check(integer[]) TO yoga_app;

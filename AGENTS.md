@@ -2,7 +2,9 @@
 
 > This file is the operating manual for any automated coding agent working in this repository. It is also a **living document**. You (the agent) must update sections 5, 6, 7 and 8 at the end of every step. Humans can read it too: it's the fastest way to see where the project stands.
 
-**Last updated:** 2026-11-27 · **Current step:** 6 (Seed to ~500) · **Current phase:** B (Database)
+**Last updated:** 2026-12-01 · **Current step:** 12 (Report + viva: ER and DFD in draw.io next) · **Current phase:** C (MVP built locally)
+
+> **2026-12-01 redesign:** PostgreSQL only (MongoDB dropped), no Docker, no user tables, a yoga-centric ER with every ER component. See ARCHITECTURE ADR-015 to ADR-018 and [docs/SCHEMA.md](docs/SCHEMA.md). Rule H8 and the Mongo row of section 10 refer to the old design; H8 still holds because every foreign key is ON DELETE RESTRICT and the app login cannot DELETE.
 
 ---
 
@@ -37,7 +39,7 @@ These are non-negotiable. If a task seems to need breaking one, stop and ask.
 | H2 | **Commits are authored by the students only.** No `Co-Authored-By` trailers and no tool signatures. The very first commit message is exactly `Initial commit`. Later messages are short and imperative (`Add contra table constraints`). | Same as H1. |
 | H3 | **Never invent health or safety facts.** Every `contra` / `category_contra` row needs a real, checkable source in `source`. If you can't find one, leave the rule out and add the gap to section 7 (Open questions). | User safety. ADR-008. |
 | H4 | **Never commit secrets.** Credentials go only in `.env` (git-ignored). Keep `.env.example` up to date with variable *names*. | Security. |
-| H5 | **No copyrighted content.** Rewrite facts in your own words. Only CC0, CC BY or CC BY-SA images, always with author and licence recorded. Light on Yoga, the Dharma Mittra chart, Pocket Yoga and Yoga Journal are cross-check only: never copy text or images from them. | Legal, and the course's integrity. |
+| H5 | **No copyrighted content.** Rewrite facts in your own words. Images only under a licence that allows reuse (CC0, public domain, CC BY, CC BY-SA, or Flaticon's free licence with credit), always with author, licence and source page recorded and shown. (Widened 2026-12-01 by the team to allow the credited Flaticon illustrations.) Light on Yoga, the Dharma Mittra chart, Pocket Yoga and Yoga Journal are cross-check only: never copy text or images from them. | Legal, and the course's integrity. |
 | H6 | **Parameterized SQL only.** No f-strings or concatenation with user input in SQL. Dynamic column or sort choices come from a fixed allow-list. | Security; this is examined. |
 | H7 | **Don't skip gates.** At each 🚦 gate in WORKFLOW.md, stop and give the team a summary for review before starting the next phase. | They must understand each phase before the next. |
 | H8 | **Don't hard-delete practices.** Mongo documents reference `practice.id`. | Cross-store integrity. |
@@ -87,22 +89,22 @@ Update this table at the end of every step. Status values: ⬜ Not started · �
 |---|---|---|---|---|
 | — | Research + stack decision | ✅ | 2026-10-18 | docs/RESEARCH.md; ADR-001, ADR-002 |
 | — | PRD, architecture, workflow, this manual | ✅ | 2026-10-19 | docs/PRD.md, docs/ARCHITECTURE.md, docs/WORKFLOW.md |
-| 0 | Project setup | ✅ | 2026-11-27 | `scripts/ping.py` prints PostgreSQL 16.16 and MongoDB 7.0.48 from the local Docker databases (compose.yaml). The second member still needs to run it once on their laptop. Cloud databases come at Step 10. |
+| 0 | Project setup | ✅ | 2026-12-01 | Native PostgreSQL 18.6 (no Docker). `scripts/setup_local_db.py` creates yoga_owner, yoga_web, yoga_app, yoga_kb, yoga_test and writes passwords to .env. `scripts/ping.py` connects as all three logins. Earlier (2026-11-27): Docker PG 16 + Mongo 7, now retired. |
 | 1 | Data requirement spec | 🟡 | 2026-11-09 | docs/data-spec.md covers all 16 tables, 8 ENUMs, 10 business rules, 2 collections and sample data. Team sign-off pending at Gate A. |
 | 2 | ER diagram | 🟡 | 2026-11-09 | docs/er/er-conceptual.png (full: 8 entities, 9 relationships), er-logical.png (crow's foot: 16 tables, 19 foreign keys), er-drawable.png (hand-drawable, reduced), editable source yoga-er.drawio. Hand-drawn copy and the team's walkthrough are pending. |
 | 3 | Mapping + 3NF | ✅ | 2026-11-09 | docs/normalization.md: mapping, UNF→3NF, FDs for all 16 tables. A script confirmed the tables and columns match across data-spec, normalization and the logical diagram. |
 | 🚦 A | Design gate | ✅ | 2026-11-27 | Team signed off the design. The hand-drawn ER copy is still to be made, for the viva. |
-| 4 | Postgres schema | ✅ | 2026-11-27 | db/postgres/01–05 apply cleanly to an empty database and again without errors. tests/test_schema.py: 14 tests pass, including the three hand tests from WORKFLOW (duplicate favourite, contra without source, difficulty 4), ADR-012, the "no known rule" label, and the role's missing DELETE and DDL rights. |
-| 5 | Mongo schema | ✅ | 2026-11-27 | db/mongo/setup.py runs twice without errors. tests/test_mongo.py: 10 tests pass. Missing steps and felt = 9 are rejected, and a valid document is accepted. |
-| 6 | Seed to ~500 | 🟡 | 2026-11-09 | Raw sources only, ahead of the gate because they do not depend on the schema: data/raw/SOURCES.md. No cleaning or loading yet. |
+| 4 | Postgres schema | ✅ | 2026-12-01 | Redesigned yoga-centric schema: 31 tables (ISA with 6 subtypes, weak STEP and SEQUENCE_ITEM, recursive links, ternary contraindication), 6 views and `condition_check()`. Applies cleanly to an empty database and again. Replaces the 16-table version of 2026-11-27. |
+| 5 | Mongo schema | ⛔ | 2026-12-01 | Dropped with MongoDB (ADR-015). Steps are now the weak entity `step`. |
+| 6 | Seed (200 must, 450 goal) | 🟡 | 2026-12-01 | `scripts/seed.py` loads 236 practices in one transaction (must-have met; 450 goal not yet; every practice in the raw sources is loaded). 138 credited images. `scripts/check_data.py`: all checks pass. 71 sourced practice rules + 36 category rules, all from AYUSH CYP with page numbers. |
 | 🚦 B | Database gate | ⬜ | | |
-| 7 | Data-access layer | ⬜ | | |
-| 8 | Services + UI | ⬜ | | |
-| 9 | Testing | ⬜ | | |
-| 10 | Deploy + freeze `v1.0-mvp` | ⬜ | | |
+| 7 | Data-access layer | ✅ | 2026-12-01 | `repos/queries.py`: parameterized SQL only; optional filters with `(%s IS NULL OR ...)`; sort from an allow-list. |
+| 8 | Services + UI | ✅ | 2026-12-01 | Streamlit app (`app/app.py`): Home, Explore, Search, Practice detail, Sequences, Condition checker. Checked in the browser: every page loads, row click opens a practice, the checker shows inherited rules. 2026-12-01 refresh: picture cards in Explore and Search, Home hero with practice of the day and coloured type tiles, practice page with picture, credits, previous / random / next and a hold timer. |
+| 9 | Testing | ✅ | 2026-12-01 | `pytest`: 44 passed (tests/test_schema.py: constraints, ISA, weak entities, privileges; tests/test_safety.py: the ADR-012/013 matrix). |
+| 10 | Deploy + freeze `v1.0-mvp` | ⬜ | | Deploy is last and optional; tag after the team's single commit. |
 | 🚦 C | MVP gate | ⬜ | | |
 | 11 | Innovations | ⬜ | | |
-| 12 | Report + viva | ⬜ | | |
+| 12 | Report + viva | 🟡 | 2026-12-01 | docs/SCHEMA.md written (ER component map, 3NF notes). To do: draw.io ER from SCHEMA.md, DFD (context + level 1), report, viva sheet. |
 
 ## 6. Change Log
 Append-only. One row per meaningful change: what changed, where, and why. This feeds the report's "development history".
@@ -130,6 +132,18 @@ Append-only. One row per meaningful change: what changed, where, and why. This f
 | 2026-11-27 | 0 | Local PostgreSQL 16 and MongoDB 7 in Docker, with a separate test database; `.env` holds random local passwords | compose.yaml, db/docker/init-test-db.sql, .env.example | Development needs no cloud accounts |
 | 2026-11-27 | 4 | Physical schema: ENUM types, 16 tables, indexes, 5 views, `yoga_app` role, a script that applies it, and constraint and view tests | db/postgres/*, scripts/apply_schema.py, tests/conftest.py, tests/test_schema.py | Step 4 |
 | 2026-11-27 | 5 | MongoDB collections with `$jsonSchema` validators and indexes, plus tests | db/mongo/setup.py, tests/test_mongo.py | Step 5 |
+| 2026-12-01 | Design | MongoDB and Docker dropped; native local PostgreSQL 18 | compose.yaml, db/mongo, db/docker, tests/test_mongo.py removed; requirements.txt | ADR-015, ADR-017 |
+| 2026-12-01 | 0 | Local setup script: roles, databases, generated passwords in .env | scripts/setup_local_db.py, .env.example, scripts/ping.py | ADR-017 |
+| 2026-12-01 | 4 | Yoga-centric redesign: 31 tables, ISA, weak entities, recursive links, ternary contraindication, condition_check() | db/postgres/*, scripts/apply_schema.py (--reset), docs/SCHEMA.md | Teacher feedback: the ER was too user-centric (ADR-016, ADR-018) |
+| 2026-12-01 | 6 | Safety rules, benefits, steps and the CYP sequence taken from the AYUSH PDF, page by page | data/curated/ayush_cyp.json | H3: every rule has a page reference |
+| 2026-12-01 | 6 | Seed pipeline from raw + curated data; data checks | scripts/raw_sources.py, scripts/seed.py, scripts/check_data.py, data/curated/*.json | Step 6 |
+| 2026-12-01 | 7-8 | Data-access layer and Streamlit app with theme | repos/, app/, .streamlit/config.toml | Steps 7-8 |
+| 2026-12-01 | 9 | Tests rewritten for the new schema; safety matrix added | tests/conftest.py, tests/test_schema.py, tests/test_safety.py | Step 9 |
+| 2026-12-01 | Docs | ADR-015 to 018; superseded notes on data-spec, normalization, PRD, WORKFLOW; README and SOURCES updated | docs/*, README.md, data/raw/SOURCES.md | Keep the docs true to the build |
+| 2026-12-01 | 6 | Images: Commons metadata fetched by script (licence, author, thumbnail URL); Flaticon illustrations from yoga-api with credit; wrong-subject pictures rejected in curated data | scripts/fetch_media.py, data/raw/commons_media.json, scripts/seed.py, data/curated/practices.json (media_reject), db/postgres/01_types.sql (licence list) | OQ8 |
+| 2026-12-01 | 6 | 18 more practices (6 asanas, 12 mudras) from Wikipedia categories and List of mudras, descriptions in our own words | data/curated/practices.json | Load everything the sources hold |
+| 2026-12-01 | 4 | View v_practice_image: own picture or nearest ancestor's | db/postgres/04_views.sql, tests/test_schema.py | Variations get a picture without copying rows |
+| 2026-12-01 | 8 | UI refresh: colour per practice type, picture cards, hero, practice-of-the-day, previous / random / next, hold timer; viva page removed | app/, repos/queries.py | Team feedback: too plain |
 
 ## 7. Open Questions and Proposals
 Add new items at the bottom. Close an item by filling in the Answer and Date, but don't delete it.
@@ -143,6 +157,10 @@ Add new items at the bottom. Close an item by filling in the Answer and Date, bu
 | OQ5 | **Proposal: close two gaps in the FR5 inheritance rule.** *Problem:* (a) step 3 checks only the practice's own categories, so a variation not tagged *inversion*, under a parent that is, escapes the category rule and can show as safe. (b) An inherited rule ends the search, so a parent's *caution* beats an *avoid* category rule on the child. *Options:* **A** keep FR5 as written. **B** step 3 also includes ancestors' categories, which fixes (a) only. **C** the practice's own rule still wins; otherwise take the worst of the nearest ancestor's rule and all category rules of the practice and its ancestors. *Recommendation:* **C**. It keeps the deliberate relaxing in ADR-004 (a wall-supported variation with its own rule), and only a rule written for that exact practice can relax a stricter one. *Affects:* FR5, ADR-004, `v_effective_contra`, the safety test matrix. | 2026-11-09 | Team | Option C accepted. Recorded as ADR-012. | 2026-11-09 |
 | OQ6 | **Proposal: stop calling "no rule found" safe.** *Problem:* US6 labels a practice *safe* when no rule matches. With a limited number of sourced rules, most practices will have no rule, and that only means none was found. *Options:* **A** keep *safe*. **B** rename the label *no known rule*, with one line explaining it. *Recommendation:* **B**, under project priority 1 (safety data is never silently wrong). *Affects:* US6, PRD §2, `v_user_practice_safety`, the UI text. | 2026-11-09 | Team | Option B accepted. Recorded as ADR-013. | 2026-11-09 |
 | OQ7 | **Coverage gap.** The two structured sources give at most about 118 base poses, against the PRD's 150–250 and a total target of at least 450. *Options:* **A** add poses from Wikimedia Commons "Asanas by name" (about 159 subcategories; names only, licence checked per file). **B** rely more on variations, pranayama, mudra, kriya and meditation. **C** ask the professor about a lower target, since RESEARCH §8 notes some flexibility. *Recommendation:* **A + B**, and raise **C** early as a fallback. | 2026-11-09 | Team | A + B, with C as a fallback. | 2026-11-27 |
+| OQ8 | **Images.** The yoga-api PNG/SVG files are the green Flaticon style, not CC0, so none are loaded. *Options:* **A** check the licence of each Wikimedia Commons file named in the Wikipedia table (Commons API) and load only CC0 / CC BY / CC BY-SA with the author; **B** ship without images. *Recommendation:* **A** after the deadline. The app already shows images with credit when `media` has rows. | 2026-12-01 | Team | **Resolved 2026-12-01:** A done (`scripts/fetch_media.py`: 130 open-licence Commons photos, GPL and non-free left out, 12 wrong-subject pictures rejected by eye) plus the yoga-api Flaticon illustrations with credit (team decision, H5 widened). Variations show the base pose's picture (`v_practice_image`). | 2026-12-01 |
+| OQ9 | **NoSQL rubric point.** With MongoDB dropped (ADR-015), does the course still need a NoSQL part? If yes, the smallest addition is a JSONB column or a small Mongo export of the curated JSON. | 2026-12-01 | Team | | |
+| OQ10 | **450 practices.** 236 are loaded (everything in the raw sources, plus 6 asanas and 12 mudras added from Wikipedia's asana categories and *List of mudras*) (the must of 200 is met). More can come from Commons pose names (OQ7 A) and more sourced variations. | 2026-12-01 | Team | | |
+| OQ11 | **Category rule scope.** AYUSH p. 8 says to consult a yoga expert during pregnancy and menstruation, so it is stored as *caution* on every category, which marks every practice. Keep it, or show it only as a banner? | 2026-12-01 | Team | | |
 
 ## 8. Improvements Log (agent improvisations)
 Every time you go beyond or change the plan (section 4.1), log it here so the team can review it. This is where "whatever changes were made" is tracked.
@@ -166,6 +184,13 @@ Every time you go beyond or change the plan (section 4.1), log it here so the te
 | 2026-11-27 | 4 | Small | `yoga_app` gets no DELETE on `practice`, checked by a test | The database itself enforces H8 | db/postgres/05_roles.sql, tests/test_schema.py |
 | 2026-11-27 | 4 | Small | `v_effective_contra` has a `rule_level` column (own / ancestor / category) | The UI and the viva can show where a label came from | db/postgres/04_views.sql |
 | 2026-11-27 | 5 | Small | Mongo validators reject unknown fields (`additionalProperties: false`) | Catches typos in field names when the data is loaded | db/mongo/setup.py |
+| 2026-12-01 | 4 | Medium | Disjoint ISA enforced by a composite foreign key `(practice_id, type)`, with the subtype's type pinned by CHECK | The database, not the app, stops an asana row being attached to a mudra | db/postgres/02_tables.sql, docs/SCHEMA.md |
+| 2026-12-01 | 4 | Medium | `contraindication` keyed by (practice, condition, source) with a `locator` (page) column | A true ternary; two sources can disagree and the worst wins | 02_tables.sql, 04_views.sql, ADR-018 |
+| 2026-12-01 | 4 | Small | The app login is read-only (SELECT and EXECUTE only) | The knowledge base changes only through the seed, run as the owner | 05_roles.sql, tests |
+| 2026-12-01 | 6 | Medium | Kannada names converted from the Wikipedia Devanagari by a fixed Unicode offset, never typed | No hand-typed Kannada errors; a character with no Kannada partner leaves the name empty instead of guessing | scripts/seed.py |
+| 2026-12-01 | 6 | Small | The seed stops on any unknown slug, condition or category instead of skipping it | A typo in the curated JSON can never silently drop a safety rule | scripts/seed.py |
+| 2026-12-01 | 6 | Small | Teaching-convention data (counter-poses, chakra links, body-part tags for non-AYUSH poses) kept in its own file and labelled in the app | Keeps cited facts apart from team-written tags | data/curated/extras.json |
+| 2026-12-01 | 8 | Small | Search also matches Kannada and Devanagari names, and escapes typed `%` and `_` | Typed wildcards cannot change the match | scripts/seed.py, repos/queries.py |
 
 ## 9. How to explain things to the students
 - Use plain words first, then the technical term: *"a table that links two others (a **junction table**)"*.

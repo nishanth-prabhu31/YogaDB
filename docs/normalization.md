@@ -6,6 +6,8 @@
 | **Status** | Draft for team review at Gate A |
 | **Inputs** | [er/er-conceptual.png](er/er-conceptual.png) · [data-spec.md](data-spec.md) |
 
+
+> **Superseded in part (2026-12-01):** the schema was redesigned to be yoga-centric and PostgreSQL-only (ARCHITECTURE ADR-015 to ADR-018). The current tables are in [SCHEMA.md](SCHEMA.md). This file is kept as the record of the earlier design.
 ## 1. ER to relational mapping
 
 Underlined keys are written here as **PK**. In SQL the surrogate key is simply `id`. The ER diagrams label it `practice_id`, `category_id` and so on, so each attribute's name is clear on the page.

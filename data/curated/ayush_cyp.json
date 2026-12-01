@@ -1,0 +1,225 @@
+{
+  "_about": "Facts taken from the Ministry of Ayush Common Yoga Protocol, 2022 edition (data/raw/ayush_cyp_2022.pdf, SHA-256 in data/raw/SOURCES.md), rewritten in our own words. 'locator' is the page number printed on the page (PDF page = printed page + 14). Every safety rule below is in that page's Caution box, or on page 8 for the general rule. Nothing here is guessed: a practice with no Caution box has no rule. Read by scripts/seed.py.",
+
+  "contraindications": [
+    {"practice": "tadasana", "condition": "arthritis", "severity": "modify", "note": "Keep the heels on the floor; do not rise onto the toes.", "locator": "p. 20"},
+    {"practice": "tadasana", "condition": "varicose veins", "severity": "modify", "note": "Keep the heels on the floor; do not rise onto the toes.", "locator": "p. 20"},
+    {"practice": "tadasana", "condition": "vertigo", "severity": "modify", "note": "Keep the heels on the floor; do not rise onto the toes.", "locator": "p. 20"},
+
+    {"practice": "vrikshasana", "condition": "arthritis", "severity": "avoid", "note": "AYUSH advises avoiding this pose with arthritis.", "locator": "p. 21"},
+    {"practice": "vrikshasana", "condition": "vertigo", "severity": "avoid", "note": "AYUSH advises avoiding this pose with vertigo.", "locator": "p. 21"},
+
+    {"practice": "uttanasana", "condition": "heart disease", "severity": "avoid", "note": "AYUSH advises avoiding this forward bend with heart disorders.", "locator": "p. 22"},
+    {"practice": "uttanasana", "condition": "spinal or disc disorder", "severity": "avoid", "note": "AYUSH advises avoiding it with vertebral or disc disorders.", "locator": "p. 22"},
+    {"practice": "uttanasana", "condition": "abdominal inflammation", "severity": "avoid", "note": "AYUSH advises avoiding it with abdominal inflammation.", "locator": "p. 22"},
+    {"practice": "uttanasana", "condition": "hernia", "severity": "avoid", "note": "AYUSH advises avoiding it with hernia.", "locator": "p. 22"},
+    {"practice": "uttanasana", "condition": "peptic or gastric ulcer", "severity": "avoid", "note": "AYUSH advises avoiding it with ulcers.", "locator": "p. 22"},
+    {"practice": "uttanasana", "condition": "glaucoma", "severity": "avoid", "note": "AYUSH advises avoiding it with glaucoma.", "locator": "p. 22"},
+    {"practice": "uttanasana", "condition": "myopia", "severity": "avoid", "note": "AYUSH advises avoiding it with myopia.", "locator": "p. 22"},
+    {"practice": "uttanasana", "condition": "vertigo", "severity": "avoid", "note": "AYUSH advises avoiding it with vertigo.", "locator": "p. 22"},
+
+    {"practice": "ardha-chakrasana", "condition": "vertigo", "severity": "avoid", "note": "Avoid with vertigo or a tendency to lose balance.", "locator": "p. 23"},
+    {"practice": "ardha-chakrasana", "condition": "high blood pressure", "severity": "caution", "note": "People with high blood pressure should bend back with care.", "locator": "p. 23"},
+
+    {"practice": "trikonasana", "condition": "spinal or disc disorder", "severity": "avoid", "note": "AYUSH advises avoiding it with a slipped disc.", "locator": "p. 24"},
+    {"practice": "trikonasana", "condition": "sciatica", "severity": "avoid", "note": "AYUSH advises avoiding it with sciatica.", "locator": "p. 24"},
+    {"practice": "trikonasana", "condition": "recent abdominal surgery", "severity": "avoid", "note": "AYUSH advises avoiding it after abdominal surgery.", "locator": "p. 24"},
+
+    {"practice": "baddha-konasana", "condition": "arthritis", "severity": "avoid", "note": "AYUSH (as Bhadrasana) advises avoiding it with severe arthritis.", "locator": "p. 25"},
+    {"practice": "baddha-konasana", "condition": "sciatica", "severity": "avoid", "note": "AYUSH (as Bhadrasana) advises avoiding it with sciatica.", "locator": "p. 25"},
+
+    {"practice": "vajrasana", "condition": "piles", "severity": "avoid", "note": "AYUSH says people with piles should not practise it.", "locator": "p. 26"},
+    {"practice": "vajrasana", "condition": "knee pain", "severity": "avoid", "note": "AYUSH advises avoiding it with knee pain.", "locator": "p. 26"},
+    {"practice": "vajrasana", "condition": "ankle injury", "severity": "avoid", "note": "AYUSH advises avoiding it with an ankle injury.", "locator": "p. 26"},
+
+    {"practice": "ardha-ushtrasana", "condition": "hernia", "severity": "avoid", "note": "AYUSH advises avoiding it with hernia.", "locator": "p. 27"},
+    {"practice": "ardha-ushtrasana", "condition": "abdominal injury", "severity": "avoid", "note": "AYUSH advises avoiding it with abdominal injuries.", "locator": "p. 27"},
+    {"practice": "ardha-ushtrasana", "condition": "arthritis", "severity": "avoid", "note": "AYUSH advises avoiding it with arthritis.", "locator": "p. 27"},
+    {"practice": "ardha-ushtrasana", "condition": "vertigo", "severity": "avoid", "note": "AYUSH advises avoiding it with vertigo.", "locator": "p. 27"},
+
+    {"practice": "ushtrasana", "condition": "heart disease", "severity": "avoid", "note": "AYUSH says people with heart disease should not practise it.", "locator": "p. 28"},
+    {"practice": "ushtrasana", "condition": "hernia", "severity": "avoid", "note": "AYUSH says people with hernia should not practise it.", "locator": "p. 28"},
+
+    {"practice": "sasakasana", "condition": "knee osteoarthritis", "severity": "avoid", "note": "AYUSH advises avoiding it with osteoarthritis of the knees.", "locator": "p. 29"},
+    {"practice": "sasakasana", "condition": "back pain", "severity": "avoid", "note": "AYUSH advises avoiding it with acute backache.", "locator": "p. 29"},
+
+    {"practice": "uttana-mandukasana", "condition": "knee pain", "severity": "avoid", "note": "AYUSH advises avoiding it with severe knee joint pain.", "locator": "p. 30"},
+
+    {"practice": "vakrasana", "condition": "back pain", "severity": "avoid", "note": "AYUSH advises avoiding it with acute back pain.", "locator": "p. 31"},
+    {"practice": "vakrasana", "condition": "spinal or disc disorder", "severity": "avoid", "note": "AYUSH advises avoiding it with spinal disorders.", "locator": "p. 31"},
+    {"practice": "vakrasana", "condition": "recent abdominal surgery", "severity": "avoid", "note": "AYUSH advises avoiding it after abdominal surgery.", "locator": "p. 31"},
+    {"practice": "vakrasana", "condition": "menstruation", "severity": "avoid", "note": "AYUSH advises avoiding it during menstruation.", "locator": "p. 31"},
+
+    {"practice": "makarasana", "condition": "pregnancy", "severity": "avoid", "note": "AYUSH advises avoiding this prone pose during pregnancy.", "locator": "p. 32"},
+    {"practice": "makarasana", "condition": "frozen shoulder", "severity": "avoid", "note": "AYUSH advises avoiding it with frozen shoulder.", "locator": "p. 32"},
+
+    {"practice": "bhujangasana", "condition": "recent abdominal surgery", "severity": "avoid", "note": "AYUSH advises avoiding it for 2 to 3 months after abdominal surgery.", "locator": "p. 33"},
+    {"practice": "bhujangasana", "condition": "hernia", "severity": "avoid", "note": "AYUSH says people with hernia should not practise it.", "locator": "p. 33"},
+    {"practice": "bhujangasana", "condition": "peptic or gastric ulcer", "severity": "avoid", "note": "AYUSH says people with ulcers should not practise it.", "locator": "p. 33"},
+
+    {"practice": "shalabhasana", "condition": "back pain", "severity": "caution", "note": "With severe lower back pain, proceed cautiously.", "locator": "p. 34"},
+    {"practice": "shalabhasana", "condition": "high blood pressure", "severity": "avoid", "note": "AYUSH advises avoiding it with high blood pressure.", "locator": "p. 34"},
+    {"practice": "shalabhasana", "condition": "peptic or gastric ulcer", "severity": "avoid", "note": "AYUSH advises avoiding it with a peptic ulcer.", "locator": "p. 34"},
+    {"practice": "shalabhasana", "condition": "hernia", "severity": "avoid", "note": "AYUSH advises avoiding it with hernia.", "locator": "p. 34"},
+
+    {"practice": "setu-bandha-sarvangasana", "condition": "peptic or gastric ulcer", "severity": "avoid", "note": "AYUSH (as Setubandhasana) says people with ulcers should not practise it.", "locator": "p. 35"},
+    {"practice": "setu-bandha-sarvangasana", "condition": "hernia", "severity": "avoid", "note": "AYUSH (as Setubandhasana) says people with hernia should not practise it.", "locator": "p. 35"},
+
+    {"practice": "uttanapadasana", "condition": "high blood pressure", "severity": "modify", "note": "Raise one leg at a time, and do not hold the breath.", "locator": "p. 36"},
+    {"practice": "uttanapadasana", "condition": "back pain", "severity": "modify", "note": "Raise one leg at a time, and do not hold the breath.", "locator": "p. 36"},
+
+    {"practice": "ardha-halasana", "condition": "back pain", "severity": "modify", "note": "With lower back pain, do not raise both legs together.", "locator": "p. 37"},
+    {"practice": "ardha-halasana", "condition": "abdominal injury", "severity": "avoid", "note": "AYUSH advises avoiding it with abdominal injuries.", "locator": "p. 37"},
+    {"practice": "ardha-halasana", "condition": "hernia", "severity": "avoid", "note": "AYUSH advises avoiding it with hernia.", "locator": "p. 37"},
+
+    {"practice": "pavanamuktasana", "condition": "abdominal injury", "severity": "avoid", "note": "AYUSH advises avoiding it with abdominal injuries.", "locator": "p. 38"},
+    {"practice": "pavanamuktasana", "condition": "hernia", "severity": "avoid", "note": "AYUSH advises avoiding it with hernia.", "locator": "p. 38"},
+    {"practice": "pavanamuktasana", "condition": "sciatica", "severity": "avoid", "note": "AYUSH advises avoiding it with sciatica.", "locator": "p. 38"},
+    {"practice": "pavanamuktasana", "condition": "back pain", "severity": "avoid", "note": "AYUSH advises avoiding it with severe back pain.", "locator": "p. 38"},
+    {"practice": "pavanamuktasana", "condition": "pregnancy", "severity": "avoid", "note": "AYUSH advises avoiding it during pregnancy.", "locator": "p. 38"},
+
+    {"practice": "kapalabhati", "condition": "heart disease", "severity": "avoid", "note": "AYUSH advises avoiding it with cardiac conditions.", "locator": "p. 41"},
+    {"practice": "kapalabhati", "condition": "vertigo", "severity": "avoid", "note": "AYUSH advises avoiding it with giddiness or vertigo.", "locator": "p. 41"},
+    {"practice": "kapalabhati", "condition": "high blood pressure", "severity": "avoid", "note": "AYUSH advises avoiding it with high blood pressure.", "locator": "p. 41"},
+    {"practice": "kapalabhati", "condition": "epilepsy", "severity": "avoid", "note": "AYUSH advises avoiding it with epilepsy.", "locator": "p. 41"},
+    {"practice": "kapalabhati", "condition": "migraine", "severity": "avoid", "note": "AYUSH advises avoiding it with migraine.", "locator": "p. 41"},
+    {"practice": "kapalabhati", "condition": "history of stroke", "severity": "avoid", "note": "AYUSH advises avoiding it after a stroke.", "locator": "p. 41"},
+    {"practice": "kapalabhati", "condition": "frequent nosebleeds", "severity": "avoid", "note": "AYUSH advises avoiding it with chronic bleeding from the nose.", "locator": "p. 41"},
+    {"practice": "kapalabhati", "condition": "hernia", "severity": "avoid", "note": "AYUSH advises avoiding it with hernia.", "locator": "p. 41"},
+    {"practice": "kapalabhati", "condition": "peptic or gastric ulcer", "severity": "avoid", "note": "AYUSH advises avoiding it with a gastric ulcer.", "locator": "p. 41"},
+    {"practice": "kapalabhati", "condition": "pregnancy", "severity": "avoid", "note": "AYUSH advises avoiding it during pregnancy.", "locator": "p. 41"},
+    {"practice": "kapalabhati", "condition": "menstruation", "severity": "avoid", "note": "AYUSH advises avoiding it during the menstrual cycle.", "locator": "p. 41"},
+
+    {"practice": "sitali", "condition": "severe cold or cough", "severity": "avoid", "note": "AYUSH says people with a severe cold or cough should not do it.", "locator": "p. 45"},
+    {"practice": "sitali", "condition": "tonsillitis", "severity": "avoid", "note": "AYUSH says people with tonsillitis should not do it.", "locator": "p. 45"},
+
+    {"practice": "bhramari", "condition": "nose or ear infection", "severity": "avoid", "note": "AYUSH advises avoiding it with nose or ear infections.", "locator": "p. 47"}
+  ],
+
+  "category_rules": {
+    "_about": "Page 8 (General guidelines, Before the practice): yoga experts should be consulted before yogic practices during pregnancy and menstruation. That applies to every practice, so it is written once per category; every practice has at least one category.",
+    "conditions": ["pregnancy", "menstruation"],
+    "severity": "caution",
+    "note": "AYUSH general guideline: consult a yoga expert before practising during pregnancy or menstruation.",
+    "locator": "p. 8"
+  },
+
+  "general_guidance": "AYUSH also advises anyone with a chronic disease, pain or a heart problem to consult a physician or yoga expert before starting, and not to practise when exhausted, ill, rushed or acutely stressed (p. 8).",
+
+  "benefits": {
+    "tadasana": ["body stability", "posture correction"],
+    "vrikshasana": ["balance", "concentration"],
+    "uttanasana": ["spinal flexibility", "digestion", "menstrual comfort"],
+    "ardha-chakrasana": ["spinal flexibility", "neck comfort"],
+    "trikonasana": ["spinal flexibility", "leg strength", "lung capacity"],
+    "baddha-konasana": ["mental calm", "menstrual comfort"],
+    "vajrasana": ["digestion", "leg strength"],
+    "ardha-ushtrasana": ["back strength", "constipation relief", "back pain relief"],
+    "ushtrasana": ["back pain relief", "digestion"],
+    "sasakasana": ["stress relief", "constipation relief", "digestion", "back pain relief"],
+    "uttana-mandukasana": ["back pain relief", "lung capacity"],
+    "vakrasana": ["spinal flexibility", "diabetes management support"],
+    "makarasana": ["whole-body relaxation", "back pain relief"],
+    "bhujangasana": ["stress relief", "constipation relief", "back pain relief"],
+    "shalabhasana": ["sciatica relief", "lung capacity"],
+    "setu-bandha-sarvangasana": ["anxiety relief", "back strength", "digestion", "constipation relief"],
+    "uttanapadasana": ["digestion", "abdominal strength", "anxiety relief"],
+    "ardha-halasana": ["constipation relief"],
+    "pavanamuktasana": ["constipation relief", "digestion", "back strength"],
+    "shavasana": ["stress relief", "whole-body relaxation"],
+    "kapalabhati": ["sinus cleansing", "respiratory health"],
+    "nadi-shodhana": ["concentration", "stress relief"],
+    "sitali": ["cooling", "blood pressure support"],
+    "bhramari": ["stress relief", "anxiety relief", "concentration"],
+    "dhyana": ["concentration", "stress relief", "emotional balance"]
+  },
+  "benefit_pages": {
+    "tadasana": "p. 20", "vrikshasana": "p. 21", "uttanasana": "p. 22", "ardha-chakrasana": "p. 23", "trikonasana": "p. 24",
+    "baddha-konasana": "p. 25", "vajrasana": "p. 26", "ardha-ushtrasana": "p. 27", "ushtrasana": "p. 28", "sasakasana": "p. 29",
+    "uttana-mandukasana": "p. 30", "vakrasana": "p. 31", "makarasana": "p. 32", "bhujangasana": "p. 33", "shalabhasana": "p. 34",
+    "setu-bandha-sarvangasana": "p. 35", "uttanapadasana": "p. 36", "ardha-halasana": "p. 37", "pavanamuktasana": "p. 38",
+    "shavasana": "p. 39", "kapalabhati": "p. 41", "nadi-shodhana": "p. 43", "sitali": "p. 44", "bhramari": "p. 47", "dhyana": "p. 48"
+  },
+
+  "body_parts": {
+    "_about": "Only where the Benefits box names the body part and what the pose does to it.",
+    "trikonasana": {"calves": "strengthen", "thighs": "strengthen", "waist": "strengthen", "spine": "stretch"},
+    "vajrasana": {"thighs": "strengthen", "calves": "strengthen"},
+    "ardha-chakrasana": {"spine": "strengthen"},
+    "ardha-ushtrasana": {"upper back": "strengthen", "neck": "strengthen"},
+    "uttanasana": {"spine": "stretch"},
+    "setu-bandha-sarvangasana": {"lower back": "strengthen", "abdomen": "stretch"},
+    "uttanapadasana": {"abdomen": "strengthen", "pelvic floor": "strengthen"},
+    "pavanamuktasana": {"waist": "stretch", "lower back": "strengthen"},
+    "vakrasana": {"spine": "stretch"},
+    "shavasana": {"spine": "relax"},
+    "makarasana": {"spine": "relax"}
+  },
+
+  "steps": {
+    "tadasana": ["Stand with the feet about two inches apart.", "Breathing in, lift the arms forward to shoulder height.", "Interlock the fingers, turn the palms outward and, breathing in, raise the arms overhead.", "Rise onto the toes and stay for 10 to 30 seconds, breathing normally.", "Breathing out, lower the heels, release the fingers and bring the arms down."],
+    "vrikshasana": ["Stand with the feet two inches apart and fix the gaze on a point ahead.", "Breathing out, place the right foot on the inside of the left thigh, heel near the top of the thigh.", "Breathing in, raise the arms and join the palms overhead.", "Stay for 10 to 30 seconds, breathing normally.", "Breathing out, lower the arms and the leg, then repeat on the other side."],
+    "uttanasana": ["Stand straight with the feet two inches apart.", "Breathing in, raise the arms and stretch up from the waist.", "Breathing out, bend forward until the palms rest on the floor, keeping the back as long as possible.", "Stay for 10 to 30 seconds, breathing normally.", "Breathing in, come up slowly with the arms overhead, then lower the arms as you breathe out."],
+    "ardha-chakrasana": ["Stand with the feet two inches apart.", "Support the back of the waist with the fingers, elbows parallel.", "Breathing in, let the head drop back gently.", "Breathing out, bend back from the lower back.", "Stay for 10 to 30 seconds, then come up slowly as you breathe in."],
+    "trikonasana": ["Stand with the feet about three feet apart.", "Breathing in, raise both arms sideways to shoulder height.", "Turn the right foot out and, breathing out, bend to the right so the right hand reaches just behind the right foot.", "Keep the left arm in line with the right and look up at the left hand.", "Stay for 10 to 30 seconds, come up as you breathe in, and repeat on the left side."],
+    "baddha-konasana": ["Sit with the legs stretched forward and the hands beside the hips.", "Bring the soles of the feet together.", "Breathing out, hold the toes with clasped hands.", "Breathing in, draw the heels as close to the body as is comfortable.", "Stay for 10 to 30 seconds with normal breathing; put a cushion under the knees if they do not reach the floor."],
+    "vajrasana": ["Sit with the legs stretched forward, hands beside the body.", "Fold the right leg and place the foot under the right buttock, then do the same with the left.", "Let the big toes touch and sit in the space between the heels.", "Rest the hands on the knees, keep the spine upright and look ahead or close the eyes.", "Stay for 10 to 30 seconds with normal breathing."],
+    "ardha-ushtrasana": ["Sit in Vajrasana, then stand up on the knees.", "Place the hands on the hips, fingers pointing down, elbows parallel.", "Breathing in, tip the head back gently.", "Breathing out, bend the trunk back as far as is comfortable, thighs vertical.", "Stay for 10 to 30 seconds and come back up as you breathe in."],
+    "ushtrasana": ["Sit in Vajrasana, then stand on the knees with knees and feet a little apart.", "Breathing in, bend back and place the right palm on the right heel and the left palm on the left heel.", "Keep the thighs vertical and do not jerk the neck.", "Stay for 10 to 30 seconds with normal breathing.", "Come back up as you breathe in and sit in Vajrasana."],
+    "sasakasana": ["Sit in Vajrasana and spread the knees wide, big toes touching.", "Breathing in, place the palms on the floor between the knees.", "Breathing out, slide the arms forward and lower the chin to the floor.", "Stay for 10 to 30 seconds with normal breathing.", "Come back up to Vajrasana."],
+    "uttana-mandukasana": ["Sit in Vajrasana and spread the knees wide, big toes touching.", "Raise the right arm, fold it and place the palm on the left shoulder blade behind the head.", "Fold the left arm the same way onto the right shoulder blade.", "Stay for 10 to 30 seconds with normal breathing.", "Release in reverse order and relax."],
+    "vakrasana": ["Sit with the legs straight in Dandasana.", "Bend the right leg and place the right foot beside the left knee.", "Bring the left arm round the right knee and hold the right big toe or place the palm beside the right foot.", "Place the right palm on the floor behind you and, breathing out, twist to the right.", "Stay for 10 to 30 seconds, release as you breathe in, and repeat on the other side."],
+    "makarasana": ["Lie on the stomach with the feet wide apart, toes pointing out.", "Fold the arms and rest the right palm on the left palm.", "Turn the head to one side and rest it on the hands.", "Close the eyes and relax the whole body."],
+    "bhujangasana": ["Lie on the stomach, legs together, forehead on the floor.", "Place the palms beside the chest and lift the elbows off the floor.", "Breathing in, lift the head and chest up to the navel region, elbows parallel.", "Stay for 10 to 30 seconds with normal breathing, keeping the legs firm.", "Breathing out, lower the forehead and relax in Makarasana."],
+    "shalabhasana": ["Lie on the stomach in Makarasana, then rest the chin on the floor with hands beside the body.", "Breathing in, lift the legs off the floor as far as is comfortable, without bending the knees.", "Stretch the arms and legs to help lift the body.", "Stay for 10 to 30 seconds with normal breathing.", "Breathing out, lower the legs and relax in Makarasana."],
+    "setu-bandha-sarvangasana": ["Lie on the back.", "Bend the knees and bring the heels near the buttocks.", "Hold the ankles, keeping knees and feet in a line.", "Breathing in, lift the buttocks and trunk to make a bridge; head, neck and shoulders stay on the floor.", "Stay for 10 to 30 seconds, then lower slowly as you breathe out and relax."],
+    "uttanapadasana": ["Lie on the back with the legs straight and hands by the sides.", "Breathing in, raise both legs without bending the knees to about 30 degrees.", "Stay for 10 to 30 seconds with normal breathing.", "Breathing out, lower the legs slowly and relax."],
+    "ardha-halasana": ["Lie on the back with the palms on the floor beside the body.", "Breathing in, raise both legs without bending the knees to 90 degrees.", "Keep the body straight from hips to shoulders and stay for 10 to 30 seconds.", "Breathing out, lower the legs slowly without lifting the head."],
+    "pavanamuktasana": ["Lie flat on the back and bend both knees.", "Breathing out, bring the knees to the chest and hold the shins with interlocked fingers.", "Breathing out, lift the head so the chin or nose comes towards the knees.", "Stay for 10 to 30 seconds with normal breathing.", "Lower the head, then the legs as you breathe out, and rest."],
+    "shavasana": ["Lie on the back with arms and legs comfortably apart.", "Turn the palms up and close the eyes.", "Relax the whole body part by part.", "Notice the natural breath and let it become slow and quiet.", "Stay until you feel refreshed."],
+    "kapalabhati": ["Sit in any comfortable seated pose with the eyes closed.", "Breathe in deeply through both nostrils.", "Breathe out forcefully by pulling in the abdomen; let the in-breath happen by itself.", "Repeat quickly without strain, then take a deep breath and relax: that is one round.", "Rest for a moment between rounds."],
+    "nadi-shodhana": ["Sit comfortably with the spine and head straight and the eyes closed.", "Rest the left hand on the left knee in Jnana mudra and hold the right hand in Nasagra mudra.", "Close the right nostril with the thumb and breathe in through the left.", "Close the left nostril and breathe out through the right; breathe in through the right.", "Close the right nostril and breathe out through the left: that is one round. Do five rounds."],
+    "sitali": ["Sit in any comfortable seated pose with the hands on the knees.", "Roll the sides of the tongue to make a tube.", "Breathe in slowly through the tongue, filling the lungs.", "Draw the tongue in, close the mouth and breathe out slowly through the nose.", "Repeat for five rounds."],
+    "bhramari": ["Sit comfortably with the eyes closed.", "Breathe in deeply through the nose.", "Breathe out slowly while making a steady, deep humming sound: one round.", "Repeat for five rounds.", "For the second form, close the eyes, nose sides, mouth and ears with the fingers (Shanmukhi mudra) while humming."],
+    "dhyana": ["Sit in any comfortable pose with the hands in Jnana or Dhyana mudra.", "Keep the arms and shoulders loose and relaxed.", "Close the eyes gently with a slightly lifted face.", "Rest the attention lightly between the eyebrows and stay aware of the breath.", "Let thoughts settle and stay for as long as is comfortable."]
+  },
+
+  "props": [
+    {"practice": "baddha-konasana", "prop": "cushion", "is_required": false, "purpose": "Under the knees if the thighs do not reach the floor (AYUSH p. 25)."}
+  ],
+
+  "preparatory_links": [
+    {"from": "vajrasana", "to": "ardha-ushtrasana", "note": "Starting position (sthiti) in the AYUSH protocol."},
+    {"from": "vajrasana", "to": "ushtrasana", "note": "Starting position (sthiti) in the AYUSH protocol."},
+    {"from": "vajrasana", "to": "sasakasana", "note": "Starting position (sthiti) in the AYUSH protocol."},
+    {"from": "vajrasana", "to": "uttana-mandukasana", "note": "Starting position (sthiti) in the AYUSH protocol."},
+    {"from": "makarasana", "to": "bhujangasana", "note": "Starting position (sthiti) in the AYUSH protocol."},
+    {"from": "makarasana", "to": "shalabhasana", "note": "Starting position (sthiti) in the AYUSH protocol."},
+    {"from": "saral-bhujangasana", "to": "bhujangasana", "note": "AYUSH teaches the easy cobra first, then the full cobra (p. 33)."},
+    {"from": "bhujangasana", "to": "shalabhasana", "note": "AYUSH notes the locust is more beneficial after the cobra (p. 34)."},
+    {"from": "shavasana", "to": "setu-bandha-sarvangasana", "note": "Starting position (sthiti) in the AYUSH protocol."},
+    {"from": "shavasana", "to": "uttanapadasana", "note": "Starting position (sthiti) in the AYUSH protocol."},
+    {"from": "shavasana", "to": "ardha-halasana", "note": "Starting position (sthiti) in the AYUSH protocol."},
+    {"from": "shavasana", "to": "pavanamuktasana", "note": "Starting position (sthiti) in the AYUSH protocol."},
+    {"from": "tadasana", "to": "vrikshasana", "note": "Starting position (sthiti: samasthiti) in the AYUSH protocol."},
+    {"from": "tadasana", "to": "trikonasana", "note": "Starting position (sthiti: samasthiti) in the AYUSH protocol."}
+  ],
+
+  "chakras": [
+    {"practice": "uttanapadasana", "chakra": "Manipura", "role": "primary", "why": "AYUSH p. 36: helps balance the navel centre (Nabhi, Manipura chakra)."},
+    {"practice": "dhyana", "chakra": "Ajna", "role": "primary", "why": "AYUSH p. 48: mild focus between the eyebrows."}
+  ],
+
+  "sequence": {
+    "slug": "common-yoga-protocol",
+    "name": "Common Yoga Protocol (postures to meditation)",
+    "description": "The posture, breathing and meditation part of the Government of India's protocol for the International Day of Yoga, in its printed order. Hold times are planning estimates: AYUSH gives 10 to 30 seconds for each posture, and the breathing practices are timed at about a minute per set of rounds.",
+    "items": [
+      ["tadasana", 30], ["vrikshasana", 30], ["uttanasana", 30], ["ardha-chakrasana", 30], ["trikonasana", 30],
+      ["baddha-konasana", 30], ["vajrasana", 30], ["ardha-ushtrasana", 30], ["ushtrasana", 30], ["sasakasana", 30],
+      ["uttana-mandukasana", 30], ["vakrasana", 30], ["makarasana", 30], ["bhujangasana", 30], ["shalabhasana", 30],
+      ["setu-bandha-sarvangasana", 30], ["uttanapadasana", 30], ["ardha-halasana", 30], ["pavanamuktasana", 30],
+      ["shavasana", 120], ["kapalabhati", 90], ["nadi-shodhana", 90], ["sitali", 60], ["bhramari", 60], ["dhyana", 300]
+    ]
+  }
+}

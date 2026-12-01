@@ -1,0 +1,107 @@
+{
+  "_about": "Hand-written lookup data. Every fact here is either a plain label or traceable to the source named next to it. Read by scripts/seed.py.",
+
+  "sources": [
+    {"key": "ayush_cyp", "title": "Common Yoga Protocol (2022 edition)", "author": "Ministry of Ayush, Government of India", "year": 2022,
+     "url": "https://www.sanskrit.nic.in/uploads/CYP_2022/English.pdf", "src_type": "government",
+     "licence": "Government publication; facts used in our own words"},
+    {"key": "wiki_asanas", "title": "List of asanas (revision 1377850298)", "author": "Wikipedia contributors", "year": 2026,
+     "url": "https://en.wikipedia.org/w/index.php?title=List_of_asanas&oldid=1377850298", "src_type": "website",
+     "licence": "CC BY-SA 4.0"},
+    {"key": "yoga_api", "title": "yoga-api pose list", "author": "alexcumplido", "year": 2023,
+     "url": "https://github.com/alexcumplido/yoga-api", "src_type": "dataset",
+     "licence": "MIT (code and structure); only pose names are used"}
+  ],
+
+  "source_texts_extra": [
+    {"abbrev": "YS", "title": "Yoga Sutras of Patanjali", "era": "c. 2nd century BCE to 4th century CE", "sort_century": 2}
+  ],
+
+  "limbs": [
+    {"position": 1, "name_sa": "Yama", "name_en": "Ethical restraints"},
+    {"position": 2, "name_sa": "Niyama", "name_en": "Personal observances"},
+    {"position": 3, "name_sa": "Asana", "name_en": "Posture"},
+    {"position": 4, "name_sa": "Pranayama", "name_en": "Breath control"},
+    {"position": 5, "name_sa": "Pratyahara", "name_en": "Withdrawal of the senses"},
+    {"position": 6, "name_sa": "Dharana", "name_en": "Concentration"},
+    {"position": 7, "name_sa": "Dhyana", "name_en": "Meditation"},
+    {"position": 8, "name_sa": "Samadhi", "name_en": "Absorption"}
+  ],
+
+  "traditions": [
+    {"name": "Classical hatha yoga", "description": "Practices described in medieval hatha texts such as the Hatha Yoga Pradipika (15th century) and the Gheranda Samhita (17th century)."},
+    {"name": "Krishnamacharya lineage", "description": "Poses first described by Tirumalai Krishnamacharya (about 1940) and the teachers who learned from him."},
+    {"name": "Iyengar yoga", "description": "Poses first described in B. K. S. Iyengar's Light on Yoga (1966)."},
+    {"name": "Modern postural yoga", "description": "Poses first described in the 20th or 21st century outside the two lineages above."},
+    {"name": "Yin yoga", "description": "Passive versions of poses held for several minutes; the names come from the Yin column of the Wikipedia list."},
+    {"name": "AYUSH Common Yoga Protocol", "description": "The Government of India's standard practice sequence for the International Day of Yoga."}
+  ],
+
+  "categories": [
+    {"name": "standing", "cat_group": "position"},
+    {"name": "sitting", "cat_group": "position"},
+    {"name": "kneeling", "cat_group": "position"},
+    {"name": "prone", "cat_group": "position"},
+    {"name": "supine", "cat_group": "position"},
+    {"name": "side-lying", "cat_group": "position"},
+    {"name": "balancing", "cat_group": "position"},
+    {"name": "inversion", "cat_group": "position"},
+    {"name": "forward bend", "cat_group": "action"},
+    {"name": "backbend", "cat_group": "action"},
+    {"name": "twist", "cat_group": "action"},
+    {"name": "breathing", "cat_group": "action"},
+    {"name": "hand gesture", "cat_group": "action"},
+    {"name": "energy lock", "cat_group": "action"},
+    {"name": "cleansing", "cat_group": "action"},
+    {"name": "meditative", "cat_group": "effect"},
+    {"name": "relaxation", "cat_group": "effect"},
+    {"name": "yin", "cat_group": "style"}
+  ],
+
+  "chakras": [
+    {"position": 1, "name_sa": "Muladhara", "name_en": "Root", "location": "base of the spine"},
+    {"position": 2, "name_sa": "Svadhisthana", "name_en": "Sacral", "location": "lower abdomen"},
+    {"position": 3, "name_sa": "Manipura", "name_en": "Navel", "location": "navel"},
+    {"position": 4, "name_sa": "Anahata", "name_en": "Heart", "location": "centre of the chest"},
+    {"position": 5, "name_sa": "Vishuddha", "name_en": "Throat", "location": "throat"},
+    {"position": 6, "name_sa": "Ajna", "name_en": "Third eye", "location": "between the eyebrows"},
+    {"position": 7, "name_sa": "Sahasrara", "name_en": "Crown", "location": "top of the head"}
+  ],
+
+  "conditions": [
+    {"name": "arthritis", "cond_type": "chronic"},
+    {"name": "knee osteoarthritis", "cond_type": "chronic"},
+    {"name": "knee pain", "cond_type": "injury"},
+    {"name": "ankle injury", "cond_type": "injury"},
+    {"name": "varicose veins", "cond_type": "chronic"},
+    {"name": "vertigo", "cond_type": "chronic"},
+    {"name": "heart disease", "cond_type": "chronic"},
+    {"name": "high blood pressure", "cond_type": "chronic"},
+    {"name": "spinal or disc disorder", "cond_type": "chronic"},
+    {"name": "sciatica", "cond_type": "chronic"},
+    {"name": "back pain", "cond_type": "temporary"},
+    {"name": "hernia", "cond_type": "chronic"},
+    {"name": "peptic or gastric ulcer", "cond_type": "chronic"},
+    {"name": "abdominal inflammation", "cond_type": "temporary"},
+    {"name": "abdominal injury", "cond_type": "injury"},
+    {"name": "recent abdominal surgery", "cond_type": "temporary"},
+    {"name": "glaucoma", "cond_type": "chronic"},
+    {"name": "myopia", "cond_type": "chronic"},
+    {"name": "piles", "cond_type": "chronic"},
+    {"name": "pregnancy", "cond_type": "temporary"},
+    {"name": "menstruation", "cond_type": "temporary"},
+    {"name": "frozen shoulder", "cond_type": "injury"},
+    {"name": "epilepsy", "cond_type": "chronic"},
+    {"name": "migraine", "cond_type": "chronic"},
+    {"name": "history of stroke", "cond_type": "chronic"},
+    {"name": "frequent nosebleeds", "cond_type": "chronic"},
+    {"name": "severe cold or cough", "cond_type": "temporary"},
+    {"name": "tonsillitis", "cond_type": "temporary"},
+    {"name": "nose or ear infection", "cond_type": "temporary"}
+  ],
+
+  "body_parts": ["spine", "neck", "shoulders", "arms", "wrists", "chest", "abdomen", "lower back", "upper back",
+                 "hips", "hamstrings", "thighs", "knees", "calves", "ankles", "pelvic floor", "waist"],
+
+  "props": ["cushion", "wall", "neti pot", "rubber catheter", "cloth strip", "candle"]
+}

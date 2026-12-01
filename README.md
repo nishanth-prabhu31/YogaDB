@@ -1,58 +1,53 @@
 # Yoga KB 🧘
-**A safety-aware yoga knowledge base.** Tell it your health conditions and it labels about 500 yoga practices *avoid*, *modify*, *caution* or *no known rule*, with the reason and a source for every rule it finds.
+**A yoga-centric, safety-aware knowledge base.** 236 practices (asanas and their variations, pranayama, mudra, bandha, kriya, meditation) with names in English, Sanskrit and Kannada. Pick your health conditions and every practice is labelled *avoid*, *modify*, *caution* or *no known rule*, with the reason and the source page for every rule.
 
-DBMS Experiential Learning project · PostgreSQL + MongoDB + Python
+DBMS Experiential Learning project · PostgreSQL + Python (Streamlit)
 
 ---
 
 ## Why
-Yoga apps list poses, but none of the free ones can answer *"I have glaucoma and a bad knee, what's safe for me?"* with structured, sourced data. That's the gap we fill.
+Yoga apps list poses, but none of the free ones can answer *"I have high blood pressure and a bad knee, what should I avoid?"* with structured, sourced data. That's the gap we fill.
 
 ## Stack
 | Part | Tech | Holds |
 |---|---|---|
-| Relational DB | PostgreSQL (Neon / Supabase) | Practices, names (English / Sanskrit / Kannada), categories, benefits, conditions, contraindications, sources, user data |
-| NoSQL DB | MongoDB (Atlas) | Step-by-step instructions, practice session logs |
-| App | Python + Streamlit | Browse, search, "safe for me", favourites, practice log, admin |
+| Database | PostgreSQL 18 (local) | Practices and their subtypes, names, steps, sequences, categories, body parts, chakras, benefits, texts, conditions, contraindications, sources |
+| App | Python + Streamlit | Explore, search, practice detail, sequences, condition checker |
 
 ## Status
-🟡 **Database phase.** The design is signed off, and the PostgreSQL schema and MongoDB collections are built and tested. Seed data and the app come next. Live progress is in [AGENTS.md → Status Board](AGENTS.md#5-status-board).
+🟡 **Database and app built; documents next.** The schema, seed data (236 practices, 138 credited images), app and tests (44 passing) work locally. The ER and DFD diagrams, report and viva sheet come next. Live progress is in [AGENTS.md → Status Board](AGENTS.md#5-status-board).
 
 ## Docs: start here
-| File | What's inside | Read time |
-|---|---|---|
-| [docs/PRD.md](docs/PRD.md) | What we're building: features, user stories, rubric mapping | 10 min |
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | How it's built: diagrams, all 16 tables, security, decisions | 15 min |
-| [docs/WORKFLOW.md](docs/WORKFLOW.md) | Step 0 → submission, with a checklist for each step | 10 min |
-| [docs/RESEARCH.md](docs/RESEARCH.md) | Datasets, image sources, evidence, competitors | 10 min |
-| [AGENTS.md](AGENTS.md) | Build manual, plus the live status, change log and open questions | 5 min |
+| File | What's inside |
+|---|---|
+| [docs/SCHEMA.md](docs/SCHEMA.md) | **The current schema**: every table, where each ER component lives, views, roles |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Decisions (ADRs), including the 2026-12-01 redesign (ADR-015 to ADR-018) |
+| [docs/PRD.md](docs/PRD.md) | What we set out to build, and the rubric mapping |
+| [docs/RESEARCH.md](docs/RESEARCH.md) | Datasets, licences, evidence |
+| [AGENTS.md](AGENTS.md) | Build manual, plus the live status, change log and open questions |
 
-## The plan in one picture
+## Run it (Windows, native PostgreSQL)
+You need Python 3.11+ and PostgreSQL running on localhost:5432. Put the `postgres` superuser password in `.env` as `PG_SUPERUSER_PASSWORD` (copy `.env.example` first).
 ```
-Design ──► Database ──► App ──► Deploy + freeze v1.0-mvp ──► Innovations ──► Report
-(spec, ER,   (schema,     (search,   (safe working version     (fuzzy search,
- 3NF)         seed ~500)   safe-for-me) saved)                   triggers, sequences…)
-```
-
-## Run it
-You'll need Python 3.12+, a `.env` file (copy `.env.example`), and access to the two cloud databases.
-You also need Docker Desktop, which runs both databases locally.
-```
-py -3.13 -m venv .venv
-.venv\Scripts\activate
 pip install -r requirements.txt
-docker compose up -d
-python scripts/ping.py
-python scripts/apply_schema.py
-python scripts/apply_schema.py TEST_PG_DSN
-python db/mongo/setup.py
-pytest
+python scripts/setup_local_db.py            # roles, databases, passwords into .env (once)
+python scripts/apply_schema.py              # build the schema in yoga_kb
+python scripts/seed.py                      # load the data (safe to re-run)
+python scripts/check_data.py                # business-rule checks
+pytest                                      # 42 tests on the separate yoga_test database
+streamlit run app/app.py                    # open http://localhost:8501
 ```
-`ping.py` prints the version of both databases when the connection works. The app itself comes in Step 8.
+`python scripts/apply_schema.py PG_DSN --reset` drops and rebuilds the development schema.
+
+## Where the data comes from
+- **Safety rules, benefits, steps, the CYP sequence:** Ministry of Ayush, *Common Yoga Protocol* (2022), cited by page. Rewritten in our own words.
+- **Pose names, types, earliest texts:** Wikipedia, *List of asanas*, revision 1377850298 (CC BY-SA 4.0).
+- **Alternative spellings:** the yoga-api project (names only).
+- Everything else (pranayama, mudra, bandha, kriya, meditation, variations) is in `data/curated/*.json`, written by the team. Tags that are teaching convention rather than a cited fact are marked as such.
 
 ## Team
 - Nishanth
 - `<teammate>`
 
 ## Disclaimer
-This is an educational database project, **not medical advice**. Talk to a qualified professional before starting any yoga practice if you have a health condition.
+This is an educational database project, **not medical advice**. *No known rule* means this database has no rule, not that a practice is safe. Talk to a qualified professional before starting any yoga practice if you have a health condition.
