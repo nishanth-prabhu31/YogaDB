@@ -56,7 +56,7 @@ def add_source(db):
 
 
 def add_condition(db, name="test condition"):
-    return one(db, "INSERT INTO condition (name, cond_type) VALUES (%s, 'chronic') RETURNING id", (name,))
+    return one(db, "INSERT INTO condition (name, cond_type, body_system, description) VALUES (%s, 'chronic', 'nervous', 'test condition') RETURNING id", (name,))
 
 
 def add_category(db, name="test category"):

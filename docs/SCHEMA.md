@@ -39,9 +39,10 @@ This file replaces data-spec.md and normalization.md as the description of the l
 | | `limb` | id | position 1-8 (UNIQUE), name_sa, name_en |
 | | `tradition` | id | name (UNIQUE), description |
 | | `category` | id | name (UNIQUE), cat_group |
-| | `body_part`, `benefit`, `prop` | id | name (UNIQUE) |
+| | `body_part` | id | name (UNIQUE), region (upper body / core / lower body), kind (joint / muscle group / spinal region / body area) |
+| | `benefit`, `prop` | id | name (UNIQUE) |
 | | `chakra` | id | position 1-7 (UNIQUE), name_sa, name_en, location |
-| | `condition` | id | name (UNIQUE), cond_type |
+| | `condition` | id | name (UNIQUE), cond_type, body_system, description |
 | Supertype | `practice` | id | slug (UNIQUE), name_en, name_sa, name_kn, type, parent_id, limb_id, tradition_id, difficulty 1-3, description; UNIQUE (id, type) |
 | Subtypes | `asana` | practice_id | position, hold_seconds, drishti |
 | | `pranayama` | practice_id | breath_ratio (e.g. 1:2), rounds, uses_kumbhaka |

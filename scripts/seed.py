@@ -277,10 +277,10 @@ def seed(dsn: str) -> dict:
             "INSERT INTO chakra (name_sa, position, name_en, location) VALUES (%s, %s, %s, %s) RETURNING id",
             [(c["name_sa"], c["position"], c["name_en"], c["location"]) for c in reference["chakras"]])
         condition_id = insert_returning_ids(cur,
-            "INSERT INTO condition (name, cond_type) VALUES (%s, %s) RETURNING id",
-            [(c["name"], c["cond_type"]) for c in reference["conditions"]])
-        body_part_id = insert_returning_ids(cur, "INSERT INTO body_part (name) VALUES (%s) RETURNING id",
-                                            [(b,) for b in reference["body_parts"]])
+            "INSERT INTO condition (name, cond_type, body_system, description) VALUES (%s, %s, %s, %s) RETURNING id",
+            [(c["name"], c["cond_type"], c["body_system"], c["description"]) for c in reference["conditions"]])
+        body_part_id = insert_returning_ids(cur, "INSERT INTO body_part (name, region, kind) VALUES (%s, %s, %s) RETURNING id",
+                                            [(b["name"], b["region"], b["kind"]) for b in reference["body_parts"]])
         prop_id = insert_returning_ids(cur, "INSERT INTO prop (name) VALUES (%s) RETURNING id",
                                        [(p,) for p in reference["props"]])
 
